@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-28 14:41:29",
+  "last_updated": "2026-11-29 14:41:52",
   "scraped_sources": {
     "github": [
       {
         "name": "llm.asm",
         "owner": "alesha-pro",
         "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-        "stars": 2581,
+        "stars": 3445,
         "url": "https://github.com/alesha-pro/llm.asm",
         "category": "AI / ML"
       },
@@ -14,23 +14,15 @@
         "name": "waifu2x-image-upscaler-windows",
         "owner": "Red2076-arch",
         "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-        "stars": 1117,
+        "stars": 1116,
         "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-        "category": "AI / ML"
-      },
-      {
-        "name": "fishid-studio",
-        "owner": "viniciusscience",
-        "description": "Open-source Computer Vision & Deep Learning platform for Marine Fish Identification, Fisheries Electronic Monitoring (EM), Video Tracking (ByteTrack + SAM 2) & Biometry | Visão Computacional e Monitoramento Pesqueiro",
-        "stars": 36,
-        "url": "https://github.com/viniciusscience/fishid-studio",
         "category": "AI / ML"
       },
       {
         "name": "agentdream",
         "owner": "mvplab-ai",
         "description": "Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfaces insights. Any model, local-first.",
-        "stars": 19,
+        "stars": 24,
         "url": "https://github.com/mvplab-ai/agentdream",
         "category": "AI / ML"
       },
@@ -43,18 +35,18 @@
         "category": "AI / ML"
       },
       {
-        "name": "universal-game-mod-manager",
-        "owner": "Indigo-0167",
-        "description": "Free Windows game mod manager to discover, install, update and manage universal Unity and Unreal Engine mods.",
-        "stars": 1373,
-        "url": "https://github.com/Indigo-0167/universal-game-mod-manager",
-        "category": "Automation / Productivity"
+        "name": "job-radar",
+        "owner": "4ditya-sharma",
+        "description": "Internships & fresher tech roles in India + remote, updated every morning",
+        "stars": 11,
+        "url": "https://github.com/4ditya-sharma/job-radar",
+        "category": "AI / ML"
       },
       {
         "name": "windows-keyboard-manager",
         "owner": "hollow-445",
         "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
-        "stars": 1365,
+        "stars": 1665,
         "url": "https://github.com/hollow-445/windows-keyboard-manager",
         "category": "Automation / Productivity"
       },
@@ -62,7 +54,7 @@
         "name": "steam-game-idler",
         "owner": "Basil0879",
         "description": "Free Steam idler for trading card farming, achievement management, playtime boosting and multi-account automation on Windows.",
-        "stars": 1224,
+        "stars": 1223,
         "url": "https://github.com/Basil0879/steam-game-idler",
         "category": "Automation / Productivity"
       },
@@ -70,7 +62,7 @@
         "name": "craft-cards-mod",
         "owner": "abdelhameedkhaled55-droid",
         "description": "Craft Cards Mod: Multiplayer Card Games for Minecraft 1.21.1 NeoForge",
-        "stars": 198,
+        "stars": 213,
         "url": "https://github.com/abdelhameedkhaled55-droid/craft-cards-mod",
         "category": "Automation / Productivity"
       },
@@ -78,36 +70,44 @@
         "name": "turbotap",
         "owner": "Maxteabag",
         "description": "Fast, headless CLI & multi-step flow runner for physical iPhones over Wi-Fi",
-        "stars": 86,
+        "stars": 91,
         "url": "https://github.com/Maxteabag/turbotap",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "RevolutionMobile",
+        "owner": "nosyliam",
+        "description": "Bee Swarm Simulator macro for Android. Free Roblox BSS macro for phones and tablets: gathers, makes honey and collects dispensers with no PC, no root and no emulator.",
+        "stars": 78,
+        "url": "https://github.com/nosyliam/RevolutionMobile",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "score": 53
+        "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+        "url": "https://pequalnp.com/pnp",
+        "score": 44
       },
       {
-        "title": "Loom seamlessly combines weaving, knitting and braiding",
-        "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-        "score": 199
+        "title": "Get a Cable Modem Go to Jail (1999)",
+        "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+        "score": 89
       },
       {
-        "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-        "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-        "score": 493
+        "title": "An exhaustive review of design tool hover areas",
+        "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+        "score": 21
       },
       {
-        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-        "url": "https://github.com/RiccardoSottini/AffrescoUI",
-        "score": 3
+        "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+        "url": "https://danilafe.com/blog/verifiable_language/",
+        "score": 20
       },
       {
-        "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
-        "url": "https://koppar.ai/blog/lte-modem-bring-up/",
-        "score": 3
+        "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
+        "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
+        "score": 102
       }
     ],
     "arxiv": [
@@ -142,19 +142,13 @@
         "title": "Nostalgia and the AI Productivity Paradox",
         "description": "There is something strangely nostalgic about November 2026.  GTA VI has finally arrived after 13...",
         "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
-        "reactions": 96
+        "reactions": 105
       },
       {
         "title": "Home Office Nightmare",
         "description": "I Constantly Try to Survive Reality  Maybe that's why I built an entire universe, including a...",
         "url": "https://dev.to/thethirdcup/home-office-nightmare-2ja0",
-        "reactions": 57
-      },
-      {
-        "title": "I Made My RAG Safer. It Got Worse Under Load",
-        "description": "RAG isn't dead, but unverified RAG should be. Here's what checking every sentence actually cost me on...",
-        "url": "https://dev.to/ayush_singh321/i-made-my-rag-safer-it-got-worse-under-load-3olm",
-        "reactions": 76
+        "reactions": 59
       },
       {
         "title": "8 Best MCP Gateways",
@@ -166,88 +160,87 @@
         "title": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.",
         "description": "\"We write to taste life twice, in the moment and in retrospect.\" — Anaïs Nin   I was wondering...",
         "url": "https://dev.to/thethirdcup/i-opened-my-diary-to-solve-his-problem-he-didnt-expect-what-he-saw-4ici",
-        "reactions": 49
+        "reactions": 50
+      },
+      {
+        "title": "Rent the Job. Own the Life.",
+        "description": "I own a house. I've also rented a lot of apartments. I treated them very differently. In my...",
+        "url": "https://dev.to/aws-heroes/rent-the-job-own-the-life-12g3",
+        "reactions": 13
       }
     ]
   },
-  "trends": "Today's tech trends reveal a strong push towards hyper-efficient, local-first AI solutions, exemplified by bare-metal LLM implementations and GPU-accelerated image processing. There's a significant focus on domain-specific AI, particularly in Computer Vision for niche applications like marine identification, fitness analysis, and pathology. The agentic AI paradigm is gaining traction, with an emphasis on intelligent memory consolidation and robust inter-agent communication protocols. Simultaneously, concerns about AI model security, reliability under load (e.g., RAG systems), and adversarial attacks are becoming critical. In productivity and automation, there's a drive for highly personalized and adaptive tools, ranging from advanced keyboard remappers and game managers to headless mobile device automation, with a nascent interest in dynamic, AI-reprogrammable software at runtime. This indicates a convergence of AI capabilities with practical, often resource-constrained, real-world applications and developer tooling.",
+  "trends": "Today's tech landscape is characterized by a strong push for **hyper-optimized and local-first AI**, as developers seek to run powerful models with minimal resources on edge devices, moving beyond cloud dependency. This includes practical AI applications in areas like image processing and real-time pose analysis. Concurrently, **agentic AI is maturing**, focusing on self-improvement through memory consolidation and complex problem-solving. A significant theme is also **personal automation and productivity**, with a wide array of tools emerging to streamline tasks across desktop and mobile platforms, aiming to maximize individual efficiency and well-being. Underlying these advancements, there's a growing emphasis on **AI safety, robustness, and formal verification** to ensure reliability and trustworthiness in increasingly autonomous systems, alongside a critical look at AI's true impact on productivity.",
   "ideas": [
     {
-      "title": "Bare-Metal AI Code Review & Learning Agent",
+      "title": "Local-First Agentic Memory Stream Optimizer",
       "difficulty": "Medium",
-      "estimated_hours": 80,
-      "description": "Inspired by the extreme efficiency of 'llm.asm' and the agentic memory consolidation of 'agentdream', this project involves building a local-first AI agent focused on developer productivity. The agent would perform static code analysis, offer context-aware refactoring suggestions, identify common code smells, and even propose learning resources based on the developer's local codebase. The emphasis is on running efficiently on modest hardware, ensuring privacy by keeping data local, and continuously learning from the developer's accepted/rejected suggestions to refine its advice over time, addressing the 'AI Productivity Paradox' by providing focused, reliable assistance.",
+      "estimated_hours": 40,
+      "description": "Build a local-first service that intercepts and processes memory logs (e.g., text transcripts, observed actions, chat history) from various local AI agents or personal digital interactions. It will identify duplicates, consolidate related information, fix stale notes based on new evidence, and surface high-level insights using a lightweight local LLM. The goal is to create a clean, compact, and highly relevant memory stream for personal knowledge management or assisting other local agents, minimizing resource use, inspired by 'agentdream''s concept of 'sleep-time memory consolidation' and 'llm.asm''s focus on efficiency and local execution.",
       "tech_stack": [
         "Python",
-        "Rust (for performance-critical components)",
-        "llama-cpp-python (for local LLM inference)",
-        "Tree-sitter (for code parsing)",
-        "LangChain/LlamaIndex (for RAG and memory management)",
-        "SQLite (for local knowledge base)",
-        "Small GGUF LLM (e.g., TinyLlama, Phi-3-mini)"
+        "SQLite/DuckDB",
+        "Ollama (for local LLM inference)",
+        "Semantic search libraries (e.g., Sentence Transformers)",
+        "API/observer pattern for agent integration"
       ],
-      "source_inspiration": "llm.asm (extreme efficiency, local-first), agentdream (AI agent memory consolidation), 'I Made My RAG Safer. It Got Worse Under Load' (reliability, security), 'Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run' (dynamic adaptation).",
+      "source_inspiration": "agentdream, llm.asm, 'Can image generation help visual reasoning?'",
       "steps": [
-        "Research and select a suitable small, local-inference LLM (e.g., a GGUF model) for code-related tasks.",
-        "Set up a local LLM inference environment using `llama-cpp-python` or similar.",
-        "Integrate a robust code parsing library (e.g., Tree-sitter) to create an Abstract Syntax Tree (AST) for various programming languages.",
-        "Develop a Retrieval Augmented Generation (RAG) system to feed relevant code snippets and documentation to the LLM for specific queries (refactoring, explanation).",
-        "Implement a 'memory' component (like `agentdream`) to store learned patterns, common developer preferences, and accepted suggestions in a local database.",
-        "Build a CLI tool or a basic VS Code extension to integrate the agent into the developer's workflow, allowing for on-demand analysis and feedback."
+        "Design a flexible database schema for storing 'memory fragments' with timestamps, sources, and categories.",
+        "Implement a memory ingestion pipeline that can receive raw text/event logs from user-defined sources (e.g., local agent output folders, user input forms, simple integrations).",
+        "Develop algorithms for duplicate detection (e.g., semantic similarity using embeddings, fuzzy matching) and consolidation of related entries.",
+        "Integrate a local LLM via Ollama to perform tasks like summarization of related fragments, extraction of key entities, and identification of stale or contradictory information.",
+        "Build a simple web UI or CLI for users to review consolidated memories, add feedback, and define integration points for other local agents or personal knowledge bases."
       ]
     },
     {
-      "title": "MotionIQ: AI-Powered Home Gym Coach",
+      "title": "AI-Powered \"Proactive Wellness Coach\" for Developers",
       "difficulty": "Medium",
       "estimated_hours": 60,
-      "description": "Expanding on 'MotionIQ-Squat-analysis', this project aims to create a comprehensive, local-first AI coach for various home exercises. Using a standard webcam, the system will perform real-time pose estimation to count reps, analyze exercise form (e.g., depth of squat, elbow position in push-ups), and provide immediate visual (overlays) and audio feedback. It will track progress over time, offering insights into form consistency and improvements. The privacy-aware design means all data processing occurs locally, making it a trusted personal assistant for fitness.",
+      "description": "Develop a desktop application that leverages a local webcam and AI pose estimation to monitor a developer's posture and activity levels during work. It provides real-time, non-intrusive feedback and personalized recommendations for ergonomic adjustments, timed breaks, and movement suggestions, inspired by 'MotionIQ-Squat-analysis' and addressing concerns from 'Home Office Nightmare'. The system would learn individual work patterns to offer truly proactive coaching, enhancing long-term health and productivity by encouraging healthy habits and preventing strain.",
       "tech_stack": [
         "Python",
-        "OpenCV (for camera access and display)",
-        "MediaPipe Pose (for real-time pose estimation)",
-        "TensorFlow Lite / ONNX Runtime (for optimized model inference)",
-        "NumPy (for pose calculations)",
-        "PyQt / Streamlit (for simple GUI)",
-        "SQLite (for exercise tracking data)"
+        "OpenCV",
+        "MediaPipe (for pose estimation)",
+        "TensorFlow Lite/ONNX Runtime (for local posture classification model)",
+        "PyQt/Tkinter (for GUI and system notifications)"
       ],
-      "source_inspiration": "MotionIQ-Squat-analysis (direct inspiration for real-time pose analysis), waifu2x-image-upscaler-windows (local AI, GPU acceleration for CV), fishid-studio (domain-specific CV, real-time tracking).",
+      "source_inspiration": "MotionIQ-Squat-analysis, Home Office Nightmare, Dev.to Productivity Articles",
       "steps": [
-        "Set up real-time webcam video stream capture using OpenCV.",
-        "Integrate a pre-trained pose estimation model (e.g., MediaPipe Pose or a custom YOLO-pose model) to detect human keypoints in real-time.",
-        "Develop exercise-specific logic to identify the start/end of reps and analyze form based on changes in keypoint positions and angles (e.g., knee angle for squats).",
-        "Implement a feedback system, including visual overlays on the video feed to highlight incorrect form and audio cues for corrections.",
-        "Design a user interface (e.g., with PyQt or Streamlit) to display real-time feedback, rep counts, and allow users to select exercises.",
-        "Add functionality to save workout data, including rep counts and form scores, to a local database and visualize progress over time."
+        "Set up webcam integration using OpenCV to capture video frames efficiently.",
+        "Implement real-time pose estimation using MediaPipe's Holistic or Pose models to extract keypoints from the video feed.",
+        "Develop or fine-tune a simple classification model (e.g., a small neural network) to interpret pose keypoints into categories like 'good posture,' 'slouching,' 'leaning,' 'standing,' and 'active/inactive.'",
+        "Create a rule-based or state-machine system to detect prolonged poor posture, extended inactivity, or excessive screen time, triggering personalized alerts and suggestions.",
+        "Design a user-friendly desktop GUI for displaying live pose feedback, health metrics, and customizable notification settings, allowing users to personalize their coaching experience."
       ]
     },
     {
-      "title": "Contextual Workflow Assistant with Learning Automation",
-      "difficulty": "Hard",
-      "estimated_hours": 70,
-      "description": "Inspired by 'windows-keyboard-manager' and 'turbotap', this project focuses on creating an intelligent desktop automation tool that passively learns user habits and proactively suggests or executes automations. It observes common sequences of application usage, text manipulation, and repetitive tasks. For example, if it notices a user frequently opens specific tools together or copies data from one app, modifies it, and pastes into another, it can suggest or automatically perform these actions. The system emphasizes local learning, privacy, and adaptive behavior, moving towards a dynamically reconfigurable environment as suggested by the Clojure 'native apps' article.",
+      "title": "Smart Personal Automation Workflow Composer (Cross-Platform)",
+      "difficulty": "Medium",
+      "estimated_hours": 50,
+      "description": "Build a desktop application that allows users to create and manage complex multi-step automation workflows across different devices and applications. Inspired by 'turbotap' (iPhone automation), 'windows-keyboard-manager' (desktop remapping), and the general trend of personal automation, this tool enables users to define triggers (e.g., time, email, file change) and sequences of actions (e.g., keyboard macros, mobile app taps, API calls, simple web scraping). A lightweight AI component could assist in composing and optimizing these flows or even infer intent from natural language prompts. This would empower individuals to 'rent the job, own the life' by automating mundane, repetitive tasks.",
       "tech_stack": [
         "Python",
-        "PyAutoGUI / AutoHotkey (for OS interaction)",
-        "Pynput / PyHook (for keyboard/mouse event listening)",
-        "Scikit-learn / TensorFlow.js (for local pattern recognition)",
-        "SQLite (for storing learned patterns and user history)",
-        "Electron / PyQt (for a cross-platform user interface)"
+        "Electron/Tauri (for cross-platform desktop UI)",
+        "pyautogui (for desktop automation)",
+        "Appium/ADB (for Android automation)",
+        "turbotap (for iPhone automation integration via CLI calls)",
+        "Web scraping libraries (e.g., BeautifulSoup, Playwright)"
       ],
-      "source_inspiration": "windows-keyboard-manager (OS-level automation), turbotap (headless automation, physical device control), 'Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run' (dynamic adaptation), 'universal-game-mod-manager' (managing specific application behaviors).",
+      "source_inspiration": "turbotap, windows-keyboard-manager, steam-game-idler, RevolutionMobile, 'Rent the Job. Own the Life.'",
       "steps": [
-        "Implement system-level event listeners to capture keyboard, mouse, and active application focus changes (using libraries like `pynput` or `pyhook`).",
-        "Develop a mechanism to log sequences of user actions along with contextual metadata (active application, timestamp, clipboard content).",
-        "Implement a pattern recognition engine (e.g., using sequence mining algorithms or simple neural networks) to identify recurring workflows and user habits.",
-        "Design a user interface that can passively suggest potential automations based on learned patterns and allow users to approve, refine, or dismiss them.",
-        "Integrate with OS automation tools (e.g., `PyAutoGUI`) to execute approved workflows, including launching applications, typing text, and manipulating windows.",
-        "Implement a feedback loop where the system's learning models are continuously updated and refined based on user interactions with suggested automations."
+        "Design a robust, declarative schema for defining automation tasks, including triggers, conditions, and action sequences (e.g., JSON-based workflow files).",
+        "Develop a modular backend to execute different types of actions: desktop (keyboard/mouse simulation), web (simple scraping/form filling/API calls), and mobile (via ADB, Appium, or 'turbotap' CLI integrations).",
+        "Build an intuitive drag-and-drop or visual workflow builder UI using Electron/Tauri, allowing users to easily connect triggers and actions.",
+        "Implement a reliable scheduling and monitoring system to run workflows in the background and report on their execution status, including basic logging and error alerts.",
+        "Add support for basic conditional logic and error handling within workflows to make them more robust and adaptable to changing conditions."
       ]
     }
   ],
   "quick_actions": [
-    "When integrating any pre-trained AI model or component, actively seek out and review its provenance, security audits, and known vulnerabilities, and consider implementing local verification steps for data outputs.",
-    "Dedicate a few hours this week to experimenting with a local-first LLM (e.g., a GGUF model via `llama-cpp-python`) or a local Computer Vision model on your machine to understand their capabilities and limitations.",
-    "Identify one repetitive manual task in your daily developer workflow (e.g., setting up a new project, managing dependencies) and spend 30-60 minutes scripting a basic automation for it.",
-    "Read an introductory article or watch a tutorial on building simple AI agents or understanding agentic architecture patterns (e.g., memory, planning, tool use) to grasp the emerging paradigm."
+    "Action 1: Identify one repetitive digital task you perform daily (e.g., opening specific apps, filling a form). Spend 15 minutes trying to automate a small part of it using a keyboard macro (e.g., PowerToys Keyboard Manager) or a simple shell script.",
+    "Action 2: Download and set up a local-first LLM (e.g., via Ollama) on your machine. Experiment with it for 10-15 minutes, asking it to summarize a recent email or generate ideas for a simple coding challenge, understanding its local capabilities.",
+    "Action 3: For the next three days, before starting work, consciously adjust your monitor height and chair position. Take a quick mental note of how this impacts your comfort after an hour, focusing on micro-adjustments for better ergonomics.",
+    "Action 4: Imagine a 'personal digital assistant agent' for a specific, recurring personal goal (e.g., tracking a hobby project's progress, finding new learning resources). Outline its objective, what data sources it would need, and 2-3 simple actions it could take."
   ]
 }
