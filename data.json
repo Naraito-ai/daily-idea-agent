@@ -1,31 +1,7 @@
 {
-  "last_updated": "2026-11-30 17:40:02",
+  "last_updated": "2026-12-02 00:37:40",
   "scraped_sources": {
     "github": [
-      {
-        "name": "llm.asm",
-        "owner": "alesha-pro",
-        "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-        "stars": 4071,
-        "url": "https://github.com/alesha-pro/llm.asm",
-        "category": "AI / ML"
-      },
-      {
-        "name": "waifu2x-image-upscaler-windows",
-        "owner": "Red2076-arch",
-        "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-        "stars": 1397,
-        "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-        "category": "AI / ML"
-      },
-      {
-        "name": "agentdream",
-        "owner": "mvplab-ai",
-        "description": "Open-source 'dreaming' for any AI agent: sleep-time memory consolidation that merges duplicates, fixes stale or wrong notes with transcript evidence, and surfaces insights. Any model, local-first.",
-        "stars": 29,
-        "url": "https://github.com/mvplab-ai/agentdream",
-        "category": "AI / ML"
-      },
       {
         "name": "MotionIQ-Squat-analysis",
         "owner": "Aashritha-2005",
@@ -38,106 +14,109 @@
         "name": "neuronia",
         "owner": "MacWulf",
         "description": "Learn about neural networks through play! An autonomous AI-driven RPG where a neural adventurer learns to explore, fight, survive, and evolve through reinforcement learning.",
-        "stars": 13,
+        "stars": 15,
         "url": "https://github.com/MacWulf/neuronia",
         "category": "AI / ML"
       },
       {
-        "name": "windows-keyboard-manager",
-        "owner": "hollow-445",
-        "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
-        "stars": 1826,
-        "url": "https://github.com/hollow-445/windows-keyboard-manager",
+        "name": "job-radar",
+        "owner": "4ditya-sharma",
+        "description": "Internships & fresher tech roles in India + remote, updated every morning",
+        "stars": 11,
+        "url": "https://github.com/4ditya-sharma/job-radar",
+        "category": "AI / ML"
+      },
+      {
+        "name": "Awesome-Machine-Learning-Acceleration-On-Apple-Silicon",
+        "owner": "ishandutta2007",
+        "description": "Top Machine Learning Acceleration On Apple Silicon (Opensource)  Star if you like it! ",
+        "stars": 10,
+        "url": "https://github.com/ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon",
+        "category": "AI / ML"
+      },
+      {
+        "name": "awesome-ml-roadmap",
+        "owner": "EgeSoysal",
+        "description": "A curated, step-by-step roadmap to learn Artificial Intelligence, Machine Learning, Deep Learning, and LLMs from scratch.",
+        "stars": 5,
+        "url": "https://github.com/EgeSoysal/awesome-ml-roadmap",
+        "category": "AI / ML"
+      },
+      {
+        "name": "microsoft-office-dabalor",
+        "owner": "EMAHUS18",
+        "description": "Manage Office documents with Dabalor, a Microsoft Office companion tool.",
+        "stars": 178,
+        "url": "https://github.com/EMAHUS18/microsoft-office-dabalor",
         "category": "Automation / Productivity"
       },
       {
-        "name": "unreal-engine-lua-modding-toolkit",
-        "owner": "Wispbyte8777",
-        "description": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.",
-        "stars": 432,
-        "url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
+        "name": "acrobat-pro-ranomar-pdf-workspace",
+        "owner": "Atrophys",
+        "description": "Acrobat Pro Ranomar Pdf Workspace structures document review, editing, and export workflows.",
+        "stars": 176,
+        "url": "https://github.com/Atrophys/acrobat-pro-ranomar-pdf-workspace",
         "category": "Automation / Productivity"
       },
       {
-        "name": "ffxiv-windows-launcher",
-        "owner": "Nova0684",
-        "description": "Free open-source FFXIV launcher for Windows with faster login, auto-login, Discord integration and game enhancements.",
-        "stars": 428,
-        "url": "https://github.com/Nova0684/ffxiv-windows-launcher",
+        "name": "microsoft-office-pro-madamir",
+        "owner": "Hemanthanguru",
+        "description": "Build and manage documents with Microsoft Office Pro Madamir productivity tools.",
+        "stars": 175,
+        "url": "https://github.com/Hemanthanguru/microsoft-office-pro-madamir",
         "category": "Automation / Productivity"
       },
       {
-        "name": "league-of-legends-client-toolkit",
-        "owner": "loop474",
-        "description": "Free open-source League of Legends client manager, LCU API toolkit, automation and desktop utilities for Windows.",
-        "stars": 428,
-        "url": "https://github.com/loop474/league-of-legends-client-toolkit",
+        "name": "craft-cards-mod",
+        "owner": "abdelhameedkhaled55-droid",
+        "description": "Craft Cards Mod: Multiplayer Card Games for Minecraft 1.21.1 NeoForge",
+        "stars": 164,
+        "url": "https://github.com/abdelhameedkhaled55-droid/craft-cards-mod",
         "category": "Automation / Productivity"
       },
       {
-        "name": "pc-game-save-backup-manager",
-        "owner": "rust504",
-        "description": "Free Windows game save backup and restore tool for Steam, Epic, GOG, PC games, and Steam Deck.",
-        "stars": 422,
-        "url": "https://github.com/rust504/pc-game-save-backup-manager",
+        "name": "RevolutionMobile",
+        "owner": "nosyliam",
+        "description": "Bee Swarm Simulator macro for Android. Free Roblox BSS macro for phones and tablets: gathers, makes honey and collects dispensers with no PC, no root and no emulator.",
+        "stars": 94,
+        "url": "https://github.com/nosyliam/RevolutionMobile",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
-        "url": "https://weights-as-code.pages.dev/",
-        "score": 345
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "score": 879
       },
       {
-        "title": "The TV Mahjong Game: Straight and to the Point",
-        "url": "https://nicole.express/2026/girlfriend-mode-activated.html",
-        "score": 33
+        "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+        "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+        "score": 26
       },
       {
-        "title": "Open-source, GPU-first EM simulation and automated meshing for KiCad",
-        "url": "https://github.com/0xSufi/fieldforge",
-        "score": 52
+        "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+        "url": "https://caveman.so/news/introducing-caveling-2-mini",
+        "score": 62
       },
       {
-        "title": "Anthropic is pausing the release of advanced AI models to improve safety",
-        "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns",
-        "score": 19
+        "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+        "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+        "score": 44
+      },
+      {
+        "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
+        "url": "https://spectrum.ieee.org/sram-memory-z2ram",
+        "score": 65
       }
     ],
-    "arxiv": [
-      {
-        "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-        "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for...",
-        "url": "http://arxiv.org/abs/2611.37957v1"
-      },
-      {
-        "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-        "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plann...",
-        "url": "http://arxiv.org/abs/2611.37955v1"
-      },
-      {
-        "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-        "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different gran...",
-        "url": "http://arxiv.org/abs/2611.37953v1"
-      },
-      {
-        "title": "Native Position Reindexing for Sparse Attention",
-        "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodi...",
-        "url": "http://arxiv.org/abs/2611.37952v1"
-      },
-      {
-        "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-        "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling...",
-        "url": "http://arxiv.org/abs/2611.37948v1"
-      }
-    ],
+    "arxiv": [],
     "devto": [
       {
         "title": "Nostalgia and the AI Productivity Paradox",
         "description": "There is something strangely nostalgic about November 2026.  GTA VI has finally arrived after 13...",
         "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
-        "reactions": 118
+        "reactions": 134
       },
       {
         "title": "Home Office Nightmare",
@@ -149,13 +128,13 @@
         "title": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.",
         "description": "\"We write to taste life twice, in the moment and in retrospect.\" — Anaïs Nin   I was wondering...",
         "url": "https://dev.to/thethirdcup/i-opened-my-diary-to-solve-his-problem-he-didnt-expect-what-he-saw-4ici",
-        "reactions": 55
+        "reactions": 61
       },
       {
         "title": "Can AI agents maintain our software architecture documentation?",
         "description": "Introduction   With the advent of AI, documentation has taken a more important place than...",
         "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
-        "reactions": 16
+        "reactions": 22
       },
       {
         "title": "Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It)",
@@ -165,80 +144,84 @@
       }
     ]
   },
-  "trends": "Today's tech landscape is defined by a strong push for hyper-efficient and local-first AI, evident in bare-metal LLMs and GPU-accelerated image processing, emphasizing performance on constrained resources. The evolution of agentic AI is a central theme, with a focus on enhancing agent memory, trustworthiness, tool-use capabilities, and its application in automating complex tasks from personal knowledge management to software documentation. Concurrently, there's a surge in real-world embodied AI, bringing computer vision and machine learning to physical interaction, robotics, and personal health monitoring. Beyond core AI, we observe a growing interest in meta-AI (AI assisting in its own development or code generation) and a critical re-evaluation of personal productivity and knowledge management, stressing active curation and strategic automation over mere digital hoarding.",
+  "trends": "Today's tech landscape is defined by a strong drive towards **practical AI/ML application and accessibility**, moving beyond theoretical models to real-world, personalized solutions. This is evident in tools for real-time human pose analysis, autonomous agents in gaming, and dedicated efforts to accelerate machine learning on specific hardware like Apple Silicon, alongside the emergence of cost-effective, open-weights models like Amazon Ergo. Concurrently, there's a significant focus on **hyper-personalized productivity and workflow automation**, with developers building companion tools for established software (Microsoft Office, Adobe Acrobat) and exploring how AI agents can streamline complex tasks like software documentation. However, this push for productivity is tempered by a recognition of challenges in **personal knowledge management**, with discussions around the 'AI Productivity Paradox' and the pitfalls of digital hoarding, highlighting a need for smarter, more integrated systems rather than just accumulation.",
   "ideas": [
     {
-      "title": "Personal AI Memory Curator",
+      "title": "AI-Powered Real-time Fitness Form Coach",
       "difficulty": "Medium",
-      "estimated_hours": 40,
-      "description": "An application that acts as a \"digital gardener\" for your personal knowledge base (notes, documents, browsed articles). Inspired by `agentdream`'s memory consolidation and `Your Second Brain Is Just A Digital Hoarding Pile`'s critique of passive collection, this tool would use a local-first LLM (e.g., via Ollama, or a quantized model) to analyze your notes, identify conceptual duplicates, merge related information, summarize long documents, flag stale data, and suggest new connections or insights. It's about active curation rather than passive hoarding, making your personal knowledge truly actionable.",
-      "tech_stack": [
-        "Python",
-        "Local LLM (Ollama/Llama.cpp)",
-        "Vector Database (ChromaDB/LanceDB)",
-        "UI Framework (Streamlit/Electron + React)",
-        "File Parsers (Markdown, PDF, HTML)"
-      ],
-      "source_inspiration": "agentdream (GitHub), Your Second Brain Is Just A Digital Hoarding Pile (Dev.to), Can AI agents maintain our software architecture documentation? (Dev.to)",
-      "steps": [
-        "Set up a local environment for a small LLM (e.g., using Ollama or Llama.cpp bindings).",
-        "Develop a Python script to ingest various file types (Markdown, TXT, PDF, HTML from browser history) from a specified directory.",
-        "Implement text chunking and embedding generation using a local embedding model.",
-        "Store chunks and embeddings in a local vector database.",
-        "Develop an 'agent' function that periodically queries the vector database for semantic similarity to identify potential duplicates or highly related content.",
-        "Use the local LLM to summarize clusters of similar content, propose merges, or generate 'insights' (e.g., 'You have three separate notes on 'project management frameworks', consider consolidating them.').",
-        "Build a simple web or desktop UI to display these suggestions and allow user interaction (accept, reject, edit suggestions)."
-      ]
-    },
-    {
-      "title": "PostureGuard AI: Real-time Ergonomic Feedback",
-      "difficulty": "Medium",
-      "estimated_hours": 30,
-      "description": "A highly optimized, local-first application that uses your webcam to monitor your posture (e.g., while sitting at a desk) and provides gentle, real-time audio or visual feedback when you slouch or deviate from an optimal ergonomic position. Inspired by `MotionIQ-Squat-analysis`'s real-time pose estimation and the pursuit of efficiency seen in `llm.asm`, this project focuses on practical, privacy-preserving, and resource-light personal health automation. It avoids cloud processing entirely, ensuring user data stays local.",
+      "estimated_hours": 60,
+      "description": "Building on the concept of real-time pose analysis, this project would extend beyond a single exercise (like squats) to offer comprehensive, real-time form feedback and rep counting for a variety of common exercises (e.g., push-ups, lunges, deadlifts). The system would leverage advanced pose estimation models to analyze a user's movements via a webcam or phone camera, providing immediate audio/visual cues for corrections, tracking progress over time, and potentially even suggesting personalized workout plans based on observed form efficiency. This creates a highly personalized and accessible fitness coaching experience.",
       "tech_stack": [
         "Python",
         "OpenCV",
-        "Lightweight Pose Estimation Model (MediaPipe Pose/TFLite)",
-        "Audio/Visual Feedback Library (Pygame/custom UI)",
-        "Optional: Rust/C++ for performance-critical components"
+        "MediaPipe Pose (or similar pose estimation library)",
+        "Flask/FastAPI (backend)",
+        "React/Vue.js (frontend for web interface)",
+        "SQLite/PostgreSQL (data storage)"
       ],
-      "source_inspiration": "MotionIQ-Squat-analysis (GitHub), llm.asm (GitHub), waifu2x-image-upscaler-windows (GitHub)",
+      "source_inspiration": "MotionIQ-Squat-analysis (GitHub)",
       "steps": [
-        "Integrate a lightweight, pre-trained pose estimation library (e.g., MediaPipe Pose) into a Python application.",
-        "Set up webcam feed processing with OpenCV.",
-        "Define key postural landmarks and develop a heuristic or simple model to detect 'good' vs. 'bad' posture based on these landmarks (e.g., angle between shoulder and hip, head position relative to shoulders).",
-        "Implement a real-time feedback system: display a subtle visual indicator on screen or play a gentle sound cue when bad posture is detected for a sustained period.",
-        "Add calibration steps for the user to define their 'good' posture baseline.",
-        "Optimize the video processing and inference pipeline to ensure minimal CPU/GPU usage, potentially leveraging TFLite or ONNX Runtime for faster inference on the CPU or integrated GPU."
+        "Research and select a robust, efficient pose estimation library (e.g., MediaPipe, OpenPose) capable of real-time processing.",
+        "Develop a Python-based backend service that receives video input (webcam stream or uploaded file) and extracts keypoints.",
+        "Implement exercise-specific logic to analyze keypoint angles and distances for form correction and rep counting (e.g., detecting full range of motion for a push-up).",
+        "Design a simple web-based user interface for displaying real-time feedback, rep counts, and a dashboard for tracking historical performance.",
+        "Add a basic database to store user workout data, progress, and identified common form issues.",
+        "Integrate basic audio/visual feedback mechanisms for real-time guidance during exercise."
       ]
     },
     {
-      "title": "ModBuddy AI: Lua Script Generator for Game Engines",
+      "title": "Intelligent 'Second Brain' De-Hoarder & Connector",
       "difficulty": "Medium",
-      "estimated_hours": 35,
-      "description": "An intelligent assistant designed for game modders, specifically targeting environments that use Lua scripting (like Unreal Engine via `unreal-engine-lua-modding-toolkit`). Users describe a desired mod feature in natural language (e.g., \"a script that makes all character jumps higher\" or \"a utility to log item interactions\"), and ModBuddy AI generates boilerplate Lua code, API interaction suggestions, or even full simple scripts. This leverages the trend of AI assisting in code generation and development workflows, inspired by the \"weights as code\" concept and gaming automation tools, simplifying complex mod development.",
+      "estimated_hours": 80,
+      "description": "Inspired by the critique of digital hoarding in 'second brain' systems, this project aims to build an intelligent assistant that actively helps users manage their digital knowledge. It would ingest notes, links, and documents from various sources (e.g., Markdown files, browser bookmarks, Notion exports). The system would use NLP to summarize content, identify duplicate or highly similar information, flag rarely accessed items for archiving/deletion, and proactively suggest intelligent connections between disparate pieces of knowledge that the user might not have noticed, turning a 'hoarding pile' into a curated, actionable knowledge graph.",
       "tech_stack": [
         "Python",
-        "Local LLM (Ollama with code-specific model)",
-        "GUI Framework (PyQt/PySide/Streamlit)",
-        "Optional: Lua syntax checker/linter"
+        "Flask/FastAPI (backend)",
+        "React/Vue.js (frontend)",
+        "SQLite/PostgreSQL (database)",
+        "NLTK/SpaCy (NLP for text processing, summarization, keyword extraction)",
+        "Sentence-Transformers (for semantic similarity)",
+        "LLM API (e.g., OpenAI, Anthropic) for advanced summarization and relation detection"
       ],
-      "source_inspiration": "I built an LLM where Gemini 4 wrote the initial weights as code (Hacker News), unreal-engine-lua-modding-toolkit (GitHub), league-of-legends-client-toolkit (GitHub)",
+      "source_inspiration": "Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It) (Dev.to)",
       "steps": [
-        "Set up a local LLM environment capable of code generation (e.g., Ollama running a code-specific LLM like `codellama`).",
-        "Develop a Python application with a simple GUI where users can input natural language prompts.",
-        "Create a system prompt that guides the LLM to act as a Lua script generator, providing context about a specific game engine's API structure (e.g., generic Unreal Engine Lua modding patterns).",
-        "Implement prompt engineering to handle user requests, potentially including few-shot examples of desired Lua scripts.",
-        "Display the generated Lua code in an editable text area within the GUI.",
-        "Add basic functionality to save the generated script to a file, and potentially a 'copy to clipboard' button.",
-        "Optional but valuable: Incorporate a simple syntax checker for Lua or a linter to provide immediate feedback on generated code."
+        "Develop a backend service to ingest and parse various data types (Markdown, plain text, URLs, potentially PDFs via OCR).",
+        "Implement algorithms for detecting exact and semantic duplicates across ingested content.",
+        "Build a system to track access frequency for each item and flag 'stale' or rarely accessed content.",
+        "Utilize NLP techniques (keyword extraction, topic modeling) to generate summaries and identify conceptual links between different notes.",
+        "Design a user interface that presents actionable insights: 'These 3 notes are similar, merge them?', 'This hasn't been opened in 6 months, archive?', 'Here are 5 related notes you might find useful'.",
+        "Implement a simple export and archival system for content flagged for removal or long-term storage."
+      ]
+    },
+    {
+      "title": "Codebase-Aware AI Documentation Agent",
+      "difficulty": "Hard",
+      "estimated_hours": 100,
+      "description": "This project tackles the challenge of maintaining up-to-date software documentation by creating an AI agent that is deeply aware of a codebase's structure and changes. It would integrate with version control (e.g., Git) to monitor code modifications. Upon detecting relevant changes, the agent would leverage an LLM (local or API-based) to automatically generate, update, or suggest improvements to module, function, or API documentation. The goal is to reduce developer burden, ensure documentation accuracy, and provide developers with a review interface to accept or refine AI-generated suggestions, potentially integrating with existing documentation generators like Sphinx or MkDocs.",
+      "tech_stack": [
+        "Python",
+        "GitPython (for Git repository interaction)",
+        "LLM API (e.g., OpenAI, Anthropic) or local LLM setup (e.g., Llama.cpp)",
+        "Tree-sitter (for robust code parsing)",
+        "Flask/FastAPI (backend for agent logic and API)",
+        "React/Vue.js (frontend for review interface)",
+        "Docker (for deployment and local LLM management)"
+      ],
+      "source_inspiration": "Can AI agents maintain our software architecture documentation? (Dev.to)",
+      "steps": [
+        "Set up a local or cloud-based LLM inference environment capable of handling code context.",
+        "Develop a system to monitor Git repository changes (e.g., using Git hooks or a CI/CD integration).",
+        "Implement code parsing using a tool like Tree-sitter to extract function signatures, class definitions, and module structures.",
+        "Craft sophisticated prompts for the LLM to generate documentation based on code changes, existing docstrings, and architectural patterns.",
+        "Build a web-based review interface where developers can see proposed documentation updates, compare them to current docs, and accept, reject, or edit.",
+        "Integrate with a common documentation framework (e.g., generate reStructuredText for Sphinx or Markdown for MkDocs) to automatically update documentation files."
       ]
     }
   ],
   "quick_actions": [
-    "Dedicate 15 minutes today to prune your digital notes, downloads, or browser bookmarks. Focus on deleting or consolidating items that haven't been accessed or useful in the last 6 months, promoting curation over collection.",
-    "Identify one small, repetitive task in your daily workflow (e.g., opening specific apps, file organization, boilerplate code snippets). Spend 30 minutes to script a basic automation for it using your preferred tool (e.g., shell script, Power Automate, AutoHotkey, Python script).",
-    "Before starting a new coding or research task today, consciously decide if using an AI tool would truly enhance it. After completing the task, spend 5 minutes reflecting on whether your choice (using or not using AI) was optimal for efficiency, quality, and your learning.",
-    "Instead of passively saving a new technical article or paper, take 10 minutes to summarize its key ideas in your own words, identify how it connects to your existing knowledge, and jot down one potential application in your current work or learning."
+    "Action 1: Dedicate 20-30 minutes daily to exploring one new open-source AI model or ML acceleration technique. Start by reviewing `Awesome-Machine-Learning-Acceleration-On-Apple-Silicon` or reading about `Amazon Ergo` to understand practical model deployments.",
+    "Action 2: Experiment with an AI code assistant (e.g., GitHub Copilot, local LLM with VS Code integration) for a recurring, mundane coding task. Focus on generating boilerplate code, writing test stubs, or drafting docstrings, and evaluate its time-saving potential over a week.",
+    "Action 3: Implement a weekly 'Digital De-Hoard' habit for your personal notes and bookmarks. Spend 15 minutes every Friday reviewing recently saved items, deleting duplicates, archiving anything not used in the last month, or summarizing long reads into concise notes.",
+    "Action 4: Analyze your current software development workflow to identify one repetitive task (e.g., renaming files, running specific build commands, deploying to a local server) that could be automated with a simple script or macro. Spend an hour creating and integrating this automation."
   ]
 }
