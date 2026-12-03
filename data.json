@@ -1,7 +1,23 @@
 {
-  "last_updated": "2026-12-02 00:37:40",
+  "last_updated": "2026-12-03 05:48:45",
   "scraped_sources": {
     "github": [
+      {
+        "name": "sthiti",
+        "owner": "NandhaKishorM",
+        "description": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
+        "stars": 100,
+        "url": "https://github.com/NandhaKishorM/sthiti",
+        "category": "AI / ML"
+      },
+      {
+        "name": "neuronia",
+        "owner": "MacWulf",
+        "description": "Learn about neural networks through play! An autonomous AI-driven RPG where a neural adventurer learns to explore, fight, survive, and evolve through reinforcement learning.",
+        "stars": 16,
+        "url": "https://github.com/MacWulf/neuronia",
+        "category": "AI / ML"
+      },
       {
         "name": "MotionIQ-Squat-analysis",
         "owner": "Aashritha-2005",
@@ -11,35 +27,19 @@
         "category": "AI / ML"
       },
       {
-        "name": "neuronia",
-        "owner": "MacWulf",
-        "description": "Learn about neural networks through play! An autonomous AI-driven RPG where a neural adventurer learns to explore, fight, survive, and evolve through reinforcement learning.",
-        "stars": 15,
-        "url": "https://github.com/MacWulf/neuronia",
+        "name": "nutrigenius-recsys",
+        "owner": "TanayHingane",
+        "description": "A reproducible Indian recipe search benchmark comparing keyword overlap, TF-IDF, and MiniLM, with a live FastAPI + Next.js demo.",
+        "stars": 13,
+        "url": "https://github.com/TanayHingane/nutrigenius-recsys",
         "category": "AI / ML"
       },
       {
-        "name": "job-radar",
-        "owner": "4ditya-sharma",
-        "description": "Internships & fresher tech roles in India + remote, updated every morning",
+        "name": "prompt-engineering-guide",
+        "owner": "AI-Prompt-Development",
+        "description": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-source LLMs",
         "stars": 11,
-        "url": "https://github.com/4ditya-sharma/job-radar",
-        "category": "AI / ML"
-      },
-      {
-        "name": "Awesome-Machine-Learning-Acceleration-On-Apple-Silicon",
-        "owner": "ishandutta2007",
-        "description": "Top Machine Learning Acceleration On Apple Silicon (Opensource)  Star if you like it! ",
-        "stars": 10,
-        "url": "https://github.com/ishandutta2007/Awesome-Machine-Learning-Acceleration-On-Apple-Silicon",
-        "category": "AI / ML"
-      },
-      {
-        "name": "awesome-ml-roadmap",
-        "owner": "EgeSoysal",
-        "description": "A curated, step-by-step roadmap to learn Artificial Intelligence, Machine Learning, Deep Learning, and LLMs from scratch.",
-        "stars": 5,
-        "url": "https://github.com/EgeSoysal/awesome-ml-roadmap",
+        "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
         "category": "AI / ML"
       },
       {
@@ -67,62 +67,67 @@
         "category": "Automation / Productivity"
       },
       {
-        "name": "craft-cards-mod",
-        "owner": "abdelhameedkhaled55-droid",
-        "description": "Craft Cards Mod: Multiplayer Card Games for Minecraft 1.21.1 NeoForge",
-        "stars": 164,
-        "url": "https://github.com/abdelhameedkhaled55-droid/craft-cards-mod",
-        "category": "Automation / Productivity"
-      },
-      {
         "name": "RevolutionMobile",
         "owner": "nosyliam",
         "description": "Bee Swarm Simulator macro for Android. Free Roblox BSS macro for phones and tablets: gathers, makes honey and collects dispensers with no PC, no root and no emulator.",
-        "stars": 94,
+        "stars": 98,
         "url": "https://github.com/nosyliam/RevolutionMobile",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "reddit-scraper",
+        "owner": "ojytebuwolakoru",
+        "description": "Search Reddit posts and comments by keyword or paste a public Reddit link. Export comment threads, subreddit posts, user posts and comments, profiles, and media metadata to JSON, CSV, or Excel.",
+        "stars": 87,
+        "url": "https://github.com/ojytebuwolakoru/reddit-scraper",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-        "url": "https://www.aboutamazon.com/amazon-ergo",
-        "score": 879
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "score": 612
       },
       {
-        "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
-        "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
-        "score": 26
-      },
-      {
-        "title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
-        "url": "https://caveman.so/news/introducing-caveling-2-mini",
-        "score": 62
-      },
-      {
-        "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
-        "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-        "score": 44
-      },
-      {
-        "title": "Z2RAM Claims SRAM Memory Speeds at Much Greater Density",
-        "url": "https://spectrum.ieee.org/sram-memory-z2ram",
-        "score": 65
+        "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+        "url": "https://github.com/dellarb/registreasy",
+        "score": 4
       }
     ],
-    "arxiv": [],
+    "arxiv": [
+      {
+        "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
+        "summary": "Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world m...",
+        "url": "http://arxiv.org/abs/2612.04228v1"
+      },
+      {
+        "title": "Additive write-time verification corrects early-committed visual errors",
+        "summary": "An early mistake during decoding can become a premise for later predictions. Subsequent clauses or turns then stay consistent with that mistake even when the source image or text remains in view, so e...",
+        "url": "http://arxiv.org/abs/2612.04227v1"
+      },
+      {
+        "title": "DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?",
+        "summary": "World models have become capable simulators, but they are evaluated almost exclusively on held-out rollouts from the domain they were trained on. A small domain shift, such as a new map of the same ga...",
+        "url": "http://arxiv.org/abs/2612.04225v1"
+      },
+      {
+        "title": "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations",
+        "summary": "Generalist terminal-use agents can operate over heterogeneous aviation investigation evidence, but converting that evidence into standardized safety codes remains difficult. We evaluate two model back...",
+        "url": "http://arxiv.org/abs/2612.04222v1"
+      },
+      {
+        "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
+        "summary": "Long chain-of-thought reasoning models suffer from severe overthinking, which inflates latency and causes repeated self-doubt that triggers looping truncations and self-overturns. Existing decoding tr...",
+        "url": "http://arxiv.org/abs/2612.04220v1"
+      }
+    ],
     "devto": [
       {
         "title": "Nostalgia and the AI Productivity Paradox",
         "description": "There is something strangely nostalgic about November 2026.  GTA VI has finally arrived after 13...",
         "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
-        "reactions": 134
-      },
-      {
-        "title": "Home Office Nightmare",
-        "description": "I Constantly Try to Survive Reality  Maybe that's why I built an entire universe, including a...",
-        "url": "https://dev.to/thethirdcup/home-office-nightmare-2ja0",
-        "reactions": 62
+        "reactions": 142
       },
       {
         "title": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.",
@@ -134,94 +139,88 @@
         "title": "Can AI agents maintain our software architecture documentation?",
         "description": "Introduction   With the advent of AI, documentation has taken a more important place than...",
         "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
-        "reactions": 22
+        "reactions": 24
       },
       {
         "title": "Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It)",
         "description": "I audited 1,412 saved notes and found I had reopened fewer than 4% of them. Here is why capture-heavy note systems fail and the 4-rule reset I used to fix mine.",
         "url": "https://dev.to/johnnylemonny/your-second-brain-is-just-a-digital-hoarding-pile-and-how-to-fix-it-3n1o",
         "reactions": 21
+      },
+      {
+        "title": "My Simulation Exaggerated the Cost of My Own Safety Feature",
+        "description": "In my last post, I wrote that checking every sentence before showing it made my RAG system worse...",
+        "url": "https://dev.to/ayush_singh321/my-simulation-exaggerated-the-cost-of-my-own-safety-feature-565p",
+        "reactions": 36
       }
     ]
   },
-  "trends": "Today's tech landscape is defined by a strong drive towards **practical AI/ML application and accessibility**, moving beyond theoretical models to real-world, personalized solutions. This is evident in tools for real-time human pose analysis, autonomous agents in gaming, and dedicated efforts to accelerate machine learning on specific hardware like Apple Silicon, alongside the emergence of cost-effective, open-weights models like Amazon Ergo. Concurrently, there's a significant focus on **hyper-personalized productivity and workflow automation**, with developers building companion tools for established software (Microsoft Office, Adobe Acrobat) and exploring how AI agents can streamline complex tasks like software documentation. However, this push for productivity is tempered by a recognition of challenges in **personal knowledge management**, with discussions around the 'AI Productivity Paradox' and the pitfalls of digital hoarding, highlighting a need for smarter, more integrated systems rather than just accumulation.",
+  "trends": "Today's technology ecosystem highlights a strong intersection between continuous machine learning, autonomous simulation/agents, and practical document workflow automation. In AI and ML, trends are shifting from static fine-tuning toward continuous learning frameworks (like Sthiti), interactive agentic simulation and reasoning error correction (such as StratEdit and Synchro), and specialized multi-modal tasks like physical form analysis and retrieval benchmarking. Meanwhile, productivity and automation focus on bridging the gap between heavy digital hoarding and actual utility, alongside specialized workspace automation for document processing and mobile-first scripting.",
   "ideas": [
     {
-      "title": "AI-Powered Real-time Fitness Form Coach",
-      "difficulty": "Medium",
-      "estimated_hours": 60,
-      "description": "Building on the concept of real-time pose analysis, this project would extend beyond a single exercise (like squats) to offer comprehensive, real-time form feedback and rep counting for a variety of common exercises (e.g., push-ups, lunges, deadlifts). The system would leverage advanced pose estimation models to analyze a user's movements via a webcam or phone camera, providing immediate audio/visual cues for corrections, tracking progress over time, and potentially even suggesting personalized workout plans based on observed form efficiency. This creates a highly personalized and accessible fitness coaching experience.",
-      "tech_stack": [
-        "Python",
-        "OpenCV",
-        "MediaPipe Pose (or similar pose estimation library)",
-        "Flask/FastAPI (backend)",
-        "React/Vue.js (frontend for web interface)",
-        "SQLite/PostgreSQL (data storage)"
-      ],
-      "source_inspiration": "MotionIQ-Squat-analysis (GitHub)",
-      "steps": [
-        "Research and select a robust, efficient pose estimation library (e.g., MediaPipe, OpenPose) capable of real-time processing.",
-        "Develop a Python-based backend service that receives video input (webcam stream or uploaded file) and extracts keypoints.",
-        "Implement exercise-specific logic to analyze keypoint angles and distances for form correction and rep counting (e.g., detecting full range of motion for a push-up).",
-        "Design a simple web-based user interface for displaying real-time feedback, rep counts, and a dashboard for tracking historical performance.",
-        "Add a basic database to store user workout data, progress, and identified common form issues.",
-        "Integrate basic audio/visual feedback mechanisms for real-time guidance during exercise."
-      ]
-    },
-    {
-      "title": "Intelligent 'Second Brain' De-Hoarder & Connector",
-      "difficulty": "Medium",
-      "estimated_hours": 80,
-      "description": "Inspired by the critique of digital hoarding in 'second brain' systems, this project aims to build an intelligent assistant that actively helps users manage their digital knowledge. It would ingest notes, links, and documents from various sources (e.g., Markdown files, browser bookmarks, Notion exports). The system would use NLP to summarize content, identify duplicate or highly similar information, flag rarely accessed items for archiving/deletion, and proactively suggest intelligent connections between disparate pieces of knowledge that the user might not have noticed, turning a 'hoarding pile' into a curated, actionable knowledge graph.",
-      "tech_stack": [
-        "Python",
-        "Flask/FastAPI (backend)",
-        "React/Vue.js (frontend)",
-        "SQLite/PostgreSQL (database)",
-        "NLTK/SpaCy (NLP for text processing, summarization, keyword extraction)",
-        "Sentence-Transformers (for semantic similarity)",
-        "LLM API (e.g., OpenAI, Anthropic) for advanced summarization and relation detection"
-      ],
-      "source_inspiration": "Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It) (Dev.to)",
-      "steps": [
-        "Develop a backend service to ingest and parse various data types (Markdown, plain text, URLs, potentially PDFs via OCR).",
-        "Implement algorithms for detecting exact and semantic duplicates across ingested content.",
-        "Build a system to track access frequency for each item and flag 'stale' or rarely accessed content.",
-        "Utilize NLP techniques (keyword extraction, topic modeling) to generate summaries and identify conceptual links between different notes.",
-        "Design a user interface that presents actionable insights: 'These 3 notes are similar, merge them?', 'This hasn't been opened in 6 months, archive?', 'Here are 5 related notes you might find useful'.",
-        "Implement a simple export and archival system for content flagged for removal or long-term storage."
-      ]
-    },
-    {
-      "title": "Codebase-Aware AI Documentation Agent",
+      "title": "Continuous-Learning Code Review Agent",
       "difficulty": "Hard",
-      "estimated_hours": 100,
-      "description": "This project tackles the challenge of maintaining up-to-date software documentation by creating an AI agent that is deeply aware of a codebase's structure and changes. It would integrate with version control (e.g., Git) to monitor code modifications. Upon detecting relevant changes, the agent would leverage an LLM (local or API-based) to automatically generate, update, or suggest improvements to module, function, or API documentation. The goal is to reduce developer burden, ensure documentation accuracy, and provide developers with a review interface to accept or refine AI-generated suggestions, potentially integrating with existing documentation generators like Sphinx or MkDocs.",
+      "estimated_hours": 24,
+      "description": "Build an intelligent code review companion that updates its internal rule constraints dynamically based on project PR feedback and continuous interaction, avoiding static prompt limitations by utilizing a live adaptation loop inspired by continuous learning and self-correction papers.",
       "tech_stack": [
         "Python",
-        "GitPython (for Git repository interaction)",
-        "LLM API (e.g., OpenAI, Anthropic) or local LLM setup (e.g., Llama.cpp)",
-        "Tree-sitter (for robust code parsing)",
-        "Flask/FastAPI (backend for agent logic and API)",
-        "React/Vue.js (frontend for review interface)",
-        "Docker (for deployment and local LLM management)"
+        "FastAPI",
+        "LangChain",
+        "ChromaDB",
+        "GitHub API"
       ],
-      "source_inspiration": "Can AI agents maintain our software architecture documentation? (Dev.to)",
+      "source_inspiration": "sthiti (Continuous Learning Method) and StratEdit (Weight Edits / Overthinking Fixes)",
       "steps": [
-        "Set up a local or cloud-based LLM inference environment capable of handling code context.",
-        "Develop a system to monitor Git repository changes (e.g., using Git hooks or a CI/CD integration).",
-        "Implement code parsing using a tool like Tree-sitter to extract function signatures, class definitions, and module structures.",
-        "Craft sophisticated prompts for the LLM to generate documentation based on code changes, existing docstrings, and architectural patterns.",
-        "Build a web-based review interface where developers can see proposed documentation updates, compare them to current docs, and accept, reject, or edit.",
-        "Integrate with a common documentation framework (e.g., generate reStructuredText for Sphinx or Markdown for MkDocs) to automatically update documentation files."
+        "Task 1: Set up a FastAPI service that listens to GitHub webhook events for pull request creation and updates.",
+        "Task 2: Implement an evaluation engine that checks pull request diffs against a vector store of architectural patterns and team guidelines.",
+        "Task 3: Build a feedback ingestion loop that parses human code-reviewer comments, automatically updating rule weights or vector-embedded constraints to prevent repeating past code review mistakes.",
+        "Task 4: Package the workflow into an automated GitHub App that posts structured, self-corrected review comments back to the PR."
+      ]
+    },
+    {
+      "title": "AI-Driven Architecture Document Mantis",
+      "difficulty": "Medium",
+      "estimated_hours": 12,
+      "description": "A developer tool that scans your codebase for structure changes and automatically updates your high-level architecture documentation (ADRs, diagrams, and READMEs) via background AI agents, resolving the pain point of stale documentation.",
+      "tech_stack": [
+        "TypeScript",
+        "Node.js",
+        "OpenAI API",
+        "Mermaid.js",
+        "Git hooks"
+      ],
+      "source_inspiration": "Dev.to article: 'Can AI agents maintain our software architecture documentation?'",
+      "steps": [
+        "Task 1: Create a CLI utility that intercepts git commit operations or runs as a pre-push hook to analyze modified files and dependency trees.",
+        "Task 2: Use an LLM agent prompt pipeline to summarize structural changes (e.g., new microservices, modified database models) into bullet points.",
+        "Task 3: Automatically regenerate Mermaid.js architectural sequence and flowchart diagrams based on the updated component relationships.",
+        "Task 4: Open an automatic documentation update branch or commit changes directly to the docs folder with a clear change log summary."
+      ]
+    },
+    {
+      "title": "Minimalist Second Brain 4-Rule Cleaner",
+      "difficulty": "Easy",
+      "estimated_hours": 6,
+      "description": "A productivity micro-app that audits your personal notes or markdown repository, detects digital hoarding (notes never opened or referenced), and prompts you to archive, synthesize, or delete them according to a strict 4-rule framework.",
+      "tech_stack": [
+        "Python",
+        "Streamlit",
+        "Pandas",
+        "Markdown Parser"
+      ],
+      "source_inspiration": "Dev.to article: 'Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It)'",
+      "steps": [
+        "Task 1: Build a local file system crawler in Python that parses a local directory of Markdown notes, extracting metadata like creation date, last modified date, and internal links count.",
+        "Task 2: Implement a scoring algorithm (the 4-rule reset) to flag notes as 'Hoarded' if they have zero outgoing/incoming links and haven't been accessed in over 90 days.",
+        "Task 3: Develop a clean Streamlit dashboard displaying interactive tables of your note health, grouped by active vs. hoarded status.",
+        "Task 4: Add batch actions to automatically archive or distill flagged notes into weekly summary digests."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Dedicate 20-30 minutes daily to exploring one new open-source AI model or ML acceleration technique. Start by reviewing `Awesome-Machine-Learning-Acceleration-On-Apple-Silicon` or reading about `Amazon Ergo` to understand practical model deployments.",
-    "Action 2: Experiment with an AI code assistant (e.g., GitHub Copilot, local LLM with VS Code integration) for a recurring, mundane coding task. Focus on generating boilerplate code, writing test stubs, or drafting docstrings, and evaluate its time-saving potential over a week.",
-    "Action 3: Implement a weekly 'Digital De-Hoard' habit for your personal notes and bookmarks. Spend 15 minutes every Friday reviewing recently saved items, deleting duplicates, archiving anything not used in the last month, or summarizing long reads into concise notes.",
-    "Action 4: Analyze your current software development workflow to identify one repetitive task (e.g., renaming files, running specific build commands, deploying to a local server) that could be automated with a simple script or macro. Spend an hour creating and integrating this automation."
+    "Action 1: Audit your personal note-taking app or knowledge base: delete or archive notes you haven't referenced in the last 6 months to combat digital hoarding.",
+    "Action 2: Write a simple custom pre-commit hook or script to automate repetitive local development tasks, mirroring the mobile and desktop productivity automation trend.",
+    "Action 3: Refactor your main project's README or system architecture file today to ensure it accurately reflects current design decisions.",
+    "Action 4: Time-box your daily deep-work coding session by turning off notifications completely for 90 minutes to combat the modern developer productivity paradox."
   ]
 }
