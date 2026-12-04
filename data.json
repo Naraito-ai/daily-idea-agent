@@ -1,77 +1,53 @@
 {
-  "last_updated": "2026-12-03 05:48:45",
+  "last_updated": "2026-12-04 06:30:20",
   "scraped_sources": {
     "github": [
       {
         "name": "sthiti",
         "owner": "NandhaKishorM",
         "description": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
-        "stars": 100,
+        "stars": 121,
         "url": "https://github.com/NandhaKishorM/sthiti",
-        "category": "AI / ML"
-      },
-      {
-        "name": "neuronia",
-        "owner": "MacWulf",
-        "description": "Learn about neural networks through play! An autonomous AI-driven RPG where a neural adventurer learns to explore, fight, survive, and evolve through reinforcement learning.",
-        "stars": 16,
-        "url": "https://github.com/MacWulf/neuronia",
-        "category": "AI / ML"
-      },
-      {
-        "name": "MotionIQ-Squat-analysis",
-        "owner": "Aashritha-2005",
-        "description": "Real-time squat rep counting and form feedback from pose keypoints (YOLO11-pose + LSTM)",
-        "stars": 16,
-        "url": "https://github.com/Aashritha-2005/MotionIQ-Squat-analysis",
         "category": "AI / ML"
       },
       {
         "name": "nutrigenius-recsys",
         "owner": "TanayHingane",
         "description": "A reproducible Indian recipe search benchmark comparing keyword overlap, TF-IDF, and MiniLM, with a live FastAPI + Next.js demo.",
-        "stars": 13,
+        "stars": 42,
         "url": "https://github.com/TanayHingane/nutrigenius-recsys",
+        "category": "AI / ML"
+      },
+      {
+        "name": "neuronia",
+        "owner": "MacWulf",
+        "description": "Learn about neural networks through play! An autonomous AI-driven RPG where a neural adventurer learns to explore, fight, survive, and evolve through reinforcement learning.",
+        "stars": 17,
+        "url": "https://github.com/MacWulf/neuronia",
         "category": "AI / ML"
       },
       {
         "name": "prompt-engineering-guide",
         "owner": "AI-Prompt-Development",
         "description": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-source LLMs",
-        "stars": 11,
+        "stars": 12,
         "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
         "category": "AI / ML"
       },
       {
-        "name": "microsoft-office-dabalor",
-        "owner": "EMAHUS18",
-        "description": "Manage Office documents with Dabalor, a Microsoft Office companion tool.",
-        "stars": 178,
-        "url": "https://github.com/EMAHUS18/microsoft-office-dabalor",
-        "category": "Automation / Productivity"
+        "name": "ai-prompt-development.github.io",
+        "owner": "AI-Prompt-Development",
+        "description": "Official site — Open-source prompt engineering guides and LLM optimization resources",
+        "stars": 11,
+        "url": "https://github.com/AI-Prompt-Development/ai-prompt-development.github.io",
+        "category": "AI / ML"
       },
       {
-        "name": "acrobat-pro-ranomar-pdf-workspace",
-        "owner": "Atrophys",
-        "description": "Acrobat Pro Ranomar Pdf Workspace structures document review, editing, and export workflows.",
-        "stars": 176,
-        "url": "https://github.com/Atrophys/acrobat-pro-ranomar-pdf-workspace",
-        "category": "Automation / Productivity"
-      },
-      {
-        "name": "microsoft-office-pro-madamir",
-        "owner": "Hemanthanguru",
-        "description": "Build and manage documents with Microsoft Office Pro Madamir productivity tools.",
-        "stars": 175,
-        "url": "https://github.com/Hemanthanguru/microsoft-office-pro-madamir",
-        "category": "Automation / Productivity"
-      },
-      {
-        "name": "RevolutionMobile",
-        "owner": "nosyliam",
-        "description": "Bee Swarm Simulator macro for Android. Free Roblox BSS macro for phones and tablets: gathers, makes honey and collects dispensers with no PC, no root and no emulator.",
-        "stars": 98,
-        "url": "https://github.com/nosyliam/RevolutionMobile",
+        "name": "phonebox-pro",
+        "owner": "NinjaStation",
+        "description": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
+        "stars": 209,
+        "url": "https://github.com/NinjaStation/phonebox-pro",
         "category": "Automation / Productivity"
       },
       {
@@ -81,54 +57,87 @@
         "stars": 87,
         "url": "https://github.com/ojytebuwolakoru/reddit-scraper",
         "category": "Automation / Productivity"
+      },
+      {
+        "name": "fortnite-skin-resp-swapper",
+        "owner": "Binaryium78597",
+        "description": "Fortnite-Skin-Swapper: Standalone 2026 Setup, Ready to Run",
+        "stars": 57,
+        "url": "https://github.com/Binaryium78597/fortnite-skin-resp-swapper",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "JobPilot",
+        "owner": "MaTouNB",
+        "description": "Agent-native local job search runtime, dual-layer state machine, live SSE UI, and silent Safari/Chrome driver for BOSS Zhipin",
+        "stars": 33,
+        "url": "https://github.com/MaTouNB/JobPilot",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "android-ui-automation-skill",
+        "owner": "zxfsadly",
+        "description": "把 Android 手机上的重复点按流程做成脚本：adb 注入点击 + uiautomator 读屏，附 AutoJs6 MCP 客户端与踩坑清单",
+        "stars": 21,
+        "url": "https://github.com/zxfsadly/android-ui-automation-skill",
+        "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-        "score": 612
+        "title": "I quit big tech to build with AI",
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "score": 369
       },
       {
-        "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
-        "url": "https://github.com/dellarb/registreasy",
-        "score": 4
+        "title": "How far behind are open-weight models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "score": 608
+      },
+      {
+        "title": "Rex is now available to everyone",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "score": 786
+      },
+      {
+        "title": "Post-quantum key exchange in Tailscale v1.106",
+        "url": "https://tailscale.com/blog/pqc-key-exchange",
+        "score": 383
+      },
+      {
+        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "score": 465
       }
     ],
     "arxiv": [
       {
-        "title": "Synchro: Learning a Unified Video World Model with View-Time Autoregression",
-        "summary": "Single-player, multi-player, and source-video-based world exploration share a common challenge in modeling and managing observation context across views and time. We introduce Synchro, a video world m...",
-        "url": "http://arxiv.org/abs/2612.04228v1"
+        "title": "Agentic Geometric Perception",
+        "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
+        "url": "http://arxiv.org/abs/2612.06322v1"
       },
       {
-        "title": "Additive write-time verification corrects early-committed visual errors",
-        "summary": "An early mistake during decoding can become a premise for later predictions. Subsequent clauses or turns then stay consistent with that mistake even when the source image or text remains in view, so e...",
-        "url": "http://arxiv.org/abs/2612.04227v1"
+        "title": "Linear? Representation? Hypothesis?",
+        "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil...",
+        "url": "http://arxiv.org/abs/2612.06321v1"
       },
       {
-        "title": "DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?",
-        "summary": "World models have become capable simulators, but they are evaluated almost exclusively on held-out rollouts from the domain they were trained on. A small domain shift, such as a new map of the same ga...",
-        "url": "http://arxiv.org/abs/2612.04225v1"
+        "title": "Learning to Learn Experiential Knowledge",
+        "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl...",
+        "url": "http://arxiv.org/abs/2612.06319v1"
       },
       {
-        "title": "Generalist Terminal-Use Agents for Event Extraction in Aviation Accident Investigations",
-        "summary": "Generalist terminal-use agents can operate over heterogeneous aviation investigation evidence, but converting that evidence into standardized safety codes remains difficult. We evaluate two model back...",
-        "url": "http://arxiv.org/abs/2612.04222v1"
+        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+        "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
+        "url": "http://arxiv.org/abs/2612.06318v1"
       },
       {
-        "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
-        "summary": "Long chain-of-thought reasoning models suffer from severe overthinking, which inflates latency and causes repeated self-doubt that triggers looping truncations and self-overturns. Existing decoding tr...",
-        "url": "http://arxiv.org/abs/2612.04220v1"
+        "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+        "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi...",
+        "url": "http://arxiv.org/abs/2612.06312v1"
       }
     ],
     "devto": [
-      {
-        "title": "Nostalgia and the AI Productivity Paradox",
-        "description": "There is something strangely nostalgic about November 2026.  GTA VI has finally arrived after 13...",
-        "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
-        "reactions": 142
-      },
       {
         "title": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.",
         "description": "\"We write to taste life twice, in the moment and in retrospect.\" — Anaïs Nin   I was wondering...",
@@ -136,91 +145,101 @@
         "reactions": 61
       },
       {
+        "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
+        "description": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead.",
+        "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+        "reactions": 43
+      },
+      {
+        "title": "🛠️🐈 Catbot's Job Hunting Tool",
+        "description": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
+        "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
+        "reactions": 28
+      },
+      {
         "title": "Can AI agents maintain our software architecture documentation?",
         "description": "Introduction   With the advent of AI, documentation has taken a more important place than...",
         "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
-        "reactions": 24
+        "reactions": 26
       },
       {
-        "title": "Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It)",
-        "description": "I audited 1,412 saved notes and found I had reopened fewer than 4% of them. Here is why capture-heavy note systems fail and the 4-rule reset I used to fix mine.",
-        "url": "https://dev.to/johnnylemonny/your-second-brain-is-just-a-digital-hoarding-pile-and-how-to-fix-it-3n1o",
-        "reactions": 21
-      },
-      {
-        "title": "My Simulation Exaggerated the Cost of My Own Safety Feature",
-        "description": "In my last post, I wrote that checking every sentence before showing it made my RAG system worse...",
-        "url": "https://dev.to/ayush_singh321/my-simulation-exaggerated-the-cost-of-my-own-safety-feature-565p",
-        "reactions": 36
+        "title": "Why I Switched from Linux Mint to Debian 13 🐧",
+        "description": "Overview   There comes a point in every Linux journey where the distro that taught you...",
+        "url": "https://dev.to/playfulprogramming/why-i-switched-from-linux-mint-to-debian-13-4lh0",
+        "reactions": 16
       }
     ]
   },
-  "trends": "Today's technology ecosystem highlights a strong intersection between continuous machine learning, autonomous simulation/agents, and practical document workflow automation. In AI and ML, trends are shifting from static fine-tuning toward continuous learning frameworks (like Sthiti), interactive agentic simulation and reasoning error correction (such as StratEdit and Synchro), and specialized multi-modal tasks like physical form analysis and retrieval benchmarking. Meanwhile, productivity and automation focus on bridging the gap between heavy digital hoarding and actual utility, alongside specialized workspace automation for document processing and mobile-first scripting.",
+  "trends": "Today's tech ecosystem centers heavily on continuous learning AI models that adapt while in use (moving beyond static fine-tuning), agentic automation workflows across platforms (such as local job search runtimes and mobile UI automation scripts), and memory-efficient deployment patterns for open-weight multimodal models. Simultaneously, the community is re-evaluating personal knowledge management, moving away from passive bookmark hoarding toward active, agent-driven insight synthesis and task execution.",
   "ideas": [
     {
       "title": "Continuous-Learning Code Review Agent",
       "difficulty": "Hard",
-      "estimated_hours": 24,
-      "description": "Build an intelligent code review companion that updates its internal rule constraints dynamically based on project PR feedback and continuous interaction, avoiding static prompt limitations by utilizing a live adaptation loop inspired by continuous learning and self-correction papers.",
+      "estimated_hours": 12,
+      "description": "Build an intelligent code review agent that continuously accumulates experiential knowledge from every pull request it reviews. Instead of relying on a static prompt or fine-tuned model, it converts past review trajectories, human rejections, and stylistic corrections into a local vector database of reusable rules, ensuring it adapts to your team's evolving codebase style dynamically.",
       "tech_stack": [
         "Python",
         "FastAPI",
         "LangChain",
         "ChromaDB",
-        "GitHub API"
+        "GitHub API",
+        "Open-weight LLM"
       ],
-      "source_inspiration": "sthiti (Continuous Learning Method) and StratEdit (Weight Edits / Overthinking Fixes)",
+      "source_inspiration": "sthiti (GitHub) & Learning to Learn Experiential Knowledge (arXiv)",
       "steps": [
-        "Task 1: Set up a FastAPI service that listens to GitHub webhook events for pull request creation and updates.",
-        "Task 2: Implement an evaluation engine that checks pull request diffs against a vector store of architectural patterns and team guidelines.",
-        "Task 3: Build a feedback ingestion loop that parses human code-reviewer comments, automatically updating rule weights or vector-embedded constraints to prevent repeating past code review mistakes.",
-        "Task 4: Package the workflow into an automated GitHub App that posts structured, self-corrected review comments back to the PR."
+        "Task 1: Set up a GitHub webhook listener using FastAPI to capture Pull Request code diffs and subsequent human reviewer feedback.",
+        "Task 2: Implement a vector storage layer using ChromaDB to store past code diff corrections and reviewer comments as experiential knowledge embeddings.",
+        "Task 3: Create an agent pipeline that queries the experiential knowledge store before generating a code review response for any incoming PR.",
+        "Task 4: Build a feedback ingestion loop that parses developer reactions/edits to the agent's review and appends new generalized rules back to the database."
       ]
     },
     {
-      "title": "AI-Driven Architecture Document Mantis",
+      "title": "Android UI Task Automation Companion",
       "difficulty": "Medium",
-      "estimated_hours": 12,
-      "description": "A developer tool that scans your codebase for structure changes and automatically updates your high-level architecture documentation (ADRs, diagrams, and READMEs) via background AI agents, resolving the pain point of stale documentation.",
+      "estimated_hours": 8,
+      "description": "Develop a lightweight desktop and mobile companion utility that leverages ADB (Android Debug Bridge) and UIAutomator to convert repetitive mobile app interactions into repeatable automation scripts. Wrap this with a local Model Context Protocol (MCP) server so you can trigger and monitor custom mobile routines using natural language commands.",
+      "tech_stack": [
+        "Python",
+        "ADB",
+        "UIAutomator2",
+        "FastAPI",
+        "MCP SDK",
+        "Next.js"
+      ],
+      "source_inspiration": "android-ui-automation-skill & phonebox-pro (GitHub)",
+      "steps": [
+        "Task 1: Configure a Python-based wrapper around ADB commands to handle device screen state reading, tap injection, and text input.",
+        "Task 2: Build a script recorder that logs coordinate-based user touch streams and outputs structured JSON automation steps.",
+        "Task 3: Expose the automation workflows via a local Model Context Protocol (MCP) server so local LLM clients can execute them safely.",
+        "Task 4: Construct a minimal Next.js web dashboard to monitor connected device streams, view execution logs, and trigger routines manually."
+      ]
+    },
+    {
+      "title": "Active Knowledge Purge & Synthesis Engine",
+      "difficulty": "Easy",
+      "estimated_hours": 5,
+      "description": "Create an automated RSS and bookmark auditing tool that prevents 'link hoarding'. Instead of saving articles for later, the tool fetches unread links, generates structured bullet-point summaries, forces a micro-quiz or action item extraction, and archives or deletes items that haven't been synthesized within 14 days.",
       "tech_stack": [
         "TypeScript",
         "Node.js",
-        "OpenAI API",
-        "Mermaid.js",
-        "Git hooks"
+        "Express",
+        "Cheerio",
+        "OpenAI API / Local LLM",
+        "SQLite"
       ],
-      "source_inspiration": "Dev.to article: 'Can AI agents maintain our software architecture documentation?'",
+      "source_inspiration": "Your 400 Bookmarked Articles Are Not a Knowledge Base (Dev.to)",
       "steps": [
-        "Task 1: Create a CLI utility that intercepts git commit operations or runs as a pre-push hook to analyze modified files and dependency trees.",
-        "Task 2: Use an LLM agent prompt pipeline to summarize structural changes (e.g., new microservices, modified database models) into bullet points.",
-        "Task 3: Automatically regenerate Mermaid.js architectural sequence and flowchart diagrams based on the updated component relationships.",
-        "Task 4: Open an automatic documentation update branch or commit changes directly to the docs folder with a clear change log summary."
-      ]
-    },
-    {
-      "title": "Minimalist Second Brain 4-Rule Cleaner",
-      "difficulty": "Easy",
-      "estimated_hours": 6,
-      "description": "A productivity micro-app that audits your personal notes or markdown repository, detects digital hoarding (notes never opened or referenced), and prompts you to archive, synthesize, or delete them according to a strict 4-rule framework.",
-      "tech_stack": [
-        "Python",
-        "Streamlit",
-        "Pandas",
-        "Markdown Parser"
-      ],
-      "source_inspiration": "Dev.to article: 'Your Second Brain Is Just A Digital Hoarding Pile (And How To Fix It)'",
-      "steps": [
-        "Task 1: Build a local file system crawler in Python that parses a local directory of Markdown notes, extracting metadata like creation date, last modified date, and internal links count.",
-        "Task 2: Implement a scoring algorithm (the 4-rule reset) to flag notes as 'Hoarded' if they have zero outgoing/incoming links and haven't been accessed in over 90 days.",
-        "Task 3: Develop a clean Streamlit dashboard displaying interactive tables of your note health, grouped by active vs. hoarded status.",
-        "Task 4: Add batch actions to automatically archive or distill flagged notes into weekly summary digests."
+        "Task 1: Build a CLI or web app endpoint to ingest URLs from browser exports, Pocket, or manual entry and save them to a local SQLite database with timestamps.",
+        "Task 2: Write a web scraper using Cheerio to extract clean article body text from ingested links.",
+        "Task 3: Integrate an LLM prompt pipeline to convert the article text into 3 core takeaways and 1 actionable developer habit.",
+        "Task 4: Implement a cron-style clean-up routine that flags un-synthesized articles older than 14 days for automatic archival or deletion."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your personal note-taking app or knowledge base: delete or archive notes you haven't referenced in the last 6 months to combat digital hoarding.",
-    "Action 2: Write a simple custom pre-commit hook or script to automate repetitive local development tasks, mirroring the mobile and desktop productivity automation trend.",
-    "Action 3: Refactor your main project's README or system architecture file today to ensure it accurately reflects current design decisions.",
-    "Action 4: Time-box your daily deep-work coding session by turning off notifications completely for 90 minutes to combat the modern developer productivity paradox."
+    "Action 1: Audit your browser bookmarks and instantly delete or archive any article saved over 30 days ago that you have not referenced.",
+    "Action 2: Replace manual repetitive testing on physical mobile devices by writing a simple 10-line ADB bash automation script today.",
+    "Action 3: Update your system prompt templates or engineering guidelines to explicitly log mistakes and turn them into reusable project rules.",
+    "Action 4: Set up a dedicated local log or diary entry at the end of your coding sessions to capture architectural decisions while they are fresh."
   ]
 }
