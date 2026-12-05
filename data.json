@@ -1,12 +1,20 @@
 {
-  "last_updated": "2026-12-04 06:30:20",
+  "last_updated": "2026-12-05 14:50:24",
   "scraped_sources": {
     "github": [
       {
+        "name": "ai-crypto-signals",
+        "owner": "Oiltheexemplify",
+        "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
+        "stars": 180,
+        "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+        "category": "AI / ML"
+      },
+      {
         "name": "sthiti",
         "owner": "NandhaKishorM",
-        "description": "A training method beyond fine-tuning: models that keep learning in use, with every change checked. An open project on safe superintelligence from Embedding Space.",
-        "stars": 121,
+        "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
+        "stars": 142,
         "url": "https://github.com/NandhaKishorM/sthiti",
         "category": "AI / ML"
       },
@@ -14,7 +22,7 @@
         "name": "nutrigenius-recsys",
         "owner": "TanayHingane",
         "description": "A reproducible Indian recipe search benchmark comparing keyword overlap, TF-IDF, and MiniLM, with a live FastAPI + Next.js demo.",
-        "stars": 42,
+        "stars": 49,
         "url": "https://github.com/TanayHingane/nutrigenius-recsys",
         "category": "AI / ML"
       },
@@ -27,34 +35,42 @@
         "category": "AI / ML"
       },
       {
-        "name": "prompt-engineering-guide",
-        "owner": "AI-Prompt-Development",
-        "description": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-source LLMs",
-        "stars": 12,
-        "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
-        "category": "AI / ML"
-      },
-      {
-        "name": "ai-prompt-development.github.io",
-        "owner": "AI-Prompt-Development",
-        "description": "Official site — Open-source prompt engineering guides and LLM optimization resources",
-        "stars": 11,
-        "url": "https://github.com/AI-Prompt-Development/ai-prompt-development.github.io",
+        "name": "road-to-kaust",
+        "owner": "Molkaat",
+        "description": "Every route into KAUST, with official apply links and verified deadlines.",
+        "stars": 15,
+        "url": "https://github.com/Molkaat/road-to-kaust",
         "category": "AI / ML"
       },
       {
         "name": "phonebox-pro",
         "owner": "NinjaStation",
         "description": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
-        "stars": 209,
+        "stars": 214,
         "url": "https://github.com/NinjaStation/phonebox-pro",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "website-downloader",
+        "owner": "vitalik3-code",
+        "description": "Python script to capture full websites and all assets for local offline use",
+        "stars": 121,
+        "url": "https://github.com/vitalik3-code/website-downloader",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "openfang-auto-clip",
+        "owner": "B3D-Makers",
+        "description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
+        "stars": 119,
+        "url": "https://github.com/B3D-Makers/openfang-auto-clip",
         "category": "Automation / Productivity"
       },
       {
         "name": "reddit-scraper",
         "owner": "ojytebuwolakoru",
         "description": "Search Reddit posts and comments by keyword or paste a public Reddit link. Export comment threads, subreddit posts, user posts and comments, profiles, and media metadata to JSON, CSV, or Excel.",
-        "stars": 87,
+        "stars": 88,
         "url": "https://github.com/ojytebuwolakoru/reddit-scraper",
         "category": "Automation / Productivity"
       },
@@ -65,49 +81,23 @@
         "stars": 57,
         "url": "https://github.com/Binaryium78597/fortnite-skin-resp-swapper",
         "category": "Automation / Productivity"
-      },
-      {
-        "name": "JobPilot",
-        "owner": "MaTouNB",
-        "description": "Agent-native local job search runtime, dual-layer state machine, live SSE UI, and silent Safari/Chrome driver for BOSS Zhipin",
-        "stars": 33,
-        "url": "https://github.com/MaTouNB/JobPilot",
-        "category": "Automation / Productivity"
-      },
-      {
-        "name": "android-ui-automation-skill",
-        "owner": "zxfsadly",
-        "description": "把 Android 手机上的重复点按流程做成脚本：adb 注入点击 + uiautomator 读屏，附 AutoJs6 MCP 客户端与踩坑清单",
-        "stars": 21,
-        "url": "https://github.com/zxfsadly/android-ui-automation-skill",
-        "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "I quit big tech to build with AI",
-        "url": "https://drawsolve.com/blog/building-with-ai",
-        "score": 369
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
+        "score": 707
       },
       {
-        "title": "How far behind are open-weight models?",
-        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-        "score": 608
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
+        "score": 950
       },
       {
-        "title": "Rex is now available to everyone",
-        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-        "score": 786
-      },
-      {
-        "title": "Post-quantum key exchange in Tailscale v1.106",
-        "url": "https://tailscale.com/blog/pqc-key-exchange",
-        "score": 383
-      },
-      {
-        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-        "score": 465
+        "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+        "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+        "score": 152
       }
     ],
     "arxiv": [
@@ -139,22 +129,22 @@
     ],
     "devto": [
       {
-        "title": "I Opened My Diary to Solve His Problem. He Didn't Expect What He Saw.",
-        "description": "\"We write to taste life twice, in the moment and in retrospect.\" — Anaïs Nin   I was wondering...",
-        "url": "https://dev.to/thethirdcup/i-opened-my-diary-to-solve-his-problem-he-didnt-expect-what-he-saw-4ici",
-        "reactions": 61
+        "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+        "description": "Here's a simplified look at what happens behind the scenes when an AI agent works:   You type a...",
+        "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+        "reactions": 95
       },
       {
         "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
         "description": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead.",
         "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
-        "reactions": 43
+        "reactions": 54
       },
       {
         "title": "🛠️🐈 Catbot's Job Hunting Tool",
         "description": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
         "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
-        "reactions": 28
+        "reactions": 31
       },
       {
         "title": "Can AI agents maintain our software architecture documentation?",
@@ -163,83 +153,79 @@
         "reactions": 26
       },
       {
-        "title": "Why I Switched from Linux Mint to Debian 13 🐧",
-        "description": "Overview   There comes a point in every Linux journey where the distro that taught you...",
-        "url": "https://dev.to/playfulprogramming/why-i-switched-from-linux-mint-to-debian-13-4lh0",
-        "reactions": 16
+        "title": "Do I need a laptop with a lot of RAM in 2026?",
+        "description": "Right now, I am on an 11th Gen Intel i5 Dell laptop with Intel Iris Xe graphics and 16GB of RAM. I...",
+        "url": "https://dev.to/dannwaneri/do-i-need-a-laptop-with-a-lot-of-ram-in-2026-2nc3",
+        "reactions": 24
       }
     ]
   },
-  "trends": "Today's tech ecosystem centers heavily on continuous learning AI models that adapt while in use (moving beyond static fine-tuning), agentic automation workflows across platforms (such as local job search runtimes and mobile UI automation scripts), and memory-efficient deployment patterns for open-weight multimodal models. Simultaneously, the community is re-evaluating personal knowledge management, moving away from passive bookmark hoarding toward active, agent-driven insight synthesis and task execution.",
+  "trends": "Today's tech landscape is defined by the shift towards autonomous, self-improving AI agents and continuous learning architectures. In AI/ML, there is a strong focus on experiential knowledge accumulation, continuous fact-retention models, and agentic tool use. In automation and productivity, developers are maximizing local hardware utility—converting old Android devices into control panels, leveraging scrapers for localized knowledge bases, and questioning passive bookmarking habits in favor of active synthesis.",
   "ideas": [
     {
-      "title": "Continuous-Learning Code Review Agent",
-      "difficulty": "Hard",
+      "title": "Continuous-Learning Dev Doc Assistant",
+      "difficulty": "Medium",
       "estimated_hours": 12,
-      "description": "Build an intelligent code review agent that continuously accumulates experiential knowledge from every pull request it reviews. Instead of relying on a static prompt or fine-tuned model, it converts past review trajectories, human rejections, and stylistic corrections into a local vector database of reusable rules, ensuring it adapts to your team's evolving codebase style dynamically.",
+      "description": "A developer documentation companion that continuously learns from code commits and developer feedback. Instead of relying solely on static documentation or forgetting past interactions, it retains structured project facts over time and exposes them via a local API or CLI.",
       "tech_stack": [
         "Python",
         "FastAPI",
         "LangChain",
         "ChromaDB",
-        "GitHub API",
-        "Open-weight LLM"
+        "GitPython"
       ],
-      "source_inspiration": "sthiti (GitHub) & Learning to Learn Experiential Knowledge (arXiv)",
+      "source_inspiration": "sthiti (Language model that keeps learning and forgets nothing) & Dev.to article on AI maintaining architecture documentation",
       "steps": [
-        "Task 1: Set up a GitHub webhook listener using FastAPI to capture Pull Request code diffs and subsequent human reviewer feedback.",
-        "Task 2: Implement a vector storage layer using ChromaDB to store past code diff corrections and reviewer comments as experiential knowledge embeddings.",
-        "Task 3: Create an agent pipeline that queries the experiential knowledge store before generating a code review response for any incoming PR.",
-        "Task 4: Build a feedback ingestion loop that parses developer reactions/edits to the agent's review and appends new generalized rules back to the database."
+        "Task 1: Initialize a Python FastAPI service that ingests local git repository commit history and changed files.",
+        "Task 2: Build an incremental extraction pipeline that identifies architectural decisions and patterns from diffs using a lightweight local LLM.",
+        "Task 3: Implement a persistent vector and metadata store that appends facts dynamically without dropping past historical context.",
+        "Task 4: Create a CLI wrapper that allows developers to query current architectural choices and inject context directly into prompt workflows."
       ]
     },
     {
-      "title": "Android UI Task Automation Companion",
-      "difficulty": "Medium",
+      "title": "Hardware Control Deck Companion for Devs",
+      "difficulty": "Easy",
       "estimated_hours": 8,
-      "description": "Develop a lightweight desktop and mobile companion utility that leverages ADB (Android Debug Bridge) and UIAutomator to convert repetitive mobile app interactions into repeatable automation scripts. Wrap this with a local Model Context Protocol (MCP) server so you can trigger and monitor custom mobile routines using natural language commands.",
+      "description": "A cross-platform companion app that transforms an old Android phone or tablet into a physical macro and telemetry deck for developers, displaying real-time CI/CD pipeline statuses, local Docker containers, and system resources.",
+      "tech_stack": [
+        "Node.js",
+        "Electron",
+        "React",
+        "WebSockets",
+        "Android (PWA or Plugin SDK)"
+      ],
+      "source_inspiration": "phonebox-pro (Turn an old Android phone into a desk panel and touch control deck)",
+      "steps": [
+        "Task 1: Set up a lightweight Node.js backend runner that monitors local Docker containers, active Git branches, and CPU/RAM usage.",
+        "Task 2: Establish a real-time WebSocket server to broadcast system telemetry and build states to connected companion clients.",
+        "Task 3: Build a responsive React frontend dashboard optimized for mobile/tablet touch screens with quick-action trigger buttons (e.g., restart services, run tests).",
+        "Task 4: Package the companion application for local deployment and test connectivity from a secondary mobile device."
+      ]
+    },
+    {
+      "title": "Active Knowledge Synthesizer & Bookmark Purger",
+      "difficulty": "Easy",
+      "estimated_hours": 6,
+      "description": "An automation script that intercepts bookmarks or saved articles, automatically scrapes their content, passes them through an AI summarization and active-recall test generator, and pushes actionable cards into a personal Kanban board rather than letting them rot in an unread list.",
       "tech_stack": [
         "Python",
-        "ADB",
-        "UIAutomator2",
-        "FastAPI",
-        "MCP SDK",
-        "Next.js"
+        "BeautifulSoup / Playwright",
+        "OpenAI API or Local Ollama",
+        "Notion API or Trello API"
       ],
-      "source_inspiration": "android-ui-automation-skill & phonebox-pro (GitHub)",
+      "source_inspiration": "Dev.to article 'Your 400 Bookmarked Articles Are Not a Knowledge Base' & website-downloader/reddit-scraper",
       "steps": [
-        "Task 1: Configure a Python-based wrapper around ADB commands to handle device screen state reading, tap injection, and text input.",
-        "Task 2: Build a script recorder that logs coordinate-based user touch streams and outputs structured JSON automation steps.",
-        "Task 3: Expose the automation workflows via a local Model Context Protocol (MCP) server so local LLM clients can execute them safely.",
-        "Task 4: Construct a minimal Next.js web dashboard to monitor connected device streams, view execution logs, and trigger routines manually."
-      ]
-    },
-    {
-      "title": "Active Knowledge Purge & Synthesis Engine",
-      "difficulty": "Easy",
-      "estimated_hours": 5,
-      "description": "Create an automated RSS and bookmark auditing tool that prevents 'link hoarding'. Instead of saving articles for later, the tool fetches unread links, generates structured bullet-point summaries, forces a micro-quiz or action item extraction, and archives or deletes items that haven't been synthesized within 14 days.",
-      "tech_stack": [
-        "TypeScript",
-        "Node.js",
-        "Express",
-        "Cheerio",
-        "OpenAI API / Local LLM",
-        "SQLite"
-      ],
-      "source_inspiration": "Your 400 Bookmarked Articles Are Not a Knowledge Base (Dev.to)",
-      "steps": [
-        "Task 1: Build a CLI or web app endpoint to ingest URLs from browser exports, Pocket, or manual entry and save them to a local SQLite database with timestamps.",
-        "Task 2: Write a web scraper using Cheerio to extract clean article body text from ingested links.",
-        "Task 3: Integrate an LLM prompt pipeline to convert the article text into 3 core takeaways and 1 actionable developer habit.",
-        "Task 4: Implement a cron-style clean-up routine that flags un-synthesized articles older than 14 days for automatic archival or deletion."
+        "Task 1: Build a URL ingestion script that accepts a list of saved bookmarks or browser exports.",
+        "Task 2: Implement a web scraping utility using Playwright to extract clean text content, stripping ads and clutter.",
+        "Task 3: Write an AI extraction module to distill the core architectural or productivity takeaway into a 3-bullet point summary and one actionable habit.",
+        "Task 4: Integrate with a task manager API (like Notion or GitHub Projects) to automatically create a concrete execution card for the user."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your browser bookmarks and instantly delete or archive any article saved over 30 days ago that you have not referenced.",
-    "Action 2: Replace manual repetitive testing on physical mobile devices by writing a simple 10-line ADB bash automation script today.",
-    "Action 3: Update your system prompt templates or engineering guidelines to explicitly log mistakes and turn them into reusable project rules.",
-    "Action 4: Set up a dedicated local log or diary entry at the end of your coding sessions to capture architectural decisions while they are fresh."
+    "Action 1: Audit your browser bookmarks today; delete or archive any link you haven't opened or acted upon in the last 30 days.",
+    "Action 2: Repurpose an old Android phone or spare tablet lying around your desk into a dedicated system monitor or quick-command deck using open-source remote control tools.",
+    "Action 3: Set up a local LLM or Ollama instance on your machine to experiment with running offline automation scripts without hitting API rate limits or incurring costs.",
+    "Action 4: Replace one manual documentation chore this week by writing a lightweight script that automatically logs architectural decisions from your git commit messages."
   ]
 }
