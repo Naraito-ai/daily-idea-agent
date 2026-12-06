@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-05 14:50:24",
+  "last_updated": "2026-12-06 14:49:19",
   "scraped_sources": {
     "github": [
       {
         "name": "ai-crypto-signals",
         "owner": "Oiltheexemplify",
         "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-        "stars": 180,
+        "stars": 178,
         "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
         "category": "AI / ML"
       },
@@ -14,39 +14,39 @@
         "name": "sthiti",
         "owner": "NandhaKishorM",
         "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
-        "stars": 142,
+        "stars": 159,
         "url": "https://github.com/NandhaKishorM/sthiti",
-        "category": "AI / ML"
-      },
-      {
-        "name": "nutrigenius-recsys",
-        "owner": "TanayHingane",
-        "description": "A reproducible Indian recipe search benchmark comparing keyword overlap, TF-IDF, and MiniLM, with a live FastAPI + Next.js demo.",
-        "stars": 49,
-        "url": "https://github.com/TanayHingane/nutrigenius-recsys",
-        "category": "AI / ML"
-      },
-      {
-        "name": "neuronia",
-        "owner": "MacWulf",
-        "description": "Learn about neural networks through play! An autonomous AI-driven RPG where a neural adventurer learns to explore, fight, survive, and evolve through reinforcement learning.",
-        "stars": 17,
-        "url": "https://github.com/MacWulf/neuronia",
         "category": "AI / ML"
       },
       {
         "name": "road-to-kaust",
         "owner": "Molkaat",
         "description": "Every route into KAUST, with official apply links and verified deadlines.",
-        "stars": 15,
+        "stars": 17,
         "url": "https://github.com/Molkaat/road-to-kaust",
+        "category": "AI / ML"
+      },
+      {
+        "name": "prompt-engineering-guide",
+        "owner": "AI-Prompt-Development",
+        "description": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-source LLMs",
+        "stars": 12,
+        "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
+        "category": "AI / ML"
+      },
+      {
+        "name": "ai-prompt-development.github.io",
+        "owner": "AI-Prompt-Development",
+        "description": "Official site — Open-source prompt engineering guides and LLM optimization resources",
+        "stars": 11,
+        "url": "https://github.com/AI-Prompt-Development/ai-prompt-development.github.io",
         "category": "AI / ML"
       },
       {
         "name": "phonebox-pro",
         "owner": "NinjaStation",
         "description": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
-        "stars": 214,
+        "stars": 217,
         "url": "https://github.com/NinjaStation/phonebox-pro",
         "category": "Automation / Productivity"
       },
@@ -62,42 +62,52 @@
         "name": "openfang-auto-clip",
         "owner": "B3D-Makers",
         "description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
-        "stars": 119,
+        "stars": 120,
         "url": "https://github.com/B3D-Makers/openfang-auto-clip",
         "category": "Automation / Productivity"
       },
       {
-        "name": "reddit-scraper",
-        "owner": "ojytebuwolakoru",
-        "description": "Search Reddit posts and comments by keyword or paste a public Reddit link. Export comment threads, subreddit posts, user posts and comments, profiles, and media metadata to JSON, CSV, or Excel.",
-        "stars": 88,
-        "url": "https://github.com/ojytebuwolakoru/reddit-scraper",
+        "name": "keyshot-pro-win",
+        "owner": "Anillab6030",
+        "description": "KeyShot - 3D rendering and animation software for real-time ray tracing, material editing and product visualization on Windows 10/11",
+        "stars": 117,
+        "url": "https://github.com/Anillab6030/keyshot-pro-win",
         "category": "Automation / Productivity"
       },
       {
-        "name": "fortnite-skin-resp-swapper",
-        "owner": "Binaryium78597",
-        "description": "Fortnite-Skin-Swapper: Standalone 2026 Setup, Ready to Run",
-        "stars": 57,
-        "url": "https://github.com/Binaryium78597/fortnite-skin-resp-swapper",
+        "name": "esko-automation-engine",
+        "owner": "RockDev4154",
+        "description": "Esko Automation Engine: prepress workflow automation server for Windows 10/11, with job ticket automation, file normalization, imposition planning and output device routing for packaging and label production teams.",
+        "stars": 114,
+        "url": "https://github.com/RockDev4154/esko-automation-engine",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "My OpenAI Dot made a discovery without me asking",
-        "url": "https://echo.ls/dots-cwc/",
-        "score": 707
+        "title": "LLM UI Smells and How to Avoid Them",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "score": 70
       },
       {
-        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "url": "https://an.dywa.ng/ecc.html",
-        "score": 950
+        "title": "Local models are good enough now",
+        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+        "score": 64
       },
       {
-        "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-        "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-        "score": 152
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "score": 1168
+      },
+      {
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "score": 312
+      },
+      {
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "score": 245
       }
     ],
     "arxiv": [
@@ -132,100 +142,104 @@
         "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
         "description": "Here's a simplified look at what happens behind the scenes when an AI agent works:   You type a...",
         "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-        "reactions": 95
+        "reactions": 111
       },
       {
         "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
         "description": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead.",
         "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
-        "reactions": 54
+        "reactions": 55
       },
       {
         "title": "🛠️🐈 Catbot's Job Hunting Tool",
         "description": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
         "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
-        "reactions": 31
+        "reactions": 39
       },
       {
-        "title": "Can AI agents maintain our software architecture documentation?",
-        "description": "Introduction   With the advent of AI, documentation has taken a more important place than...",
-        "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
-        "reactions": 26
+        "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
+        "description": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...",
+        "url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
+        "reactions": 56
       },
       {
         "title": "Do I need a laptop with a lot of RAM in 2026?",
         "description": "Right now, I am on an 11th Gen Intel i5 Dell laptop with Intel Iris Xe graphics and 16GB of RAM. I...",
         "url": "https://dev.to/dannwaneri/do-i-need-a-laptop-with-a-lot-of-ram-in-2026-2nc3",
-        "reactions": 24
+        "reactions": 28
       }
     ]
   },
-  "trends": "Today's tech landscape is defined by the shift towards autonomous, self-improving AI agents and continuous learning architectures. In AI/ML, there is a strong focus on experiential knowledge accumulation, continuous fact-retention models, and agentic tool use. In automation and productivity, developers are maximizing local hardware utility—converting old Android devices into control panels, leveraging scrapers for localized knowledge bases, and questioning passive bookmarking habits in favor of active synthesis.",
+  "trends": "Today's tech landscape is defined by the maturity of local LLMs and agentic workflows that adapt dynamically rather than following fixed routines. Key themes include continual and experiential learning architectures, edge-device automation leveraging local hardware, and efficient media processing pipelines. Developers are heavily focusing on optimizing offline inference, reducing reliance on cloud infrastructure, and combating information hoarding by shifting toward active knowledge capture and agent-driven workflows.",
   "ideas": [
     {
-      "title": "Continuous-Learning Dev Doc Assistant",
-      "difficulty": "Medium",
-      "estimated_hours": 12,
-      "description": "A developer documentation companion that continuously learns from code commits and developer feedback. Instead of relying solely on static documentation or forgetting past interactions, it retains structured project facts over time and exposes them via a local API or CLI.",
+      "title": "Continual-Learning Personal Knowledge Refiner",
+      "difficulty": "Hard",
+      "estimated_hours": 16,
+      "description": "An automated system inspired by continual-learning language models and article-bookmark critiques that processes your saved links, extracts atomic facts, and continually updates a local vector or graph memory without forgetting past contexts. Instead of passively accumulating bookmarks, it actively synthesizes knowledge streams into structured insights.",
       "tech_stack": [
         "Python",
-        "FastAPI",
         "LangChain",
         "ChromaDB",
-        "GitPython"
+        "Ollama",
+        "FastAPI"
       ],
-      "source_inspiration": "sthiti (Language model that keeps learning and forgets nothing) & Dev.to article on AI maintaining architecture documentation",
+      "source_inspiration": "sthiti (GitHub) & Your 400 Bookmarked Articles Are Not a Knowledge Base (Dev.to)",
       "steps": [
-        "Task 1: Initialize a Python FastAPI service that ingests local git repository commit history and changed files.",
-        "Task 2: Build an incremental extraction pipeline that identifies architectural decisions and patterns from diffs using a lightweight local LLM.",
-        "Task 3: Implement a persistent vector and metadata store that appends facts dynamically without dropping past historical context.",
-        "Task 4: Create a CLI wrapper that allows developers to query current architectural choices and inject context directly into prompt workflows."
+        "Task 1: Set up a FastAPI backend that accepts bookmarks via a browser extension or webhook.",
+        "Task 2: Integrate a local scraping tool (like website-downloader patterns) to fetch clean text content from saved URLs.",
+        "Task 3: Build an ingestion pipeline using a local LLM via Ollama to extract atomic facts and summarize content into actionable notes.",
+        "Task 4: Implement a persistent embedding database (ChromaDB) with an append-only memory structure to prevent catastrophic forgetting of old insights.",
+        "Task 5: Create a lightweight dashboard frontend to query your newly synthesized, active knowledge base."
       ]
     },
     {
-      "title": "Hardware Control Deck Companion for Devs",
-      "difficulty": "Easy",
-      "estimated_hours": 8,
-      "description": "A cross-platform companion app that transforms an old Android phone or tablet into a physical macro and telemetry deck for developers, displaying real-time CI/CD pipeline statuses, local Docker containers, and system resources.",
+      "title": "Local Agentic Code Assistant via Free Chatbot Proxies",
+      "difficulty": "Medium",
+      "estimated_hours": 10,
+      "description": "A customized VS Code extension that routes coding assistance queries through local models or free chatbot interfaces, bridging the gap between expensive cloud AI agents and accessible local hardware. It handles context packing, code chunking, and local response injection smoothly.",
       "tech_stack": [
-        "Node.js",
-        "Electron",
-        "React",
-        "WebSockets",
-        "Android (PWA or Plugin SDK)"
+        "TypeScript",
+        "VS Code Extension API",
+        "Python",
+        "Playwright",
+        "Local LLMs"
       ],
-      "source_inspiration": "phonebox-pro (Turn an old Android phone into a desk panel and touch control deck)",
+      "source_inspiration": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots (Dev.to) & Local models are good enough now (HN)",
       "steps": [
-        "Task 1: Set up a lightweight Node.js backend runner that monitors local Docker containers, active Git branches, and CPU/RAM usage.",
-        "Task 2: Establish a real-time WebSocket server to broadcast system telemetry and build states to connected companion clients.",
-        "Task 3: Build a responsive React frontend dashboard optimized for mobile/tablet touch screens with quick-action trigger buttons (e.g., restart services, run tests).",
-        "Task 4: Package the companion application for local deployment and test connectivity from a secondary mobile device."
+        "Task 1: Scaffold a new VS Code extension using TypeScript and configure the extension manifest commands.",
+        "Task 2: Implement a context-gathering module that reads the active editor selection and open file paths.",
+        "Task 3: Set up a local Python worker using Playwright or local API wrappers (Ollama/LM Studio) to dispatch prompts securely.",
+        "Task 4: Parse the AI responses and implement automated code insertion or diff-patching within the active editor window.",
+        "Task 5: Add error handling and response streaming UI elements to ensure a responsive developer experience."
       ]
     },
     {
-      "title": "Active Knowledge Synthesizer & Bookmark Purger",
-      "difficulty": "Easy",
-      "estimated_hours": 6,
-      "description": "An automation script that intercepts bookmarks or saved articles, automatically scrapes their content, passes them through an AI summarization and active-recall test generator, and pushes actionable cards into a personal Kanban board rather than letting them rot in an unread list.",
+      "title": "Edge Media Slicing and Streamlined Creative Pipeline Bot",
+      "difficulty": "Medium",
+      "estimated_hours": 8,
+      "description": "A desktop automation companion that utilizes local hardware (inspired by phonebox-pro and openfang-auto-clip) to automatically ingest raw media files, slice them based on visual or audio cues, and prep them for publishing without sending any personal data to cloud servers.",
       "tech_stack": [
         "Python",
-        "BeautifulSoup / Playwright",
-        "OpenAI API or Local Ollama",
-        "Notion API or Trello API"
+        "FFmpeg",
+        "Tkinter/PyQt",
+        "OpenCV",
+        "Whisper (Local)"
       ],
-      "source_inspiration": "Dev.to article 'Your 400 Bookmarked Articles Are Not a Knowledge Base' & website-downloader/reddit-scraper",
+      "source_inspiration": "phonebox-pro & openfang-auto-clip (GitHub)",
       "steps": [
-        "Task 1: Build a URL ingestion script that accepts a list of saved bookmarks or browser exports.",
-        "Task 2: Implement a web scraping utility using Playwright to extract clean text content, stripping ads and clutter.",
-        "Task 3: Write an AI extraction module to distill the core architectural or productivity takeaway into a 3-bullet point summary and one actionable habit.",
-        "Task 4: Integrate with a task manager API (like Notion or GitHub Projects) to automatically create a concrete execution card for the user."
+        "Task 1: Design a minimal PyQt/Tkinter desktop interface for drag-and-drop media ingestion.",
+        "Task 2: Integrate local OpenAI Whisper for fast speech-to-text transcription and timestamp generation.",
+        "Task 3: Write an automated slicing script using Python and FFmpeg to segment media files based on silence detection or text highlights.",
+        "Task 4: Build a preset configuration manager to save export templates for different platforms (YouTube, TikTok, local archives).",
+        "Task 5: Package the application into a standalone Windows/macOS executable for portable desktop use."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your browser bookmarks today; delete or archive any link you haven't opened or acted upon in the last 30 days.",
-    "Action 2: Repurpose an old Android phone or spare tablet lying around your desk into a dedicated system monitor or quick-command deck using open-source remote control tools.",
-    "Action 3: Set up a local LLM or Ollama instance on your machine to experiment with running offline automation scripts without hitting API rate limits or incurring costs.",
-    "Action 4: Replace one manual documentation chore this week by writing a lightweight script that automatically logs architectural decisions from your git commit messages."
+    "Action 1: Audit your browser bookmarks and delete or summarize at least 20 unread links today to transition from information hoarding to active knowledge storage.",
+    "Action 2: Download and run a local model (via Ollama or LM Studio) to handle at least one routine coding or text-summarization task instead of defaulting to a paid cloud API.",
+    "Action 3: Create a single automated script for a repetitive local task (like file clean-up or environment provisioning) to reclaim 15 minutes of manual overhead.",
+    "Action 4: Set up a structured prompt template directory in your workspace to standardize how you query LLMs for architecture and debugging."
   ]
 }
