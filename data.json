@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-06 14:49:19",
+  "last_updated": "2026-12-07 17:47:35",
   "scraped_sources": {
     "github": [
       {
         "name": "ai-crypto-signals",
         "owner": "Oiltheexemplify",
         "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-        "stars": 178,
+        "stars": 176,
         "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
         "category": "AI / ML"
       },
@@ -14,127 +14,107 @@
         "name": "sthiti",
         "owner": "NandhaKishorM",
         "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space.",
-        "stars": 159,
+        "stars": 164,
         "url": "https://github.com/NandhaKishorM/sthiti",
         "category": "AI / ML"
       },
       {
-        "name": "road-to-kaust",
-        "owner": "Molkaat",
-        "description": "Every route into KAUST, with official apply links and verified deadlines.",
-        "stars": 17,
-        "url": "https://github.com/Molkaat/road-to-kaust",
+        "name": "ai-vision-lab",
+        "owner": "borealisalastor-byte",
+        "description": "Vestra-MNIST apparel classification benchmarks - CNN vs classical ML baselines (TensorFlow/Keras)",
+        "stars": 67,
+        "url": "https://github.com/borealisalastor-byte/ai-vision-lab",
         "category": "AI / ML"
       },
       {
-        "name": "prompt-engineering-guide",
-        "owner": "AI-Prompt-Development",
-        "description": "Complete guide to prompt engineering — techniques, patterns, anti-patterns, and real-world examples for GPT-4, Claude, Gemini, and open-source LLMs",
-        "stars": 12,
-        "url": "https://github.com/AI-Prompt-Development/prompt-engineering-guide",
+        "name": "story-vs-numbers",
+        "owner": "gokhandogan180385",
+        "description": "Open-source early-warning system for financial reporting risk. Screens any SEC-listed company from free EDGAR data; back-test flagged MiMedx 27 months before its restatement.",
+        "stars": 19,
+        "url": "https://github.com/gokhandogan180385/story-vs-numbers",
         "category": "AI / ML"
       },
       {
-        "name": "ai-prompt-development.github.io",
-        "owner": "AI-Prompt-Development",
-        "description": "Official site — Open-source prompt engineering guides and LLM optimization resources",
-        "stars": 11,
-        "url": "https://github.com/AI-Prompt-Development/ai-prompt-development.github.io",
+        "name": "stepzero",
+        "owner": "petrenk0n",
+        "description": "Train small LLMs on your own GPU, with lessons and a live dashboard.",
+        "stars": 18,
+        "url": "https://github.com/petrenk0n/stepzero",
         "category": "AI / ML"
+      },
+      {
+        "name": "meshmuse",
+        "owner": "liebridunin1973",
+        "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+        "stars": 254,
+        "url": "https://github.com/liebridunin1973/meshmuse",
+        "category": "Automation / Productivity"
       },
       {
         "name": "phonebox-pro",
         "owner": "NinjaStation",
         "description": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
-        "stars": 217,
+        "stars": 218,
         "url": "https://github.com/NinjaStation/phonebox-pro",
         "category": "Automation / Productivity"
       },
       {
-        "name": "website-downloader",
-        "owner": "vitalik3-code",
-        "description": "Python script to capture full websites and all assets for local offline use",
-        "stars": 121,
-        "url": "https://github.com/vitalik3-code/website-downloader",
+        "name": "Ink-Game-Autofarm",
+        "owner": "Routeaucanal",
+        "description": "Ink Game Autofarm Script is a portable Windows x64 utility for Ink Game players, with local configuration and profile management.",
+        "stars": 112,
+        "url": "https://github.com/Routeaucanal/Ink-Game-Autofarm",
         "category": "Automation / Productivity"
       },
       {
-        "name": "openfang-auto-clip",
-        "owner": "B3D-Makers",
-        "description": "OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows",
-        "stars": 120,
-        "url": "https://github.com/B3D-Makers/openfang-auto-clip",
+        "name": "Ink-Game-Autofarm-Windows",
+        "owner": "shapedragonchill86",
+        "description": "Ink Game Autofarm Script provides Ink Game players with a portable Windows x64 package and locally managed settings.",
+        "stars": 112,
+        "url": "https://github.com/shapedragonchill86/Ink-Game-Autofarm-Windows",
         "category": "Automation / Productivity"
       },
       {
-        "name": "keyshot-pro-win",
-        "owner": "Anillab6030",
-        "description": "KeyShot - 3D rendering and animation software for real-time ray tracing, material editing and product visualization on Windows 10/11",
-        "stars": 117,
-        "url": "https://github.com/Anillab6030/keyshot-pro-win",
-        "category": "Automation / Productivity"
-      },
-      {
-        "name": "esko-automation-engine",
-        "owner": "RockDev4154",
-        "description": "Esko Automation Engine: prepress workflow automation server for Windows 10/11, with job ticket automation, file normalization, imposition planning and output device routing for packaging and label production teams.",
-        "stars": 114,
-        "url": "https://github.com/RockDev4154/esko-automation-engine",
+        "name": "Ink-Game-Autofarm-Portable",
+        "owner": "smokecrickettype",
+        "description": "Ink Game Autofarm Script is a standalone Windows utility for Ink Game players that stores settings locally and supports optional backups.",
+        "stars": 112,
+        "url": "https://github.com/smokecrickettype/Ink-Game-Autofarm-Portable",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "LLM UI Smells and How to Avoid Them",
-        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "score": 70
-      },
-      {
-        "title": "Local models are good enough now",
-        "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-        "score": 64
-      },
-      {
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "score": 1168
-      },
-      {
-        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-        "score": 312
-      },
-      {
-        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-        "score": 245
+        "title": "Little Snitch 7 is available",
+        "url": "https://www.obdev.at/products/littlesnitch/index.html",
+        "score": 71
       }
     ],
     "arxiv": [
       {
-        "title": "Agentic Geometric Perception",
-        "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore...",
-        "url": "http://arxiv.org/abs/2612.06322v1"
+        "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+        "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l...",
+        "url": "http://arxiv.org/abs/2612.07984v1"
       },
       {
-        "title": "Linear? Representation? Hypothesis?",
-        "summary": "Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what \"linear\" and \"representation\" mean, yielding hypotheses with distinct empirical claims. Buil...",
-        "url": "http://arxiv.org/abs/2612.06321v1"
+        "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+        "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from...",
+        "url": "http://arxiv.org/abs/2612.07980v1"
       },
       {
-        "title": "Learning to Learn Experiential Knowledge",
-        "summary": "Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowl...",
-        "url": "http://arxiv.org/abs/2612.06319v1"
+        "title": "Manifold-Weighted Neural Networks",
+        "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group ac...",
+        "url": "http://arxiv.org/abs/2612.07950v1"
       },
       {
-        "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-        "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably acro...",
-        "url": "http://arxiv.org/abs/2612.06318v1"
+        "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+        "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor...",
+        "url": "http://arxiv.org/abs/2612.07943v1"
       },
       {
-        "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-        "summary": "Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusi...",
-        "url": "http://arxiv.org/abs/2612.06312v1"
+        "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+        "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce...",
+        "url": "http://arxiv.org/abs/2612.07941v1"
       }
     ],
     "devto": [
@@ -142,104 +122,101 @@
         "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
         "description": "Here's a simplified look at what happens behind the scenes when an AI agent works:   You type a...",
         "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-        "reactions": 111
+        "reactions": 126
+      },
+      {
+        "title": "The latent heat of developer tools",
+        "description": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
+        "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
+        "reactions": 11
       },
       {
         "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
         "description": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead.",
         "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
-        "reactions": 55
+        "reactions": 56
       },
       {
         "title": "🛠️🐈 Catbot's Job Hunting Tool",
         "description": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
         "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
-        "reactions": 39
+        "reactions": 41
       },
       {
         "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
         "description": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...",
         "url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
-        "reactions": 56
-      },
-      {
-        "title": "Do I need a laptop with a lot of RAM in 2026?",
-        "description": "Right now, I am on an 11th Gen Intel i5 Dell laptop with Intel Iris Xe graphics and 16GB of RAM. I...",
-        "url": "https://dev.to/dannwaneri/do-i-need-a-laptop-with-a-lot-of-ram-in-2026-2nc3",
-        "reactions": 28
+        "reactions": 69
       }
     ]
   },
-  "trends": "Today's tech landscape is defined by the maturity of local LLMs and agentic workflows that adapt dynamically rather than following fixed routines. Key themes include continual and experiential learning architectures, edge-device automation leveraging local hardware, and efficient media processing pipelines. Developers are heavily focusing on optimizing offline inference, reducing reliance on cloud infrastructure, and combating information hoarding by shifting toward active knowledge capture and agent-driven workflows.",
+  "trends": "Today's technology ecosystem is heavily focused on edge-AI deployment, continuous learning models that do not suffer from catastrophic forgetting, Model Context Protocol (MCP) bridges for spatial and desktop automation, and lightweight developer utilities that leverage free infrastructure or local GPUs for high-efficiency automation.",
   "ideas": [
     {
-      "title": "Continual-Learning Personal Knowledge Refiner",
+      "title": "Blender MCP Spatial Assistant & Scripting Bridge",
       "difficulty": "Hard",
       "estimated_hours": 16,
-      "description": "An automated system inspired by continual-learning language models and article-bookmark critiques that processes your saved links, extracts atomic facts, and continually updates a local vector or graph memory without forgetting past contexts. Instead of passively accumulating bookmarks, it actively synthesizes knowledge streams into structured insights.",
+      "description": "Build an open-source Model Context Protocol (MCP) extension for Blender that allows local or cloud-based LLMs to directly manipulate 3D scenes, construct geometric meshes, assign PBR materials, and adjust scene lighting via conversational prompts.",
       "tech_stack": [
         "Python",
-        "LangChain",
-        "ChromaDB",
-        "Ollama",
-        "FastAPI"
+        "Blender Python API (bpy)",
+        "FastMCP",
+        "Node.js",
+        "WebSockets"
       ],
-      "source_inspiration": "sthiti (GitHub) & Your 400 Bookmarked Articles Are Not a Knowledge Base (Dev.to)",
+      "source_inspiration": "meshmuse (Blender AI assistant and MCP bridge)",
       "steps": [
-        "Task 1: Set up a FastAPI backend that accepts bookmarks via a browser extension or webhook.",
-        "Task 2: Integrate a local scraping tool (like website-downloader patterns) to fetch clean text content from saved URLs.",
-        "Task 3: Build an ingestion pipeline using a local LLM via Ollama to extract atomic facts and summarize content into actionable notes.",
-        "Task 4: Implement a persistent embedding database (ChromaDB) with an append-only memory structure to prevent catastrophic forgetting of old insights.",
-        "Task 5: Create a lightweight dashboard frontend to query your newly synthesized, active knowledge base."
+        "Task 1: Set up a FastMCP server in Python capable of handling tool registration and executing schema-validated payload commands.",
+        "Task 2: Write a Blender background addon script using the `bpy` library that listens for incoming WebSocket requests from the MCP server.",
+        "Task 3: Implement core spatial command functions in Blender for primitive creation, material shader assignment, and keylight positioning.",
+        "Task 4: Connect an external AI client (like Claude Desktop or a custom local UI) to test end-to-end natural language generation of 3D assets."
       ]
     },
     {
-      "title": "Local Agentic Code Assistant via Free Chatbot Proxies",
+      "title": "Incremental Knowledge-Graph LLM (Continuous Fact Learner)",
       "difficulty": "Medium",
       "estimated_hours": 10,
-      "description": "A customized VS Code extension that routes coding assistance queries through local models or free chatbot interfaces, bridging the gap between expensive cloud AI agents and accessible local hardware. It handles context packing, code chunking, and local response injection smoothly.",
+      "description": "Develop a lightweight Python wrapper around a small language model that dynamically appends facts to an embedded vector database and structured knowledge graph, ensuring it continuously learns new details without retraining or overwriting historical memory.",
       "tech_stack": [
-        "TypeScript",
-        "VS Code Extension API",
         "Python",
-        "Playwright",
-        "Local LLMs"
+        "PyTorch",
+        "Hugging Face Transformers",
+        "NetworkX",
+        "ChromaDB"
       ],
-      "source_inspiration": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots (Dev.to) & Local models are good enough now (HN)",
+      "source_inspiration": "sthiti (A language model that keeps learning, one fact at a time, and forgets nothing)",
       "steps": [
-        "Task 1: Scaffold a new VS Code extension using TypeScript and configure the extension manifest commands.",
-        "Task 2: Implement a context-gathering module that reads the active editor selection and open file paths.",
-        "Task 3: Set up a local Python worker using Playwright or local API wrappers (Ollama/LM Studio) to dispatch prompts securely.",
-        "Task 4: Parse the AI responses and implement automated code insertion or diff-patching within the active editor window.",
-        "Task 5: Add error handling and response streaming UI elements to ensure a responsive developer experience."
+        "Task 1: Initialize a baseline small language model (e.g., Llama-3-8B-Instruct or Phi-3) using Hugging Face transformers.",
+        "Task 2: Build a preprocessing extraction pipeline that identifies entity-relation-entity triples from incoming text documents.",
+        "Task 3: Create a hybrid memory store combining ChromaDB for semantic retrieval and NetworkX for explicit fact relationship traversal.",
+        "Task 4: Implement a dynamic context-injection wrapper that feeds retrieved historical graph entities into the generation prompt to simulate un-forgetting behavior."
       ]
     },
     {
-      "title": "Edge Media Slicing and Streamlined Creative Pipeline Bot",
+      "title": "SEC Edgar Early-Warning Financial Risk Screener",
       "difficulty": "Medium",
       "estimated_hours": 8,
-      "description": "A desktop automation companion that utilizes local hardware (inspired by phonebox-pro and openfang-auto-clip) to automatically ingest raw media files, slice them based on visual or audio cues, and prep them for publishing without sending any personal data to cloud servers.",
+      "description": "Create an automated risk-screening tool that pulls live unstructured financial reports and data filings from the SEC EDGAR database, parsing textual shifts and numerical discrepancies to flag financial reporting risks prior to public restatements.",
       "tech_stack": [
         "Python",
-        "FFmpeg",
-        "Tkinter/PyQt",
-        "OpenCV",
-        "Whisper (Local)"
+        "Pandas",
+        "SEC-EDGAR-Downloader",
+        "Scikit-learn",
+        "Streamlit"
       ],
-      "source_inspiration": "phonebox-pro & openfang-auto-clip (GitHub)",
+      "source_inspiration": "story-vs-numbers (Open-source early-warning system for financial reporting risk from EDGAR data)",
       "steps": [
-        "Task 1: Design a minimal PyQt/Tkinter desktop interface for drag-and-drop media ingestion.",
-        "Task 2: Integrate local OpenAI Whisper for fast speech-to-text transcription and timestamp generation.",
-        "Task 3: Write an automated slicing script using Python and FFmpeg to segment media files based on silence detection or text highlights.",
-        "Task 4: Build a preset configuration manager to save export templates for different platforms (YouTube, TikTok, local archives).",
-        "Task 5: Package the application into a standalone Windows/macOS executable for portable desktop use."
+        "Task 1: Build a secure API client using `sec-edgar-downloader` to fetch 10-K and 10-Q filings for target companies.",
+        "Task 2: Parse textual MD&A (Management's Discussion and Analysis) sections and extract longitudinal financial statement metrics.",
+        "Task 3: Develop a text-vs-number variance algorithm to detect anomalies where narrative descriptions diverge significantly from reported quantitative metrics.",
+        "Task 4: Design a clean Streamlit dashboard to display high-risk flagged companies with interactive back-testing metrics."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your browser bookmarks and delete or summarize at least 20 unread links today to transition from information hoarding to active knowledge storage.",
-    "Action 2: Download and run a local model (via Ollama or LM Studio) to handle at least one routine coding or text-summarization task instead of defaulting to a paid cloud API.",
-    "Action 3: Create a single automated script for a repetitive local task (like file clean-up or environment provisioning) to reclaim 15 minutes of manual overhead.",
-    "Action 4: Set up a structured prompt template directory in your workspace to standardize how you query LLMs for architecture and debugging."
+    "Action 1: Audit your bookmarked articles and implement a 4-step processing filter instead of saving links blindly to avoid cognitive hoarding.",
+    "Action 2: Experiment with setting up a local small language model training harness on your local GPU to explore partial training trajectories.",
+    "Action 3: Build a quick custom automation script to streamline routine job application or tracking chores using local configuration profiles.",
+    "Action 4: Evaluate your current software tool stack for latent technical debt and hidden switching costs before adopting expensive new AI subscriptions."
   ]
 }
