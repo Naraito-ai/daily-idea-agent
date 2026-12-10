@@ -1,20 +1,28 @@
 {
-  "last_updated": "2026-12-09 19:34:38",
+  "last_updated": "2026-12-10 21:33:01",
   "scraped_sources": {
     "github": [
       {
         "name": "ai-crypto-signals",
         "owner": "Oiltheexemplify",
         "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-        "stars": 176,
+        "stars": 171,
         "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
+        "category": "AI / ML"
+      },
+      {
+        "name": "mlops-for-data-scientists",
+        "owner": "Future-Proof-DS",
+        "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
+        "stars": 128,
+        "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
         "category": "AI / ML"
       },
       {
         "name": "AI-Engineering-Lab",
         "owner": "QuarkLocksmithDetect",
         "description": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
-        "stars": 117,
+        "stars": 121,
         "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
         "category": "AI / ML"
       },
@@ -27,18 +35,10 @@
         "category": "AI / ML"
       },
       {
-        "name": "mlops-for-data-scientists",
-        "owner": "Future-Proof-DS",
-        "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
-        "stars": 101,
-        "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
-        "category": "AI / ML"
-      },
-      {
         "name": "redlnx",
         "owner": "RedLnx-dev",
         "description": "A complete workstation for your photos, free to use and free software. Organize, develop and edit your RAW files on your own computer.",
-        "stars": 49,
+        "stars": 55,
         "url": "https://github.com/RedLnx-dev/redlnx",
         "category": "AI / ML"
       },
@@ -46,7 +46,7 @@
         "name": "meshmuse",
         "owner": "liebridunin1973",
         "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-        "stars": 1357,
+        "stars": 1429,
         "url": "https://github.com/liebridunin1973/meshmuse",
         "category": "Automation / Productivity"
       },
@@ -54,7 +54,7 @@
         "name": "sleepytoken",
         "owner": "erkamyaman",
         "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-        "stars": 478,
+        "stars": 715,
         "url": "https://github.com/erkamyaman/sleepytoken",
         "category": "Automation / Productivity"
       },
@@ -62,16 +62,16 @@
         "name": "relay-hub",
         "owner": "mocasus",
         "description": "Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord",
-        "stars": 341,
+        "stars": 343,
         "url": "https://github.com/mocasus/relay-hub",
         "category": "Automation / Productivity"
       },
       {
-        "name": "phonebox-pro",
-        "owner": "NinjaStation",
-        "description": "Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.",
-        "stars": 224,
-        "url": "https://github.com/NinjaStation/phonebox-pro",
+        "name": "MaaDeltaForce",
+        "owner": "quensol",
+        "description": "《三角洲行动》特勤处后台自动收菜与制造工具，基于 MaaFramework + PP-OCRv6 + WebView2 后台云游戏 + PySide6 Fluent GUI，支持实时最高时薪规划、满仓安全保护与免依赖便携运行",
+        "stars": 141,
+        "url": "https://github.com/quensol/MaaDeltaForce",
         "category": "Automation / Productivity"
       },
       {
@@ -85,41 +85,41 @@
     ],
     "hacker_news": [
       {
-        "title": "Theta – A foundation model trained on neural network weights directly",
-        "url": "https://weightspacelabs.ai/theta/",
-        "score": 359
+        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+        "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+        "score": 269
       },
       {
-        "title": "France bill would jail Monero and crypto-mixer users for five years",
-        "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
-        "score": 46
+        "title": "Grafana introduces open-weight models for Observability",
+        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+        "score": 50
       }
     ],
     "arxiv": [
       {
-        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-        "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, ...",
-        "url": "http://arxiv.org/abs/2612.13684v1"
+        "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+        "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Dis...",
+        "url": "http://arxiv.org/abs/2612.15491v1"
       },
       {
-        "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-        "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3...",
-        "url": "http://arxiv.org/abs/2612.13678v1"
+        "title": "On the science of autonomous research and discovery I",
+        "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance o...",
+        "url": "http://arxiv.org/abs/2612.15488v1"
       },
       {
-        "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-        "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL...",
-        "url": "http://arxiv.org/abs/2612.13675v1"
+        "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+        "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a...",
+        "url": "http://arxiv.org/abs/2612.15487v1"
       },
       {
-        "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-        "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition f...",
-        "url": "http://arxiv.org/abs/2612.13673v1"
+        "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+        "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodo...",
+        "url": "http://arxiv.org/abs/2612.15475v1"
       },
       {
-        "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-        "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode informatio...",
-        "url": "http://arxiv.org/abs/2612.13667v1"
+        "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+        "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads...",
+        "url": "http://arxiv.org/abs/2612.15470v1"
       }
     ],
     "devto": [
@@ -136,97 +136,91 @@
         "reactions": 32
       },
       {
-        "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
-        "description": "I audited 50 articles I bookmarked over 90 days and found I only used one. Here is why saving links feels like learning and the 4-step filter I use instead.",
-        "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
-        "reactions": 58
-      },
-      {
-        "title": "🛠️🐈 Catbot's Job Hunting Tool",
-        "description": "Here we go again. I need to get applying to jobs, but I am so busy, and paired with the poor job...",
-        "url": "https://dev.to/annavi11arrea1/catbots-job-hunting-tool-1bp1",
-        "reactions": 45
+        "title": "What Actually Determines AI Agent Runtime",
+        "description": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on...",
+        "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
+        "reactions": 54
       },
       {
         "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
         "description": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
         "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
-        "reactions": 67
+        "reactions": 72
+      },
+      {
+        "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
+        "description": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...",
+        "url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
+        "reactions": 86
       }
     ]
   },
-  "trends": "Today's technology ecosystem is heavily characterized by asynchronous and background AI utilization (such as burning leftover tokens overnight to build ideas), Model Context Protocol (MCP) bridges integrating LLMs into creative desktop applications like Blender, edge control decks transforming mobile devices into hardware controllers, and full-duplex voice interaction agents. Developers are increasingly moving away from manual bookmarking and bloated toolchains toward automated, self-hosted content relays, token optimization, and robust MLOps pipeline paths from notebook to production.",
+  "trends": "Today's tech landscape is heavily dominated by agentic automation, Model Context Protocols (MCP), autonomous research pipelines, and local AI workflows. Open-weight models are making deep inroads into observability and developer tools, while developers are increasingly focusing on utilizing idle compute/tokens for background execution, turning ambient notes into functional projects, and optimizing MLOps pipelines from notebook to production.",
   "ideas": [
     {
-      "title": "NightShift Token Consumer & Async Ideation Engine",
+      "title": "Idle-Token Background Builder",
       "difficulty": "Medium",
       "estimated_hours": 8,
-      "description": "A background daemon that monitors your daily API token usage or subscription allowances. When it detects idle time or unspent daily quotas before expiration, it automatically pulls top ideas or messy specs from your markdown notes folder, passes them through a structured LLM pipeline to generate fully fleshed-out project boilerplates, writes them to a staging workspace, and creates local git branches with initial commits.",
+      "description": "A background service that connects to your local markdown note-taking directory. During off-peak hours or when your computer is idle, it consumes remaining API tokens or local open-weight model outputs to translate vague bullet-point ideas into scaffolded code repositories, generating the directory structure and initial README files automatically.",
       "tech_stack": [
         "Node.js",
-        "TypeScript",
-        "OpenAI API / Anthropic API",
-        "Git CLI",
-        "Chokidar"
+        "Chokidar",
+        "OpenAI/Anthropic API or Local Ollama",
+        "SimpleGit"
       ],
       "source_inspiration": "sleepytoken (GitHub)",
       "steps": [
-        "Step 1: Set up a file watcher using Chokidar to monitor a local directory of markdown notes tagged with #idea.",
-        "Step 2: Build a usage tracker module that estimates remaining daily/hourly token allocation limits across preferred LLM endpoints.",
-        "Step 3: Implement an orchestration script that triggers during off-peak hours or low CPU activity when quotas are about to expire.",
-        "Step 4: Design an LLM prompt workflow that takes raw note text, generates a project scope, folder structure, and initial package.json/README files.",
-        "Step 5: Automate local Git initialization, file writing, and committing inside an isolated staging directory."
+        "Step 1: Set up a file system watcher using Chokidar to monitor a designated 'Ideas' markdown folder for updates.",
+        "Step 2: Build a prompt-parsing module that extracts user requirements, tech stack preferences, and goals from raw markdown bullet points.",
+        "Step 3: Integrate an API or local LLM client that triggers only when system idle detection scripts report low CPU/user activity.",
+        "Step 4: Implement an automated code generation workflow that uses SimpleGit to initialize a local git repository, commit the generated files, and log progress."
       ]
     },
     {
-      "title": "MCP-Powered Voice & Text Bridge for Blender 3D Scene Assembly",
+      "title": "Observability-Driven AI Decision Copilot",
       "difficulty": "Hard",
       "estimated_hours": 12,
-      "description": "A desktop assistant utilizing the Model Context Protocol (MCP) and full-duplex voice interaction principles to let you talk directly to your 3D workspace. Speak natural language commands to spawn objects, apply procedural materials, and manipulate studio lighting inside Blender without touching UI menus.",
+      "description": "An interactive monitoring copilot powered by open-weight models that ingests infrastructure metrics and logs (compatible with Grafana standards), automatically detecting anomalies and executing automated root-cause analysis playbooks.",
       "tech_stack": [
         "Python",
-        "Blender Python API (bpy)",
         "FastAPI",
-        "WebSockets",
-        "MCP SDK",
-        "Whisper / TTS"
+        "Grafana APIs / Prometheus",
+        "HuggingFace Transformers",
+        "Docker"
       ],
-      "source_inspiration": "meshmuse (GitHub) & AmphionLive arXiv paper",
+      "source_inspiration": "Grafana open-weight models for Observability & MLOps for Data Scientists",
       "steps": [
-        "Step 1: Create a Blender background addon that starts a local WebSocket server exposing bpy commands (mesh creation, transforms, material assignment).",
-        "Step 2: Implement a Model Context Protocol (MCP) server wrapper that translates LLM tool calls into standard JSON payloads for the Blender WebSocket server.",
-        "Step 3: Integrate an open-source audio streaming pipeline (or local Whisper/TTS) to support spoken voice inputs alongside text chat.",
-        "Step 4: Build a floating desktop overlay or panel interface for viewing transcription logs and real-time execution feedback.",
-        "Step 5: Test complex multi-step prompts (e.g., 'Create a low-poly medieval tavern with a glowing fireplace') and optimize the agent tool-use error handling loop."
+        "Step 1: Establish a Dockerized environment containing a local metrics simulator or Prometheus instance.",
+        "Step 2: Create a FastAPI backend service that periodically scrapes or receives webhook metrics payloads.",
+        "Step 3: Fine-tune or prompt-guide an open-weight decision model to categorize anomalies and match them against predefined infrastructure triage scripts.",
+        "Step 4: Package the entire pipeline with Docker and a basic GitHub Actions CI/CD deployment configuration."
       ]
     },
     {
-      "title": "Self-Hosted Multi-Platform Content Relay Hub with Automated Filtering",
+      "title": "Multi-Platform Social Relay & Content Hub",
       "difficulty": "Easy",
       "estimated_hours": 6,
-      "description": "A lightweight self-hosted dashboard that aggregates custom RSS feeds, X accounts, and developer bookmarks, runs them through an automated relevance filter and summarizer, and seamlessly relays curated digest updates straight to your private Telegram channel, WhatsApp group, or Discord server.",
+      "description": "A self-hosted automation hub that ingests RSS feeds or X/Twitter streams, parses the payloads, applies a lightweight local AI transformation layer to format the content, and broadcasts customized updates out to WhatsApp Channels, Telegram, and Discord.",
       "tech_stack": [
         "Python",
         "FastAPI",
-        "Docker",
-        "SQLite",
-        "Feedparser",
-        "Telegram Bot API"
+        "Telegram Bot API",
+        "WhatsApp Business API / Webhooks",
+        "Discord.py"
       ],
-      "source_inspiration": "relay-hub (GitHub) & 'Your 400 Bookmarked Articles Are Not a Knowledge Base'",
+      "source_inspiration": "relay-hub (GitHub)",
       "steps": [
-        "Step 1: Initialize a Dockerized FastAPI application with a lightweight SQLite database for tracking feed sources and item hashes.",
-        "Step 2: Write background cron workers to ingest articles from target RSS links and social media endpoints hourly.",
-        "Step 3: Implement a concise summarization filter that drops low-value links and condenses remaining items into punchy bullet points.",
-        "Step 4: Set up notification dispatchers using the Telegram Bot and Discord Webhook APIs.",
-        "Step 5: Create a minimalist web dashboard to manage feed subscriptions and preview outgoing digest broadcasts."
+        "Step 1: Write an ingestion engine capable of reading multiple RSS feeds and extracting article text and metadata.",
+        "Step 2: Create a translation/summarization module using local or lightweight cloud LLMs to tailor the text tone for each target platform.",
+        "Step 3: Set up outbound message handlers for Telegram, Discord, and WhatsApp Webhooks.",
+        "Step 4: Deploy the aggregator as a containerized microservice with environment variable configuration for ease of self-hosting."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your 100+ bookmarked articles today; delete anything you haven't referenced in 30 days and convert the top 3 into action items.",
-    "Action 2: Set up a local development cron job or script to track your daily API token usage to avoid leaving valuable quotas unspent.",
-    "Action 3: Review your current debugging workflows—write down repetitive error-handling patterns to turn into custom CLI snippets or IDE macros.",
-    "Action 4: Containerize your current local machine learning or API project using a reproducible MLOps template (uv + FastAPI + Docker)."
+    "Action 1: Audit your local development stack for latent tool overhead—evaluate if switching or optimizing your current AI coding agent setup reduces debug time.",
+    "Action 2: Implement an automated idle-time routine to run background script refactoring or dependency updates while you are away from the keyboard.",
+    "Action 3: Build a quick personal script to log and track your API token expenditure and estimate associated runtime energy footprints.",
+    "Action 4: Set up a structured GitHub Actions pipeline for your current side project to streamline the path from local Jupyter notebook or script to production container."
   ]
 }
