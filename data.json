@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10 21:33:01",
+  "last_updated": "2026-12-11 22:35:15",
   "scraped_sources": {
     "github": [
       {
@@ -14,7 +14,7 @@
         "name": "mlops-for-data-scientists",
         "owner": "Future-Proof-DS",
         "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
-        "stars": 128,
+        "stars": 138,
         "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
         "category": "AI / ML"
       },
@@ -35,18 +35,18 @@
         "category": "AI / ML"
       },
       {
-        "name": "redlnx",
-        "owner": "RedLnx-dev",
-        "description": "A complete workstation for your photos, free to use and free software. Organize, develop and edit your RAW files on your own computer.",
-        "stars": 55,
-        "url": "https://github.com/RedLnx-dev/redlnx",
+        "name": "Ledger",
+        "owner": "Mr-Skeleton-Max",
+        "description": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
+        "stars": 68,
+        "url": "https://github.com/Mr-Skeleton-Max/Ledger",
         "category": "AI / ML"
       },
       {
         "name": "meshmuse",
         "owner": "liebridunin1973",
         "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-        "stars": 1429,
+        "stars": 1434,
         "url": "https://github.com/liebridunin1973/meshmuse",
         "category": "Automation / Productivity"
       },
@@ -54,7 +54,7 @@
         "name": "sleepytoken",
         "owner": "erkamyaman",
         "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-        "stars": 715,
+        "stars": 893,
         "url": "https://github.com/erkamyaman/sleepytoken",
         "category": "Automation / Productivity"
       },
@@ -70,7 +70,7 @@
         "name": "MaaDeltaForce",
         "owner": "quensol",
         "description": "《三角洲行动》特勤处后台自动收菜与制造工具，基于 MaaFramework + PP-OCRv6 + WebView2 后台云游戏 + PySide6 Fluent GUI，支持实时最高时薪规划、满仓安全保护与免依赖便携运行",
-        "stars": 141,
+        "stars": 157,
         "url": "https://github.com/quensol/MaaDeltaForce",
         "category": "Automation / Productivity"
       },
@@ -85,61 +85,65 @@
     ],
     "hacker_news": [
       {
-        "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-        "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
-        "score": 269
+        "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "score": 35
       },
       {
-        "title": "Grafana introduces open-weight models for Observability",
-        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-        "score": 50
+        "title": "OpenFace – A permanent archive for open-source AI models",
+        "url": "https://openface.co/",
+        "score": 810
+      },
+      {
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "url": "https://arxiv.org/abs/2509.24372",
+        "score": 148
+      },
+      {
+        "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+        "score": 1695
       }
     ],
     "arxiv": [
       {
-        "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
-        "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Dis...",
-        "url": "http://arxiv.org/abs/2612.15491v1"
+        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+        "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul...",
+        "url": "http://arxiv.org/abs/2612.17347v1"
       },
       {
-        "title": "On the science of autonomous research and discovery I",
-        "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance o...",
-        "url": "http://arxiv.org/abs/2612.15488v1"
+        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+        "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k...",
+        "url": "http://arxiv.org/abs/2612.17344v1"
       },
       {
-        "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
-        "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These a...",
-        "url": "http://arxiv.org/abs/2612.15487v1"
+        "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+        "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate...",
+        "url": "http://arxiv.org/abs/2612.17340v1"
       },
       {
-        "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
-        "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodo...",
-        "url": "http://arxiv.org/abs/2612.15475v1"
+        "title": "Agentic Video Motion Editing with Point Tracks",
+        "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events...",
+        "url": "http://arxiv.org/abs/2612.17336v1"
       },
       {
-        "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
-        "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads...",
-        "url": "http://arxiv.org/abs/2612.15470v1"
+        "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+        "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ...",
+        "url": "http://arxiv.org/abs/2612.17333v1"
       }
     ],
     "devto": [
       {
-        "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
-        "description": "Here's a simplified look at what happens behind the scenes when an AI agent works:   You type a...",
-        "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-        "reactions": 136
-      },
-      {
         "title": "The latent heat of developer tools",
         "description": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
         "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
-        "reactions": 32
+        "reactions": 33
       },
       {
         "title": "What Actually Determines AI Agent Runtime",
         "description": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on...",
         "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
-        "reactions": 54
+        "reactions": 57
       },
       {
         "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
@@ -151,76 +155,85 @@
         "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
         "description": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...",
         "url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
-        "reactions": 86
+        "reactions": 85
+      },
+      {
+        "title": "Why my developer agent never runs tests, and the rules that keep it on task",
+        "description": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…",
+        "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
+        "reactions": 24
       }
     ]
   },
-  "trends": "Today's tech landscape is heavily dominated by agentic automation, Model Context Protocols (MCP), autonomous research pipelines, and local AI workflows. Open-weight models are making deep inroads into observability and developer tools, while developers are increasingly focusing on utilizing idle compute/tokens for background execution, turning ambient notes into functional projects, and optimizing MLOps pipelines from notebook to production.",
+  "trends": "Today's technology landscape highlights a strong push toward agentic automation, multimodal reasoning architectures, and practical MLOps pipelines. Key themes include asynchronous background productivity tools (like spending unused LLM tokens while sleeping), Model Context Protocol (MCP) bridges for creative software integration (Blender, office apps), and the rapid emergence of multimodal and recursive self-improvement agentic research. Concurrently, developers are grappling with the debugging overhead of rapid AI-generated code ('30 seconds to write, 3 hours to debug') and the structural rules required to keep automated developer agents focused on validation and testing.",
   "ideas": [
     {
-      "title": "Idle-Token Background Builder",
+      "title": "Asynchronous Background Note-to-Project Synthesizer",
       "difficulty": "Medium",
-      "estimated_hours": 8,
-      "description": "A background service that connects to your local markdown note-taking directory. During off-peak hours or when your computer is idle, it consumes remaining API tokens or local open-weight model outputs to translate vague bullet-point ideas into scaffolded code repositories, generating the directory structure and initial README files automatically.",
+      "estimated_hours": 12,
+      "description": "A background automation daemon that monitors your personal notes directory (Obsidian, Notion, or local Markdown files), aggregates fragmented half-baked thoughts while you sleep, and uses local/cost-efficient LLM APIs to scaffold out working repository boilerplates, initial unit tests, and README roadmaps.",
       "tech_stack": [
-        "Node.js",
-        "Chokidar",
-        "OpenAI/Anthropic API or Local Ollama",
-        "SimpleGit"
+        "Python",
+        "Watchdog",
+        "FastAPI",
+        "OpenAI API / Local LLM",
+        "GitPython"
       ],
       "source_inspiration": "sleepytoken (GitHub)",
       "steps": [
-        "Step 1: Set up a file system watcher using Chokidar to monitor a designated 'Ideas' markdown folder for updates.",
-        "Step 2: Build a prompt-parsing module that extracts user requirements, tech stack preferences, and goals from raw markdown bullet points.",
-        "Step 3: Integrate an API or local LLM client that triggers only when system idle detection scripts report low CPU/user activity.",
-        "Step 4: Implement an automated code generation workflow that uses SimpleGit to initialize a local git repository, commit the generated files, and log progress."
+        "Task 1: Set up a file system watcher using Python's watchdog library to detect modifications or new entries in a designated markdown notes folder.",
+        "Task 2: Build an LLM parsing pipeline that extracts actionable project goals, requirements, and tech stacks from unstructured daily notes.",
+        "Task 3: Implement an automated code scaffolding module that creates directory structures, boilerplate configuration files, and initial functional templates.",
+        "Task 4: Write an integration with GitPython to automatically initialize a local git repository, commit the generated code structure, and open a summary dashboard log."
       ]
     },
     {
-      "title": "Observability-Driven AI Decision Copilot",
+      "title": "MCP-Enabled Multimodal Visual Code Review Agent",
       "difficulty": "Hard",
-      "estimated_hours": 12,
-      "description": "An interactive monitoring copilot powered by open-weight models that ingests infrastructure metrics and logs (compatible with Grafana standards), automatically detecting anomalies and executing automated root-cause analysis playbooks.",
+      "estimated_hours": 20,
+      "description": "An AI agent leveraging the Model Context Protocol (MCP) and multimodal vision-centric search benchmarks. It captures UI screenshots of your running web app, cross-references them with the pull request diff, and runs automated visual and functional auditing using both code syntax checks and layout perception models.",
       "tech_stack": [
-        "Python",
-        "FastAPI",
-        "Grafana APIs / Prometheus",
-        "HuggingFace Transformers",
-        "Docker"
+        "TypeScript",
+        "Model Context Protocol (MCP)",
+        "Playwright",
+        "Tailwind/React",
+        "Multimodal VLM API"
       ],
-      "source_inspiration": "Grafana open-weight models for Observability & MLOps for Data Scientists",
+      "source_inspiration": "AI-Engineering-Workshop & MI-MMSearch (arXiv)",
       "steps": [
-        "Step 1: Establish a Dockerized environment containing a local metrics simulator or Prometheus instance.",
-        "Step 2: Create a FastAPI backend service that periodically scrapes or receives webhook metrics payloads.",
-        "Step 3: Fine-tune or prompt-guide an open-weight decision model to categorize anomalies and match them against predefined infrastructure triage scripts.",
-        "Step 4: Package the entire pipeline with Docker and a basic GitHub Actions CI/CD deployment configuration."
+        "Task 1: Build an MCP server wrapper that exposes git diff metrics, recent commit messages, and repository context to external clients.",
+        "Task 2: Implement a Playwright automation script that navigates local UI routes and snaps high-resolution screenshots upon a PR trigger.",
+        "Task 3: Construct a multimodal analysis workflow that sends both UI screenshots and code diffs to a vision language model to detect regressions or layout bugs.",
+        "Task 4: Output automated, structured markdown review comments directly back into GitHub PR checks, enforcing strict validation rules before human review."
       ]
     },
     {
-      "title": "Multi-Platform Social Relay & Content Hub",
-      "difficulty": "Easy",
-      "estimated_hours": 6,
-      "description": "A self-hosted automation hub that ingests RSS feeds or X/Twitter streams, parses the payloads, applies a lightweight local AI transformation layer to format the content, and broadcasts customized updates out to WhatsApp Channels, Telegram, and Discord.",
+      "title": "Production-Ready MLOps Mini-Course API & Containerizer",
+      "difficulty": "Medium",
+      "estimated_hours": 10,
+      "description": "A streamlined microservice template that takes a raw machine learning Jupyter notebook, refactors it into a clean FastAPI application tracked with MLflow, containerized via Docker, and tested continuously via GitHub Actions with data drift monitoring.",
       "tech_stack": [
         "Python",
+        "uv",
         "FastAPI",
-        "Telegram Bot API",
-        "WhatsApp Business API / Webhooks",
-        "Discord.py"
+        "Docker",
+        "MLflow",
+        "GitHub Actions",
+        "Evidently"
       ],
-      "source_inspiration": "relay-hub (GitHub)",
+      "source_inspiration": "mlops-for-data-scientists (GitHub)",
       "steps": [
-        "Step 1: Write an ingestion engine capable of reading multiple RSS feeds and extracting article text and metadata.",
-        "Step 2: Create a translation/summarization module using local or lightweight cloud LLMs to tailor the text tone for each target platform.",
-        "Step 3: Set up outbound message handlers for Telegram, Discord, and WhatsApp Webhooks.",
-        "Step 4: Deploy the aggregator as a containerized microservice with environment variable configuration for ease of self-hosting."
+        "Task 1: Refactor a sample data science Jupyter notebook into modular Python scripts managed by the 'uv' package installer for rapid dependency resolution.",
+        "Task 2: Wrap the inference pipeline inside a FastAPI web service endpoint complete with data input validation models (Pydantic).",
+        "Task 3: Configure an MLflow tracking client to log model artifacts, metrics, and parameters during training runs.",
+        "Task 4: Create a multi-stage Dockerfile and a GitHub Actions workflow that automatically builds the container, runs unit tests, and evaluates data drift using Evidently."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your local development stack for latent tool overhead—evaluate if switching or optimizing your current AI coding agent setup reduces debug time.",
-    "Action 2: Implement an automated idle-time routine to run background script refactoring or dependency updates while you are away from the keyboard.",
-    "Action 3: Build a quick personal script to log and track your API token expenditure and estimate associated runtime energy footprints.",
-    "Action 4: Set up a structured GitHub Actions pipeline for your current side project to streamline the path from local Jupyter notebook or script to production container."
+    "Action 1: Audit your AI coding assistant configuration files to explicitly enforce a rule that requires the agent to run and pass test suites before declaring a task complete.",
+    "Action 2: Set up a local background script to organize and compress your scattered scratchpads and logs during off-peak hours to reduce cognitive clutter.",
+    "Action 3: Implement a strict 15-minute timebox for debugging AI-generated code before stepping back to architecturally review the underlying assumptions.",
+    "Action 4: Regularly prune unused developer tools and browser extensions to reduce the latent overhead and maintenance cost of your local stack."
   ]
 }
