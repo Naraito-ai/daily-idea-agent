@@ -1,20 +1,12 @@
 {
-  "last_updated": "2026-12-11 22:35:15",
+  "last_updated": "2026-12-12 21:11:52",
   "scraped_sources": {
     "github": [
-      {
-        "name": "ai-crypto-signals",
-        "owner": "Oiltheexemplify",
-        "description": "AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.",
-        "stars": 171,
-        "url": "https://github.com/Oiltheexemplify/ai-crypto-signals",
-        "category": "AI / ML"
-      },
       {
         "name": "mlops-for-data-scientists",
         "owner": "Future-Proof-DS",
         "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
-        "stars": 138,
+        "stars": 143,
         "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
         "category": "AI / ML"
       },
@@ -38,15 +30,23 @@
         "name": "Ledger",
         "owner": "Mr-Skeleton-Max",
         "description": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
-        "stars": 68,
+        "stars": 76,
         "url": "https://github.com/Mr-Skeleton-Max/Ledger",
+        "category": "AI / ML"
+      },
+      {
+        "name": "redlnx",
+        "owner": "RedLnx-dev",
+        "description": "A complete workstation for your photos, free to use and free software. Organize, develop and edit your RAW files on your own computer.",
+        "stars": 60,
+        "url": "https://github.com/RedLnx-dev/redlnx",
         "category": "AI / ML"
       },
       {
         "name": "meshmuse",
         "owner": "liebridunin1973",
         "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-        "stars": 1434,
+        "stars": 1436,
         "url": "https://github.com/liebridunin1973/meshmuse",
         "category": "Automation / Productivity"
       },
@@ -54,7 +54,7 @@
         "name": "sleepytoken",
         "owner": "erkamyaman",
         "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-        "stars": 893,
+        "stars": 1055,
         "url": "https://github.com/erkamyaman/sleepytoken",
         "category": "Automation / Productivity"
       },
@@ -70,7 +70,7 @@
         "name": "MaaDeltaForce",
         "owner": "quensol",
         "description": "《三角洲行动》特勤处后台自动收菜与制造工具，基于 MaaFramework + PP-OCRv6 + WebView2 后台云游戏 + PySide6 Fluent GUI，支持实时最高时薪规划、满仓安全保护与免依赖便携运行",
-        "stars": 157,
+        "stars": 163,
         "url": "https://github.com/quensol/MaaDeltaForce",
         "category": "Automation / Productivity"
       },
@@ -85,24 +85,14 @@
     ],
     "hacker_news": [
       {
-        "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
-        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-        "score": 35
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "score": 634
       },
       {
-        "title": "OpenFace – A permanent archive for open-source AI models",
-        "url": "https://openface.co/",
-        "score": 810
-      },
-      {
-        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "url": "https://arxiv.org/abs/2509.24372",
-        "score": 148
-      },
-      {
-        "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-        "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-        "score": 1695
+        "title": "A Brain Tumor Patient's Journey",
+        "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+        "score": 10
       }
     ],
     "arxiv": [
@@ -161,79 +151,78 @@
         "title": "Why my developer agent never runs tests, and the rules that keep it on task",
         "description": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…",
         "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
-        "reactions": 24
+        "reactions": 29
       }
     ]
   },
-  "trends": "Today's technology landscape highlights a strong push toward agentic automation, multimodal reasoning architectures, and practical MLOps pipelines. Key themes include asynchronous background productivity tools (like spending unused LLM tokens while sleeping), Model Context Protocol (MCP) bridges for creative software integration (Blender, office apps), and the rapid emergence of multimodal and recursive self-improvement agentic research. Concurrently, developers are grappling with the debugging overhead of rapid AI-generated code ('30 seconds to write, 3 hours to debug') and the structural rules required to keep automated developer agents focused on validation and testing.",
+  "trends": "Today's technical landscape is heavily dominated by agentic workflows, Model Context Protocol (MCP) integrations, background idle-time automation, and rigorous MLOps practices. Developers are shifting from writing standalone code to building self-contained agents that interact with local tools (like Blender and office suites), consume leftover AI tokens overnight, and face real-world challenges around agent runtimes, verification, and testing discipline.",
   "ideas": [
     {
-      "title": "Asynchronous Background Note-to-Project Synthesizer",
+      "title": "Idle-Time Background Project Generator",
       "difficulty": "Medium",
       "estimated_hours": 12,
-      "description": "A background automation daemon that monitors your personal notes directory (Obsidian, Notion, or local Markdown files), aggregates fragmented half-baked thoughts while you sleep, and uses local/cost-efficient LLM APIs to scaffold out working repository boilerplates, initial unit tests, and README roadmaps.",
+      "description": "A local daemon application that monitors your note-taking apps and daily scratchpads, then automatically consumes your leftover/idle API token quotas overnight to generate boilerplate architecture, initial code scaffolding, and rough drafts of features for your future side projects while you sleep.",
       "tech_stack": [
         "Python",
-        "Watchdog",
         "FastAPI",
-        "OpenAI API / Local LLM",
-        "GitPython"
+        "OpenAI/Anthropic API",
+        "SQLite",
+        "GitHub API"
       ],
       "source_inspiration": "sleepytoken (GitHub)",
       "steps": [
-        "Task 1: Set up a file system watcher using Python's watchdog library to detect modifications or new entries in a designated markdown notes folder.",
-        "Task 2: Build an LLM parsing pipeline that extracts actionable project goals, requirements, and tech stacks from unstructured daily notes.",
-        "Task 3: Implement an automated code scaffolding module that creates directory structures, boilerplate configuration files, and initial functional templates.",
-        "Task 4: Write an integration with GitPython to automatically initialize a local git repository, commit the generated code structure, and open a summary dashboard log."
+        "Task 1: Set up a local Python background service that periodically parses markdown notes from a specified directory.",
+        "Task 2: Integrate an API quota tracker to determine when your usage is low or cheap, and trigger a scheduled batch runner.",
+        "Task 3: Build an LLM prompt pipeline that converts unstructured raw notes into structured GitHub issues, project descriptions, and base directory structures.",
+        "Task 4: Implement an automated git-commit and push mechanism to push the generated draft code directly to private scratch repositories on GitHub."
       ]
     },
     {
-      "title": "MCP-Enabled Multimodal Visual Code Review Agent",
-      "difficulty": "Hard",
-      "estimated_hours": 20,
-      "description": "An AI agent leveraging the Model Context Protocol (MCP) and multimodal vision-centric search benchmarks. It captures UI screenshots of your running web app, cross-references them with the pull request diff, and runs automated visual and functional auditing using both code syntax checks and layout perception models.",
-      "tech_stack": [
-        "TypeScript",
-        "Model Context Protocol (MCP)",
-        "Playwright",
-        "Tailwind/React",
-        "Multimodal VLM API"
-      ],
-      "source_inspiration": "AI-Engineering-Workshop & MI-MMSearch (arXiv)",
-      "steps": [
-        "Task 1: Build an MCP server wrapper that exposes git diff metrics, recent commit messages, and repository context to external clients.",
-        "Task 2: Implement a Playwright automation script that navigates local UI routes and snaps high-resolution screenshots upon a PR trigger.",
-        "Task 3: Construct a multimodal analysis workflow that sends both UI screenshots and code diffs to a vision language model to detect regressions or layout bugs.",
-        "Task 4: Output automated, structured markdown review comments directly back into GitHub PR checks, enforcing strict validation rules before human review."
-      ]
-    },
-    {
-      "title": "Production-Ready MLOps Mini-Course API & Containerizer",
+      "title": "Multi-Modal Agentic Content Relay Hub",
       "difficulty": "Medium",
       "estimated_hours": 10,
-      "description": "A streamlined microservice template that takes a raw machine learning Jupyter notebook, refactors it into a clean FastAPI application tracked with MLflow, containerized via Docker, and tested continuously via GitHub Actions with data drift monitoring.",
+      "description": "A self-hosted relay hub that ingests RSS feeds and social media posts, uses multimodal vision and LLM models to summarize and format the content with relevant generated assets, and routes the output securely to messaging channels like WhatsApp, Telegram, and Discord.",
       "tech_stack": [
-        "Python",
-        "uv",
-        "FastAPI",
         "Docker",
-        "MLflow",
-        "GitHub Actions",
-        "Evidently"
+        "Node.js",
+        "Express",
+        "Redis",
+        "Telegram Bot API",
+        "WhatsApp Web API"
       ],
-      "source_inspiration": "mlops-for-data-scientists (GitHub)",
+      "source_inspiration": "relay-hub & MI-MMSearch (GitHub & arXiv)",
       "steps": [
-        "Task 1: Refactor a sample data science Jupyter notebook into modular Python scripts managed by the 'uv' package installer for rapid dependency resolution.",
-        "Task 2: Wrap the inference pipeline inside a FastAPI web service endpoint complete with data input validation models (Pydantic).",
-        "Task 3: Configure an MLflow tracking client to log model artifacts, metrics, and parameters during training runs.",
-        "Task 4: Create a multi-stage Dockerfile and a GitHub Actions workflow that automatically builds the container, runs unit tests, and evaluates data drift using Evidently."
+        "Task 1: Create a unified ingest module using Docker that polls configurable RSS feeds and web endpoints.",
+        "Task 2: Build a processing pipeline incorporating vision-centric parsing to extract relevant thumbnails or charts from linked articles.",
+        "Task 3: Develop message adapter plugins for Telegram, Discord, and WhatsApp Web to format and dispatch the summaries cleanly.",
+        "Task 4: Containerize the entire stack with Docker-Compose and add a simple dashboard to monitor delivery status and rate limits."
+      ]
+    },
+    {
+      "title": "Agentic Test-Driven Development (TDD) Enforcer",
+      "difficulty": "Hard",
+      "estimated_hours": 16,
+      "description": "A wrapper CLI tool and Git hook system for coding agents that intercepts code generation outputs. It forces the agent to write and execute unit tests, inspect diff stubs, and verify runtime pass conditions before marking any code ticket or PR as ready for human review.",
+      "tech_stack": [
+        "TypeScript",
+        "Node.js",
+        "Git Hooks",
+        "Jest / Vitest",
+        "Anthropic Claude SDK"
+      ],
+      "source_inspiration": "Why my developer agent never runs tests (Dev.to article)",
+      "steps": [
+        "Task 1: Build a Git pre-commit and pre-push hook manager in TypeScript to intercept agent-generated code modifications.",
+        "Task 2: Implement a static code analysis parser that scans the diff for common stub patterns, mock bypasses, or missing test suites.",
+        "Task 3: Create an automated runner that triggers the project's test suite and parses the test coverage output.",
+        "Task 4: Set up an interactive loop feedback mechanism that feeds failing test errors back to the agent instructions with a strict 'BLOCKED' enforcement rule until tests pass."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your AI coding assistant configuration files to explicitly enforce a rule that requires the agent to run and pass test suites before declaring a task complete.",
-    "Action 2: Set up a local background script to organize and compress your scattered scratchpads and logs during off-peak hours to reduce cognitive clutter.",
-    "Action 3: Implement a strict 15-minute timebox for debugging AI-generated code before stepping back to architecturally review the underlying assumptions.",
-    "Action 4: Regularly prune unused developer tools and browser extensions to reduce the latent overhead and maintenance cost of your local stack."
+    "Action 1: Review your current AI subscription token usage patterns and configure an automated idle-time background script to utilize leftover nightly quotas safely.",
+    "Action 2: Audit your developer agent setup and enforce a strict prompt rule requiring automated test suite execution before allowing any code diff to merge.",
+    "Action 3: Evaluate the latent heat of your current developer tool stack by listing tools you rarely use and removing bottlenecks that bloat agent runtime.",
+    "Action 4: Set up a local MLOps pipeline template containing uv, Docker, and FastAPI to streamline your next AI microservice deployment."
   ]
 }
