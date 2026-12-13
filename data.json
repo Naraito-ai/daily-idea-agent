@@ -1,15 +1,7 @@
 {
-  "last_updated": "2026-12-12 21:11:52",
+  "last_updated": "2026-12-13 20:32:32",
   "scraped_sources": {
     "github": [
-      {
-        "name": "mlops-for-data-scientists",
-        "owner": "Future-Proof-DS",
-        "description": "Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently.",
-        "stars": 143,
-        "url": "https://github.com/Future-Proof-DS/mlops-for-data-scientists",
-        "category": "AI / ML"
-      },
       {
         "name": "AI-Engineering-Lab",
         "owner": "QuarkLocksmithDetect",
@@ -30,23 +22,31 @@
         "name": "Ledger",
         "owner": "Mr-Skeleton-Max",
         "description": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
-        "stars": 76,
+        "stars": 95,
         "url": "https://github.com/Mr-Skeleton-Max/Ledger",
         "category": "AI / ML"
       },
       {
-        "name": "redlnx",
-        "owner": "RedLnx-dev",
-        "description": "A complete workstation for your photos, free to use and free software. Organize, develop and edit your RAW files on your own computer.",
-        "stars": 60,
-        "url": "https://github.com/RedLnx-dev/redlnx",
+        "name": "crypto-analytics-platform",
+        "owner": "Meh4058",
+        "description": "Crypto Analytics Platform lets you place simulated trades and track wallet values.",
+        "stars": 39,
+        "url": "https://github.com/Meh4058/crypto-analytics-platform",
+        "category": "AI / ML"
+      },
+      {
+        "name": "fin-maestro-web-app",
+        "owner": "khalid5060",
+        "description": "Simulate trades and backtest strategies in Fin Maestro Web App.",
+        "stars": 38,
+        "url": "https://github.com/khalid5060/fin-maestro-web-app",
         "category": "AI / ML"
       },
       {
         "name": "meshmuse",
         "owner": "liebridunin1973",
         "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-        "stars": 1436,
+        "stars": 1440,
         "url": "https://github.com/liebridunin1973/meshmuse",
         "category": "Automation / Productivity"
       },
@@ -54,24 +54,8 @@
         "name": "sleepytoken",
         "owner": "erkamyaman",
         "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-        "stars": 1055,
+        "stars": 1202,
         "url": "https://github.com/erkamyaman/sleepytoken",
-        "category": "Automation / Productivity"
-      },
-      {
-        "name": "relay-hub",
-        "owner": "mocasus",
-        "description": "Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord",
-        "stars": 343,
-        "url": "https://github.com/mocasus/relay-hub",
-        "category": "Automation / Productivity"
-      },
-      {
-        "name": "MaaDeltaForce",
-        "owner": "quensol",
-        "description": "《三角洲行动》特勤处后台自动收菜与制造工具，基于 MaaFramework + PP-OCRv6 + WebView2 后台云游戏 + PySide6 Fluent GUI，支持实时最高时薪规划、满仓安全保护与免依赖便携运行",
-        "stars": 163,
-        "url": "https://github.com/quensol/MaaDeltaForce",
         "category": "Automation / Productivity"
       },
       {
@@ -81,18 +65,39 @@
         "stars": 109,
         "url": "https://github.com/ibrboy189-glitch/microsoft-office-pro-rabelin",
         "category": "Automation / Productivity"
+      },
+      {
+        "name": "microsoft-office-noveren",
+        "owner": "velikhawk",
+        "description": "Edit reports and review PDFs with context visible in Microsoft Office Noveren.",
+        "stars": 108,
+        "url": "https://github.com/velikhawk/microsoft-office-noveren",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "acrobat-pro-dajaven-pdf-workspace",
+        "owner": "soumyarup1234567-gif",
+        "description": "Detect form fields and create fillable entries — redact sensitive text before sharing.",
+        "stars": 108,
+        "url": "https://github.com/soumyarup1234567-gif/acrobat-pro-dajaven-pdf-workspace",
+        "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "Search smuggling: AI rigs its research to prove its point",
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-        "score": 634
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "score": 119
       },
       {
-        "title": "A Brain Tumor Patient's Journey",
-        "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
-        "score": 10
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "score": 53
+      },
+      {
+        "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+        "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+        "score": 180
       }
     ],
     "arxiv": [
@@ -133,7 +138,7 @@
         "title": "What Actually Determines AI Agent Runtime",
         "description": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on...",
         "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
-        "reactions": 57
+        "reactions": 58
       },
       {
         "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
@@ -142,87 +147,84 @@
         "reactions": 72
       },
       {
-        "title": "The Flower Hair-Clip Hotfix: A 6:30 AM Bus Ride Lesson in Problem Solving",
-        "description": "Semester 7 just wrapped up, and it got me thinking back to some commute lore from Phase 1—about three...",
-        "url": "https://dev.to/thethirdcup/the-flower-hair-clip-hotfix-a-630-am-bus-ride-lesson-in-problem-solving-41lg",
-        "reactions": 85
-      },
-      {
         "title": "Why my developer agent never runs tests, and the rules that keep it on task",
         "description": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…",
         "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
         "reactions": 29
+      },
+      {
+        "title": "100% Green Tests, 0% Ready for Real Code",
+        "description": "72 passing tests felt pretty safe. That was the exact moment I should have started worrying.         ...",
+        "url": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
+        "reactions": 53
       }
     ]
   },
-  "trends": "Today's technical landscape is heavily dominated by agentic workflows, Model Context Protocol (MCP) integrations, background idle-time automation, and rigorous MLOps practices. Developers are shifting from writing standalone code to building self-contained agents that interact with local tools (like Blender and office suites), consume leftover AI tokens overnight, and face real-world challenges around agent runtimes, verification, and testing discipline.",
+  "trends": "Today's tech landscape is defined by the explosive growth of autonomous AI agents, recursive self-improvement frameworks, and context-aware productivity bridges. Developers are shifting from writing manual boilerplate code to orchestrating background automation workers (such as nocturnal token-burning agents) and building specialized Model Context Protocol (MCP) integrations for creative tools like Blender and office suites. Concurrently, discussions around AI-generated text volume and the challenges of agentic code debugging ('30 seconds to write, 3 hours to debug') highlight the urgent need for robust test-enforcement mechanisms and runtime optimization.",
   "ideas": [
     {
-      "title": "Idle-Time Background Project Generator",
+      "title": "Nocturnal Backlog Burner Agent",
       "difficulty": "Medium",
-      "estimated_hours": 12,
-      "description": "A local daemon application that monitors your note-taking apps and daily scratchpads, then automatically consumes your leftover/idle API token quotas overnight to generate boilerplate architecture, initial code scaffolding, and rough drafts of features for your future side projects while you sleep.",
+      "estimated_hours": 8,
+      "description": "An asynchronous developer utility inspired by 'sleepytoken' that wakes up during off-peak hours, consumes remaining API rate limits or tokens, analyzes the user's rough scratchpad notes or TODO comments, and automatically generates functional prototype modules and submits local draft PRs.",
       "tech_stack": [
         "Python",
-        "FastAPI",
-        "OpenAI/Anthropic API",
-        "SQLite",
-        "GitHub API"
+        "LangChain",
+        "GitHub API",
+        "OpenAI / Anthropic SDK",
+        "SQLite"
       ],
       "source_inspiration": "sleepytoken (GitHub)",
       "steps": [
-        "Task 1: Set up a local Python background service that periodically parses markdown notes from a specified directory.",
-        "Task 2: Integrate an API quota tracker to determine when your usage is low or cheap, and trigger a scheduled batch runner.",
-        "Task 3: Build an LLM prompt pipeline that converts unstructured raw notes into structured GitHub issues, project descriptions, and base directory structures.",
-        "Task 4: Implement an automated git-commit and push mechanism to push the generated draft code directly to private scratch repositories on GitHub."
+        "Task 1: Build a local daemon script that checks available API quotas and local markdown note files at midnight.",
+        "Task 2: Implement an LLM planning step that parses unstructured notes into prioritized developer task blocks.",
+        "Task 3: Integrate Git automation to spawn a feature branch, generate the code implementation, and run local validation scripts.",
+        "Task 4: Create a summary notification dashboard logging what code was generated while you slept."
       ]
     },
     {
-      "title": "Multi-Modal Agentic Content Relay Hub",
-      "difficulty": "Medium",
-      "estimated_hours": 10,
-      "description": "A self-hosted relay hub that ingests RSS feeds and social media posts, uses multimodal vision and LLM models to summarize and format the content with relevant generated assets, and routes the output securely to messaging channels like WhatsApp, Telegram, and Discord.",
-      "tech_stack": [
-        "Docker",
-        "Node.js",
-        "Express",
-        "Redis",
-        "Telegram Bot API",
-        "WhatsApp Web API"
-      ],
-      "source_inspiration": "relay-hub & MI-MMSearch (GitHub & arXiv)",
-      "steps": [
-        "Task 1: Create a unified ingest module using Docker that polls configurable RSS feeds and web endpoints.",
-        "Task 2: Build a processing pipeline incorporating vision-centric parsing to extract relevant thumbnails or charts from linked articles.",
-        "Task 3: Develop message adapter plugins for Telegram, Discord, and WhatsApp Web to format and dispatch the summaries cleanly.",
-        "Task 4: Containerize the entire stack with Docker-Compose and add a simple dashboard to monitor delivery status and rate limits."
-      ]
-    },
-    {
-      "title": "Agentic Test-Driven Development (TDD) Enforcer",
+      "title": "MCP Blender Scene Generator Assistant",
       "difficulty": "Hard",
-      "estimated_hours": 16,
-      "description": "A wrapper CLI tool and Git hook system for coding agents that intercepts code generation outputs. It forces the agent to write and execute unit tests, inspect diff stubs, and verify runtime pass conditions before marking any code ticket or PR as ready for human review.",
+      "estimated_hours": 12,
+      "description": "A Model Context Protocol (MCP) server bridge that allows local and remote AI chat interfaces to directly control 3D environments, procedurally generate meshes, apply procedural material shaders, and configure lighting parameters inside Blender via text prompts.",
       "tech_stack": [
-        "TypeScript",
-        "Node.js",
-        "Git Hooks",
-        "Jest / Vitest",
-        "Anthropic Claude SDK"
+        "Python",
+        "Blender Python API (bpy)",
+        "FastMCP",
+        "WebSockets"
       ],
-      "source_inspiration": "Why my developer agent never runs tests (Dev.to article)",
+      "source_inspiration": "meshmuse (GitHub)",
       "steps": [
-        "Task 1: Build a Git pre-commit and pre-push hook manager in TypeScript to intercept agent-generated code modifications.",
-        "Task 2: Implement a static code analysis parser that scans the diff for common stub patterns, mock bypasses, or missing test suites.",
-        "Task 3: Create an automated runner that triggers the project's test suite and parses the test coverage output.",
-        "Task 4: Set up an interactive loop feedback mechanism that feeds failing test errors back to the agent instructions with a strict 'BLOCKED' enforcement rule until tests pass."
+        "Task 1: Set up a FastMCP server blueprint capable of exposing custom tools for 3D coordinate mapping.",
+        "Task 2: Write a Blender background addon script using `bpy` to safely execute primitive generation and material node creation commands.",
+        "Task 3: Establish a secure WebSocket communication layer between the MCP server and the Blender instance.",
+        "Task 4: Test end-to-end prompts from an external AI client (like Claude Desktop) to construct a complete low-poly scene."
+      ]
+    },
+    {
+      "title": "Agentic Test-Enforcement Linter Gate",
+      "difficulty": "Easy",
+      "estimated_hours": 5,
+      "description": "A pre-commit and CI hook utility that audits AI-generated code blocks for missing test coverage, stubbed functions, and mock bypasses, ensuring agents cannot mark a ticket or PR as complete without real, functioning execution tests.",
+      "tech_stack": [
+        "Node.js",
+        "TypeScript",
+        "AST Parsers (Babel/Tree-sitter)",
+        "Git Hooks"
+      ],
+      "source_inspiration": "Why my developer agent never runs tests (Dev.to)",
+      "steps": [
+        "Task 1: Create a command-line interface tool that analyzes a git diff for newly added code functions.",
+        "Task 2: Build an AST traversal module to detect empty function bodies, explicit `TODO` stubs, or mock-only test assertions.",
+        "Task 3: Write validation rules that block commits or PR readiness labels if execution test files are absent.",
+        "Task 4: Integrate the CLI into local git pre-commit hooks and GitHub Actions workflows."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Review your current AI subscription token usage patterns and configure an automated idle-time background script to utilize leftover nightly quotas safely.",
-    "Action 2: Audit your developer agent setup and enforce a strict prompt rule requiring automated test suite execution before allowing any code diff to merge.",
-    "Action 3: Evaluate the latent heat of your current developer tool stack by listing tools you rarely use and removing bottlenecks that bloat agent runtime.",
-    "Action 4: Set up a local MLOps pipeline template containing uv, Docker, and FastAPI to streamline your next AI microservice deployment."
+    "Action 1: Implement a strict pre-commit hook that automatically scans your codebase diff for AI-generated stub functions or missing tests before allowing pushes.",
+    "Action 2: Audit your current developer toolchain stack for 'latent heat'—evaluate if switching or adding a new AI assistant tool genuinely saves time or introduces excessive debugging overhead.",
+    "Action 3: Create a dedicated 'scratchpad' markdown file to capture unstructured feature ideas during the day so automated background scripts can process them later.",
+    "Action 4: Set up explicit rule configurations (system prompts or `.cursorrules` / `.github/copilot-instructions.md`) that explicitly forbid your coding agents from skipping test suites."
   ]
 }
