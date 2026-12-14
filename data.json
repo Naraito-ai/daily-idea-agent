@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13 20:32:32",
+  "last_updated": "2026-12-14 23:45:31",
   "scraped_sources": {
     "github": [
       {
@@ -19,43 +19,43 @@
         "category": "AI / ML"
       },
       {
-        "name": "Ledger",
-        "owner": "Mr-Skeleton-Max",
-        "description": "Ledger: Sublinear KV-Cache Attention via Token Last Occurrences",
-        "stars": 95,
-        "url": "https://github.com/Mr-Skeleton-Max/Ledger",
-        "category": "AI / ML"
-      },
-      {
         "name": "crypto-analytics-platform",
         "owner": "Meh4058",
         "description": "Crypto Analytics Platform lets you place simulated trades and track wallet values.",
-        "stars": 39,
+        "stars": 111,
         "url": "https://github.com/Meh4058/crypto-analytics-platform",
+        "category": "AI / ML"
+      },
+      {
+        "name": "keytremor",
+        "owner": "ds-kimi",
+        "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+        "stars": 110,
+        "url": "https://github.com/ds-kimi/keytremor",
         "category": "AI / ML"
       },
       {
         "name": "fin-maestro-web-app",
         "owner": "khalid5060",
         "description": "Simulate trades and backtest strategies in Fin Maestro Web App.",
-        "stars": 38,
+        "stars": 110,
         "url": "https://github.com/khalid5060/fin-maestro-web-app",
         "category": "AI / ML"
-      },
-      {
-        "name": "meshmuse",
-        "owner": "liebridunin1973",
-        "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-        "stars": 1440,
-        "url": "https://github.com/liebridunin1973/meshmuse",
-        "category": "Automation / Productivity"
       },
       {
         "name": "sleepytoken",
         "owner": "erkamyaman",
         "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-        "stars": 1202,
+        "stars": 1565,
         "url": "https://github.com/erkamyaman/sleepytoken",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "content-machine",
+        "owner": "Sujals18",
+        "description": "Content Machine turns topics into inspectable short-video MP4s and resumable artifacts.",
+        "stars": 110,
+        "url": "https://github.com/Sujals18/content-machine",
         "category": "Automation / Productivity"
       },
       {
@@ -83,62 +83,40 @@
         "category": "Automation / Productivity"
       }
     ],
-    "hacker_news": [
-      {
-        "title": "AI is writing the equivalent of the public internet every 15 days",
-        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-        "score": 119
-      },
-      {
-        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-        "score": 53
-      },
-      {
-        "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-        "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-        "score": 180
-      }
-    ],
+    "hacker_news": [],
     "arxiv": [
       {
-        "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
-        "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow mul...",
-        "url": "http://arxiv.org/abs/2612.17347v1"
+        "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
+        "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineer...",
+        "url": "http://arxiv.org/abs/2612.19037v1"
       },
       {
-        "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
-        "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring k...",
-        "url": "http://arxiv.org/abs/2612.17344v1"
+        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+        "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adap...",
+        "url": "http://arxiv.org/abs/2612.19034v1"
       },
       {
-        "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
-        "summary": "All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate...",
-        "url": "http://arxiv.org/abs/2612.17340v1"
+        "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+        "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalise...",
+        "url": "http://arxiv.org/abs/2612.19031v1"
       },
       {
-        "title": "Agentic Video Motion Editing with Point Tracks",
-        "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events...",
-        "url": "http://arxiv.org/abs/2612.17336v1"
+        "title": "EigenMark : Robust and Undetectable Image Watermarking",
+        "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered late...",
+        "url": "http://arxiv.org/abs/2612.19030v1"
       },
       {
-        "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
-        "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI ...",
-        "url": "http://arxiv.org/abs/2612.17333v1"
+        "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
+        "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in dat...",
+        "url": "http://arxiv.org/abs/2612.19029v1"
       }
     ],
     "devto": [
       {
-        "title": "The latent heat of developer tools",
-        "description": "Switching out parts in your developer stack can be expensive. Sure, agentic coding makes it faster...",
-        "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
-        "reactions": 33
-      },
-      {
         "title": "What Actually Determines AI Agent Runtime",
         "description": "\"Hey, how long will it take you to audit twenty open source repositories against the PR history on...",
         "url": "https://dev.to/dannwaneri/what-actually-determines-ai-agent-runtime-2nl8",
-        "reactions": 58
+        "reactions": 59
       },
       {
         "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
@@ -150,81 +128,82 @@
         "title": "Why my developer agent never runs tests, and the rules that keep it on task",
         "description": "The developer agent never runs the tests. It builds the whole ticket, checks its diff for stubs, hands the change to QA, and stops with BLOCKED after the same…",
         "url": "https://dev.to/shubham399/why-my-developer-agent-never-runs-tests-and-the-rules-that-keep-it-on-task-4odg",
-        "reactions": 29
+        "reactions": 30
+      },
+      {
+        "title": "How I Run Two Free Products With 25k+ Users on a $20 Bill",
+        "description": "SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.",
+        "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00",
+        "reactions": 25
       },
       {
         "title": "100% Green Tests, 0% Ready for Real Code",
         "description": "72 passing tests felt pretty safe. That was the exact moment I should have started worrying.         ...",
         "url": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
-        "reactions": 53
+        "reactions": 54
       }
     ]
   },
-  "trends": "Today's tech landscape is defined by the explosive growth of autonomous AI agents, recursive self-improvement frameworks, and context-aware productivity bridges. Developers are shifting from writing manual boilerplate code to orchestrating background automation workers (such as nocturnal token-burning agents) and building specialized Model Context Protocol (MCP) integrations for creative tools like Blender and office suites. Concurrently, discussions around AI-generated text volume and the challenges of agentic code debugging ('30 seconds to write, 3 hours to debug') highlight the urgent need for robust test-enforcement mechanisms and runtime optimization.",
+  "trends": "Today's trends center on lightweight AI agent architectures, local model orchestration, and developer workflow automation tools that reduce context-switching.",
   "ideas": [
     {
-      "title": "Nocturnal Backlog Burner Agent",
+      "title": "Local Markdown LLM Refactoring Companion",
+      "difficulty": "Easy",
+      "estimated_hours": 4,
+      "description": "A CLI tool that reads a directory of markdown draft files and uses local LLMs (via Ollama or Llamafile) to automatically clean up notes, format action items, and cross-reference research topics.",
+      "tech_stack": [
+        "Python",
+        "Ollama",
+        "Markdown-IT"
+      ],
+      "source_inspiration": "Local LLM wrappers and developer workspace tools.",
+      "steps": [
+        "Set up a local Python environment and install the Ollama client library.",
+        "Write a file scanner that reads files with .md extension in the target path.",
+        "Feed markdown chunks to LLM to summarize and format to standard templates."
+      ]
+    },
+    {
+      "title": "Automated Dev.to to Social Thread Synthesizer",
       "difficulty": "Medium",
       "estimated_hours": 8,
-      "description": "An asynchronous developer utility inspired by 'sleepytoken' that wakes up during off-peak hours, consumes remaining API rate limits or tokens, analyzes the user's rough scratchpad notes or TODO comments, and automatically generates functional prototype modules and submits local draft PRs.",
-      "tech_stack": [
-        "Python",
-        "LangChain",
-        "GitHub API",
-        "OpenAI / Anthropic SDK",
-        "SQLite"
-      ],
-      "source_inspiration": "sleepytoken (GitHub)",
-      "steps": [
-        "Task 1: Build a local daemon script that checks available API quotas and local markdown note files at midnight.",
-        "Task 2: Implement an LLM planning step that parses unstructured notes into prioritized developer task blocks.",
-        "Task 3: Integrate Git automation to spawn a feature branch, generate the code implementation, and run local validation scripts.",
-        "Task 4: Create a summary notification dashboard logging what code was generated while you slept."
-      ]
-    },
-    {
-      "title": "MCP Blender Scene Generator Assistant",
-      "difficulty": "Hard",
-      "estimated_hours": 12,
-      "description": "A Model Context Protocol (MCP) server bridge that allows local and remote AI chat interfaces to directly control 3D environments, procedurally generate meshes, apply procedural material shaders, and configure lighting parameters inside Blender via text prompts.",
-      "tech_stack": [
-        "Python",
-        "Blender Python API (bpy)",
-        "FastMCP",
-        "WebSockets"
-      ],
-      "source_inspiration": "meshmuse (GitHub)",
-      "steps": [
-        "Task 1: Set up a FastMCP server blueprint capable of exposing custom tools for 3D coordinate mapping.",
-        "Task 2: Write a Blender background addon script using `bpy` to safely execute primitive generation and material node creation commands.",
-        "Task 3: Establish a secure WebSocket communication layer between the MCP server and the Blender instance.",
-        "Task 4: Test end-to-end prompts from an external AI client (like Claude Desktop) to construct a complete low-poly scene."
-      ]
-    },
-    {
-      "title": "Agentic Test-Enforcement Linter Gate",
-      "difficulty": "Easy",
-      "estimated_hours": 5,
-      "description": "A pre-commit and CI hook utility that audits AI-generated code blocks for missing test coverage, stubbed functions, and mock bypasses, ensuring agents cannot mark a ticket or PR as complete without real, functioning execution tests.",
+      "description": "A GitHub Action-based workflow that monitors your Dev.to rss feed and automatically converts long-form developer articles into highly engaging micro-threads or summary graphics using canvas rendering.",
       "tech_stack": [
         "Node.js",
-        "TypeScript",
-        "AST Parsers (Babel/Tree-sitter)",
-        "Git Hooks"
+        "GitHub Actions",
+        "Puppeteer",
+        "Canvas API"
       ],
-      "source_inspiration": "Why my developer agent never runs tests (Dev.to)",
+      "source_inspiration": "Dev.to tags and GitHub Actions automation templates.",
       "steps": [
-        "Task 1: Create a command-line interface tool that analyzes a git diff for newly added code functions.",
-        "Task 2: Build an AST traversal module to detect empty function bodies, explicit `TODO` stubs, or mock-only test assertions.",
-        "Task 3: Write validation rules that block commits or PR readiness labels if execution test files are absent.",
-        "Task 4: Integrate the CLI into local git pre-commit hooks and GitHub Actions workflows."
+        "Create a Node script to parse your Dev.to user RSS feed.",
+        "Integrate an image generation library or HTML-to-image converter to generate slide summaries.",
+        "Configure a daily cron scheduler in a GitHub repository."
+      ]
+    },
+    {
+      "title": "Smart Clipboard Agent for Terminal Commands",
+      "difficulty": "Hard",
+      "estimated_hours": 12,
+      "description": "A background utility that listens to terminal commands and copies execution failures directly to your clipboard, translates the error with an LLM, and suggests a corrected command or shell script in real-time.",
+      "tech_stack": [
+        "Rust or Python",
+        "Local LLM",
+        "Clipboard API",
+        "Shell Integration"
+      ],
+      "source_inspiration": "AI-powered terminal assistants.",
+      "steps": [
+        "Create a shell hook (e.g. preexec/precmd in zsh/powershell) to intercept command exit codes.",
+        "When an exit code is non-zero, capture stderr and query the local LLM.",
+        "Push the recommended fix directly to clipboard and print a clean notice."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Implement a strict pre-commit hook that automatically scans your codebase diff for AI-generated stub functions or missing tests before allowing pushes.",
-    "Action 2: Audit your current developer toolchain stack for 'latent heat'—evaluate if switching or adding a new AI assistant tool genuinely saves time or introduces excessive debugging overhead.",
-    "Action 3: Create a dedicated 'scratchpad' markdown file to capture unstructured feature ideas during the day so automated background scripts can process them later.",
-    "Action 4: Set up explicit rule configurations (system prompts or `.cursorrules` / `.github/copilot-instructions.md`) that explicitly forbid your coding agents from skipping test suites."
+    "Set up an alias in your bash/zshrc to automate your most common git commit messages.",
+    "Check the latest release of Ollama and pull a smaller, faster model (like Phi-3 or Gemma 2B) for fast local processing.",
+    "Document your current side-project architecture in a single README.md file using Mermaid diagrams.",
+    "Review open issues on your favorite open-source tool and search for the 'good first issue' label."
   ]
 }
