@@ -1,114 +1,135 @@
 {
-  "last_updated": "2026-12-14 23:45:31",
+  "last_updated": "2026-12-16 01:42:04",
   "scraped_sources": {
     "github": [
-      {
-        "name": "AI-Engineering-Lab",
-        "owner": "QuarkLocksmithDetect",
-        "description": "AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.",
-        "stars": 121,
-        "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
-        "category": "AI / ML"
-      },
-      {
-        "name": "AI-Engineering-Workshop",
-        "owner": "raingracklegive",
-        "description": "AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.",
-        "stars": 116,
-        "url": "https://github.com/raingracklegive/AI-Engineering-Workshop",
-        "category": "AI / ML"
-      },
-      {
-        "name": "crypto-analytics-platform",
-        "owner": "Meh4058",
-        "description": "Crypto Analytics Platform lets you place simulated trades and track wallet values.",
-        "stars": 111,
-        "url": "https://github.com/Meh4058/crypto-analytics-platform",
-        "category": "AI / ML"
-      },
       {
         "name": "keytremor",
         "owner": "ds-kimi",
         "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-        "stars": 110,
+        "stars": 517,
         "url": "https://github.com/ds-kimi/keytremor",
         "category": "AI / ML"
       },
       {
-        "name": "fin-maestro-web-app",
-        "owner": "khalid5060",
-        "description": "Simulate trades and backtest strategies in Fin Maestro Web App.",
-        "stars": 110,
-        "url": "https://github.com/khalid5060/fin-maestro-web-app",
+        "name": "CryptoPerpML",
+        "owner": "Linus-Ma",
+        "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
+        "stars": 164,
+        "url": "https://github.com/Linus-Ma/CryptoPerpML",
         "category": "AI / ML"
       },
       {
-        "name": "sleepytoken",
-        "owner": "erkamyaman",
-        "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-        "stars": 1565,
-        "url": "https://github.com/erkamyaman/sleepytoken",
+        "name": "scikit-learn-in-rust",
+        "owner": "dmoliveira",
+        "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
+        "stars": 100,
+        "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
+        "category": "AI / ML"
+      },
+      {
+        "name": "nostrface",
+        "owner": "nostrface",
+        "description": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
+        "stars": 44,
+        "url": "https://github.com/nostrface/nostrface",
+        "category": "AI / ML"
+      },
+      {
+        "name": "gputty",
+        "owner": "NotSujanSharma",
+        "description": "A real terminal on Google Colab and Kaggle GPUs, from your own terminal. No VS Code, no browser, no tunnels.",
+        "stars": 23,
+        "url": "https://github.com/NotSujanSharma/gputty",
+        "category": "AI / ML"
+      },
+      {
+        "name": "xyplorer-desktop-utility",
+        "owner": "nicolekorber70-collab",
+        "description": "Drag files between dual-pane folders batch rename selections XYplorer.",
+        "stars": 231,
+        "url": "https://github.com/nicolekorber70-collab/xyplorer-desktop-utility",
         "category": "Automation / Productivity"
       },
       {
-        "name": "content-machine",
-        "owner": "Sujals18",
-        "description": "Content Machine turns topics into inspectable short-video MP4s and resumable artifacts.",
-        "stars": 110,
-        "url": "https://github.com/Sujals18/content-machine",
+        "name": "yuzu-deployment-pipeline",
+        "owner": "h4ltbackend",
+        "description": "Yuzu Deployment Pipeline emulates Switch hardware and renders games at configurable resolutions.",
+        "stars": 226,
+        "url": "https://github.com/h4ltbackend/yuzu-deployment-pipeline",
         "category": "Automation / Productivity"
       },
       {
-        "name": "microsoft-office-pro-rabelin",
-        "owner": "ibrboy189-glitch",
-        "description": "Shape Word headings and tables while Excel recalculates budgets in Microsoft Office Pro Rabelin.",
-        "stars": 109,
-        "url": "https://github.com/ibrboy189-glitch/microsoft-office-pro-rabelin",
+        "name": "sidestore-deployment-pipeline",
+        "owner": "izumasenseibarbosadeavela12-tech",
+        "description": "Sidestore Deployment Pipeline installs sideloaded Windows apps via guided PowerShell commands.",
+        "stars": 225,
+        "url": "https://github.com/izumasenseibarbosadeavela12-tech/sidestore-deployment-pipeline",
         "category": "Automation / Productivity"
       },
       {
-        "name": "microsoft-office-noveren",
-        "owner": "velikhawk",
-        "description": "Edit reports and review PDFs with context visible in Microsoft Office Noveren.",
-        "stars": 108,
-        "url": "https://github.com/velikhawk/microsoft-office-noveren",
+        "name": "xtream-codes-deployment-tool",
+        "owner": "felipemarifelipemari-sudo",
+        "description": "Xtream Codes Deployment Tool manages IPTV subscribers, bouquets, and playlists load balancing.",
+        "stars": 224,
+        "url": "https://github.com/felipemarifelipemari-sudo/xtream-codes-deployment-tool",
         "category": "Automation / Productivity"
       },
       {
-        "name": "acrobat-pro-dajaven-pdf-workspace",
-        "owner": "soumyarup1234567-gif",
-        "description": "Detect form fields and create fillable entries — redact sensitive text before sharing.",
-        "stars": 108,
-        "url": "https://github.com/soumyarup1234567-gif/acrobat-pro-dajaven-pdf-workspace",
+        "name": "multilogin-shield",
+        "owner": "lavincrin-wq",
+        "description": "Create separate browser profiles per account — isolate cookies, storage and device signals.",
+        "stars": 223,
+        "url": "https://github.com/lavincrin-wq/multilogin-shield",
         "category": "Automation / Productivity"
       }
     ],
-    "hacker_news": [],
+    "hacker_news": [
+      {
+        "title": "Can AI Models Think Creatively? Scientists Fed Them Fake Universes to Find Out",
+        "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+        "score": 12
+      },
+      {
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
+        "score": 326
+      },
+      {
+        "title": "A Word on Generative AI",
+        "url": "https://lowendmac.com/2026/a-word-on-generative-ai/",
+        "score": 4
+      },
+      {
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "score": 166
+      }
+    ],
     "arxiv": [
       {
-        "title": "SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images",
-        "summary": "Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineer...",
-        "url": "http://arxiv.org/abs/2612.19037v1"
+        "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+        "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid con...",
+        "url": "http://arxiv.org/abs/2612.22962v1"
       },
       {
-        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-        "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adap...",
-        "url": "http://arxiv.org/abs/2612.19034v1"
+        "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+        "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), r...",
+        "url": "http://arxiv.org/abs/2612.22960v1"
       },
       {
-        "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-        "summary": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalise...",
-        "url": "http://arxiv.org/abs/2612.19031v1"
+        "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+        "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-act...",
+        "url": "http://arxiv.org/abs/2612.22959v1"
       },
       {
-        "title": "EigenMark : Robust and Undetectable Image Watermarking",
-        "summary": "We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered late...",
-        "url": "http://arxiv.org/abs/2612.19030v1"
+        "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+        "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism ca...",
+        "url": "http://arxiv.org/abs/2612.22953v1"
       },
       {
-        "title": "Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs",
-        "summary": "Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in dat...",
-        "url": "http://arxiv.org/abs/2612.19029v1"
+        "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+        "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-an...",
+        "url": "http://arxiv.org/abs/2612.22952v1"
       }
     ],
     "devto": [
@@ -119,10 +140,10 @@
         "reactions": 59
       },
       {
-        "title": "The Third Cup: 30 Seconds to Write, 3 Hours to Debug",
-        "description": "Everyone says anyone can code now. Nobody talks about what happens 20 minutes later, when the app...",
-        "url": "https://dev.to/thethirdcup/the-third-cup-30-seconds-to-write-3-hours-to-debug-32om",
-        "reactions": 72
+        "title": "How I Run Two Free Products With 25k+ Users on a $20 Bill",
+        "description": "SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.",
+        "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00",
+        "reactions": 51
       },
       {
         "title": "Why my developer agent never runs tests, and the rules that keep it on task",
@@ -131,79 +152,80 @@
         "reactions": 30
       },
       {
-        "title": "How I Run Two Free Products With 25k+ Users on a $20 Bill",
-        "description": "SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.",
-        "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00",
-        "reactions": 25
-      },
-      {
         "title": "100% Green Tests, 0% Ready for Real Code",
         "description": "72 passing tests felt pretty safe. That was the exact moment I should have started worrying.         ...",
         "url": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
-        "reactions": 54
+        "reactions": 55
+      },
+      {
+        "title": "SatisCode: The Simple, Begginner friendly IDE",
+        "description": "Hello Cats of Necoz! 🐾  I come bearing a gift: a simpler alternative to the editors many of us use...",
+        "url": "https://dev.to/necoz/satiscode-the-simple-begginner-friendly-ide-4i2b",
+        "reactions": 37
       }
     ]
   },
-  "trends": "Today's trends center on lightweight AI agent architectures, local model orchestration, and developer workflow automation tools that reduce context-switching.",
+  "trends": "Today's technical landscape reflects a convergence of edge hardware sensing, agentic workflow optimization, and performance-conscious systems engineering. Key themes include exploiting physical sensors for novel UX and security (like reading keystrokes via built-in accelerometers), optimizing system deployment and low-cost infrastructure (running products with massive user bases on minimal budgets), addressing constraints in LLM integrations (such as heavy SDK binary sizes in compiled languages like Go), and refining developer AI agents through stricter execution rules and reliability checks.",
   "ideas": [
     {
-      "title": "Local Markdown LLM Refactoring Companion",
-      "difficulty": "Easy",
-      "estimated_hours": 4,
-      "description": "A CLI tool that reads a directory of markdown draft files and uses local LLMs (via Ollama or Llamafile) to automatically clean up notes, format action items, and cross-reference research topics.",
-      "tech_stack": [
-        "Python",
-        "Ollama",
-        "Markdown-IT"
-      ],
-      "source_inspiration": "Local LLM wrappers and developer workspace tools.",
-      "steps": [
-        "Set up a local Python environment and install the Ollama client library.",
-        "Write a file scanner that reads files with .md extension in the target path.",
-        "Feed markdown chunks to LLM to summarize and format to standard templates."
-      ]
-    },
-    {
-      "title": "Automated Dev.to to Social Thread Synthesizer",
+      "title": "Hardware Motion-Based Keystroke Biometric Guard",
       "difficulty": "Medium",
       "estimated_hours": 8,
-      "description": "A GitHub Action-based workflow that monitors your Dev.to rss feed and automatically converts long-form developer articles into highly engaging micro-threads or summary graphics using canvas rendering.",
+      "description": "Build a background system service that utilizes a laptop's built-in accelerometer and gyroscope motion sensors to analyze typing rhythm and physical impact patterns. This acts as a secondary continuous authentication layer to lock the screen or flag unauthorized physical access when typing signatures deviate from the owner's.",
       "tech_stack": [
-        "Node.js",
-        "GitHub Actions",
-        "Puppeteer",
-        "Canvas API"
+        "Python",
+        "Rust",
+        "WebSockets",
+        "Machine Learning"
       ],
-      "source_inspiration": "Dev.to tags and GitHub Actions automation templates.",
+      "source_inspiration": "keytremor (ds-kimi)",
       "steps": [
-        "Create a Node script to parse your Dev.to user RSS feed.",
-        "Integrate an image generation library or HTML-to-image converter to generate slide summaries.",
-        "Configure a daily cron scheduler in a GitHub repository."
+        "Task 1: Set up a lightweight daemon script to poll the system's internal motion sensors (accelerometer/gyroscope) at a high frequency.",
+        "Task 2: Capture baseline user typing sessions to train a lightweight anomaly detection model (e.g., Isolation Forest or lightweight scikit-learn model).",
+        "Task 3: Implement an event-driven listener that triggers a lock screen or alert if incoming accelerometer wave patterns diverge significantly from the established user baseline."
       ]
     },
     {
-      "title": "Smart Clipboard Agent for Terminal Commands",
+      "title": "Lightweight Zero-Dependency LLM API Gateway in Go",
       "difficulty": "Hard",
       "estimated_hours": 12,
-      "description": "A background utility that listens to terminal commands and copies execution failures directly to your clipboard, translates the error with an LLM, and suggests a corrected command or shell script in real-time.",
+      "description": "Create a high-performance, ultra-lightweight proxy gateway in Go that standardizes calls to various LLM providers (Anthropic, OpenAI) using raw net/http without bloating binary sizes. This avoids the massive binary weight inflation seen in official heavyweight SDKs while offering caching, rate-limiting, and payload sanitization.",
       "tech_stack": [
-        "Rust or Python",
-        "Local LLM",
-        "Clipboard API",
-        "Shell Integration"
+        "Go",
+        "HTTP/REST",
+        "JSON",
+        "Redis"
       ],
-      "source_inspiration": "AI-powered terminal assistants.",
+      "source_inspiration": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB (jo3-l.dev)",
       "steps": [
-        "Create a shell hook (e.g. preexec/precmd in zsh/powershell) to intercept command exit codes.",
-        "When an exit code is non-zero, capture stderr and query the local LLM.",
-        "Push the recommended fix directly to clipboard and print a clean notice."
+        "Task 1: Design a modular Go routing architecture using standard library net/http to handle inbound completions requests.",
+        "Task 2: Implement manual JSON marshalling and unmarshalling structures for OpenAI and Anthropic API schemas, eliminating heavy third-party SDK dependencies.",
+        "Task 3: Add an optional local caching layer and response compression to keep binary sizes under 15MB and drastically lower latency."
+      ]
+    },
+    {
+      "title": "Strict-Execution Agent Guardrail for Local Test Validation",
+      "difficulty": "Medium",
+      "estimated_hours": 6,
+      "description": "Develop a pre-commit and post-agent-execution wrapper tool that intercepts developer agent outputs. It enforces a strict rule set preventing the agent from completing a ticket or handing off work without explicitly running test suites, parsing the output, and resolving stubs.",
+      "tech_stack": [
+        "Python",
+        "Git Hooks",
+        "Shell Scripting",
+        "AST Parsing"
+      ],
+      "source_inspiration": "Why my developer agent never runs tests, and the rules that keep it on task (shubham399)",
+      "steps": [
+        "Task 1: Build a CLI wrapper script that intercepts the completion signal or stop-state of local coding agents.",
+        "Task 2: Write AST-based checks to scan code diffs for placeholder comments, missing function bodies, or stubbed-out logic.",
+        "Task 3: Automatically trigger the project's test suite, parse the coverage and pass/fail reports, and emit a 'BLOCKED' status output if criteria are unmet."
       ]
     }
   ],
   "quick_actions": [
-    "Set up an alias in your bash/zshrc to automate your most common git commit messages.",
-    "Check the latest release of Ollama and pull a smaller, faster model (like Phi-3 or Gemma 2B) for fast local processing.",
-    "Document your current side-project architecture in a single README.md file using Mermaid diagrams.",
-    "Review open issues on your favorite open-source tool and search for the 'good first issue' label."
+    "Action 1: Audit your compiled backend binaries today to identify and prune oversized third-party SDK dependencies that bloat deployment footprints.",
+    "Action 2: Enforce a personal rule to never mark a coding or automation task complete without writing and successfully running automated verification tests.",
+    "Action 3: Review your cloud infrastructure and hosting bills to consolidate low-utilization microservices onto single cost-effective VPS instances.",
+    "Action 4: Isolate different project contexts and browser profiles to prevent state leakage, cookie sharing, and cross-account telemetry tracking."
   ]
 }
