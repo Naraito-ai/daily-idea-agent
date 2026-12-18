@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-17 12:00:41",
+  "last_updated": "2026-12-18 11:43:21",
   "scraped_sources": {
     "github": [
       {
         "name": "keytremor",
         "owner": "ds-kimi",
         "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-        "stars": 658,
+        "stars": 713,
         "url": "https://github.com/ds-kimi/keytremor",
         "category": "AI / ML"
       },
@@ -14,7 +14,7 @@
         "name": "CryptoPerpML",
         "owner": "Linus-Ma",
         "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
-        "stars": 249,
+        "stars": 283,
         "url": "https://github.com/Linus-Ma/CryptoPerpML",
         "category": "AI / ML"
       },
@@ -22,7 +22,7 @@
         "name": "scikit-learn-in-rust",
         "owner": "dmoliveira",
         "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
-        "stars": 105,
+        "stars": 106,
         "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
         "category": "AI / ML"
       },
@@ -30,91 +30,106 @@
         "name": "nostrface",
         "owner": "nostrface",
         "description": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
-        "stars": 53,
+        "stars": 58,
         "url": "https://github.com/nostrface/nostrface",
         "category": "AI / ML"
       },
       {
-        "name": "SoccerMap",
-        "owner": "ivan-chongmx",
-        "description": "Live football analytics synced to match footage: possession, pitch control, player cards and an expected-threat model.",
-        "stars": 46,
-        "url": "https://github.com/ivan-chongmx/SoccerMap",
+        "name": "Covid-Social-Analysis",
+        "owner": "yarielorozco6-alt",
+        "description": "Apply ML on weibo sentiment. 疫情背景下微博文本情感分析与可视化",
+        "stars": 19,
+        "url": "https://github.com/yarielorozco6-alt/Covid-Social-Analysis",
         "category": "AI / ML"
       },
       {
-        "name": "xyplorer-desktop-utility",
-        "owner": "nicolekorber70-collab",
-        "description": "Drag files between dual-pane folders batch rename selections XYplorer.",
-        "stars": 231,
-        "url": "https://github.com/nicolekorber70-collab/xyplorer-desktop-utility",
+        "name": "newbluefx-titler-pro-7-ultimate",
+        "owner": "Fast-plus1990",
+        "description": "NewBlueFX Titler Pro 7 Ultimate is a titling and graphics plugin for video editors on Windows. Supports 2D and 3D title animation, multi-layer compositing and a template library.",
+        "stars": 194,
+        "url": "https://github.com/Fast-plus1990/newbluefx-titler-pro-7-ultimate",
         "category": "Automation / Productivity"
       },
       {
-        "name": "yuzu-deployment-pipeline",
-        "owner": "h4ltbackend",
-        "description": "Yuzu Deployment Pipeline emulates Switch hardware and renders games at configurable resolutions.",
-        "stars": 226,
-        "url": "https://github.com/h4ltbackend/yuzu-deployment-pipeline",
+        "name": "newbluefx-totalfx",
+        "owner": "codebearnet984",
+        "description": "Newbluefx Totalfx; GPU video effects suite for the Windows desktop; 300+ filters and transitions, OFX plugin host support, real-time preview.",
+        "stars": 191,
+        "url": "https://github.com/codebearnet984/newbluefx-totalfx",
         "category": "Automation / Productivity"
       },
       {
-        "name": "xtream-codes-deployment-tool",
-        "owner": "felipemarifelipemari-sudo",
-        "description": "Xtream Codes Deployment Tool manages IPTV subscribers, bouquets, and playlists load balancing.",
-        "stars": 224,
-        "url": "https://github.com/felipemarifelipemari-sudo/xtream-codes-deployment-tool",
+        "name": "b-r-automation-studio",
+        "owner": "bear-craft-node",
+        "description": "B&R Automation Studio is an engineering environment used to program and configure B&R industrial controllers, drives, and HMI panels on Windows.",
+        "stars": 190,
+        "url": "https://github.com/bear-craft-node/b-r-automation-studio",
         "category": "Automation / Productivity"
       },
       {
-        "name": "wondershare-mobiletrans-utility",
-        "owner": "ulasylmz",
-        "description": "Preview, then transfer contacts, messages, photos, and apps between iOS and Android devices.",
-        "stars": 223,
-        "url": "https://github.com/ulasylmz/wondershare-mobiletrans-utility",
+        "name": "prodad-mercalli-v6",
+        "owner": "Chetanm51",
+        "description": "Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Prodad Mercalli V6.",
+        "stars": 190,
+        "url": "https://github.com/Chetanm51/prodad-mercalli-v6",
         "category": "Automation / Productivity"
       },
       {
-        "name": "wondershare-uniconverter-utility",
-        "owner": "nominoodle",
-        "description": "Batch-convert clips with shared presets — compress, caption, and screen-record tutorials.",
-        "stars": 223,
-        "url": "https://github.com/nominoodle/wondershare-uniconverter-utility",
+        "name": "prodad-adorage-3",
+        "owner": "mehmetdong",
+        "description": "Prodad Adorage 3; video effects and transitions plugin for the Windows desktop; 4000+ preset effects, transition libraries and multi-layer compositing, timeline keyframing. Video editors and post-production teams.",
+        "stars": 186,
+        "url": "https://github.com/mehmetdong/prodad-adorage-3",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-        "url": "https://wisdomtable.ai/",
-        "score": 334
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "score": 86
+      },
+      {
+        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+        "url": "https://github.com/web-casa/divemakeup",
+        "score": 138
+      },
+      {
+        "title": "Gmail \"Send as\" for third-party accounts is staying",
+        "url": "https://support.google.com/mail/answer/17101213?hl=en",
+        "score": 333
+      },
+      {
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "score": 489
       }
     ],
     "arxiv": [
       {
-        "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-        "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean ...",
-        "url": "http://arxiv.org/abs/2612.27231v1"
+        "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+        "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di...",
+        "url": "http://arxiv.org/abs/2612.29450v1"
       },
       {
-        "title": "Sampling a Language Model by Perturbing Its Weights",
-        "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while...",
-        "url": "http://arxiv.org/abs/2612.27227v1"
+        "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+        "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s...",
+        "url": "http://arxiv.org/abs/2612.29447v1"
       },
       {
-        "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-        "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receivin...",
-        "url": "http://arxiv.org/abs/2612.27226v1"
+        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+        "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ...",
+        "url": "http://arxiv.org/abs/2612.29444v1"
       },
       {
-        "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-        "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems se...",
-        "url": "http://arxiv.org/abs/2612.27220v1"
+        "title": "Joint Discrete Diffusion",
+        "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
+        "url": "http://arxiv.org/abs/2612.29437v1"
       },
       {
-        "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-        "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, howe...",
-        "url": "http://arxiv.org/abs/2612.27215v1"
+        "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+        "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two...",
+        "url": "http://arxiv.org/abs/2612.29435v1"
       }
     ],
     "devto": [
@@ -122,13 +137,13 @@
         "title": "How I Run Two Free Products With 25k+ Users on a $20 Bill",
         "description": "SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.",
         "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00",
-        "reactions": 87
+        "reactions": 110
       },
       {
         "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
         "description": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or...",
         "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
-        "reactions": 54
+        "reactions": 58
       },
       {
         "title": "100% Green Tests, 0% Ready for Real Code",
@@ -146,73 +161,74 @@
         "title": "ASNIPP v2 Development Update #1: The Snipping Tool Alternative With a Memory 🧠📸",
         "description": "Hi, it's me again! 👋   Remember when I said I was building my first C++ app? I'm building my...",
         "url": "https://dev.to/akhourianmolkumar/asnipp-v2-development-update-1-the-snipping-tool-alternative-with-a-memory-22p",
-        "reactions": 45
+        "reactions": 46
       }
     ]
   },
-  "trends": "Today's technical landscape showcases a diverse convergence of edge-sensing AI applications, alternative model manipulation (such as weight-space sampling and advanced latent VAE reconstructions), automated cross-platform deployment utilities, and highly lean, cost-efficient micro-SaaS architectures that leverage open-source models.",
+  "trends": "Today's technical ecosystem highlights a push toward lightweight, high-performance edge machine learning, decentralized storage of open-weight models, and privacy-conscious hardware sensing (such as accelerometer telemetry). Concurrently, developer workflows are centered around extreme cost optimization ($20 server stacks scaling to tens of thousands of users), robust security assessments for autofill/client tooling, and utilizing post-hoc text embedding techniques to streamline local and edge deployments.",
   "ideas": [
     {
-      "title": "Hardware-Sensing Keystroke Dynamics Biometric Auth",
+      "title": "Hardware-Triggered Keystroke Biometric Lock (KeyTremor Client)",
       "difficulty": "Medium",
       "estimated_hours": 8,
-      "description": "Build an auxiliary background browser extension or lightweight native daemon that reads built-in motion sensor data (accelerometer/gyroscope) alongside typing patterns to offer zero-friction continuous biometric authentication.",
-      "tech_stack": [
-        "Rust",
-        "Python",
-        "WebSockets",
-        "scikit-learn"
-      ],
-      "source_inspiration": "keytremor by ds-kimi",
-      "steps": [
-        "Task 1: Set up a Rust background service to interface with hardware device motion sensors or simulate input data streams.",
-        "Task 2: Capture synchronized arrays of keypress intervals and physical device tremor vectors.",
-        "Task 3: Train a baseline scikit-learn classification model in Python to differentiate between the authorized user and an impostor based on kinetic friction.",
-        "Task 4: Package the model and inference loop into a lightweight executable with a local API endpoint for verification."
-      ]
-    },
-    {
-      "title": "Weight-Space Model Explorer & Fine-Tuner",
-      "difficulty": "Hard",
-      "estimated_hours": 14,
-      "description": "Develop a lightweight developer tool that enables direct manipulation and sampling of language models within weight space rather than traditional token space, facilitating unique model behavioral blending.",
+      "description": "Build a desktop daemon that reads the MacBook's internal accelerometer and gyroscope data during typing inputs. Use a lightweight anomaly-detection model to authenticate the user's typing pattern in real-time, locking the session if structural typing tremors or motion profiles deviate significantly from the owner's baseline.",
       "tech_stack": [
         "Python",
         "PyTorch",
-        "Hugging Face Transformers",
-        "Streamlit"
+        "macOS IOKit / CoreMotion",
+        "FastAPI"
       ],
-      "source_inspiration": "arXiv: Sampling a Language Model by Perturbing Its Weights",
+      "source_inspiration": "keytremor by ds-kimi",
       "steps": [
-        "Task 1: Build a core script to load open-weight LLMs into memory and extract targeted layer weight tensors.",
-        "Task 2: Implement weight perturbation algorithms (such as interpolation and noise injection) to sample directly from weight distributions.",
-        "Task 3: Create an interactive Streamlit UI to visualize weight deltas and test output variations side-by-side.",
-        "Task 4: Write comprehensive evaluation scripts to benchmark generation quality and perplexity post-perturbation."
+        "Task 1: Create a background service that safely polls native macOS motion sensors via Python wrapper or lightweight Swift script.",
+        "Task 2: Collect and segment raw time-series accelerometer and gyroscope data aligned with keystroke events.",
+        "Task 3: Train a compact deep learning sequence classifier (e.g., 1D CNN or LSTM) to profile the unique physical cadence of the user.",
+        "Task 4: Expose a local endpoint or lock trigger that halts session activity when confidence scores drop below a defined safety threshold."
       ]
     },
     {
-      "title": "Ultra-Lean Multi-File Codebase Context Injector",
+      "title": "Local Multi-File Context Injector for Free Chatbots",
       "difficulty": "Easy",
       "estimated_hours": 5,
-      "description": "Create a command-line utility that intelligently scans, compresses, and bundles a multi-file project repository into a single, token-optimized prompt structure tailored for free-tier web chatbots.",
+      "description": "Develop a lightweight CLI tool in Go or Python that compresses and packs any multi-file codebase into a single optimized Markdown string or token-budgeted prompt chunk, allowing developers to seamlessly feed complex codebases into free-tier web chatbots without losing semantic context.",
       "tech_stack": [
-        "Node.js",
-        "TypeScript",
-        "Commander.js"
+        "Go",
+        "CLI",
+        "File AST parsing",
+        "Markdown"
       ],
-      "source_inspiration": "Dev.to: How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
+      "source_inspiration": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase & Go Alternative to OpenAI Skydive",
       "steps": [
-        "Task 1: Initialize a CLI application using TypeScript and Commander.js to accept target directory paths and ignore patterns (.gitignore integration).",
-        "Task 2: Build a recursive file traversal engine that reads source code files and strips comments or redundant whitespace to save tokens.",
-        "Task 3: Format the aggregated codebase into a structured XML or Markdown markdown template with explicit file boundary markers.",
-        "Task 4: Add an automatic clipboard copy command so the final payload is immediately ready to paste into any browser chatbot."
+        "Task 1: Build a recursive directory walker in Go that ignores specified patterns (e.g., node_modules, .git, build artifacts).",
+        "Task 2: Implement file-tree visualization and code block formatting with explicit file path headers.",
+        "Task 3: Add a token estimator to warn developers if the bundled codebase exceeds common free-tier LLM context windows.",
+        "Task 4: Add an automatic clipboard copier so the entire bundled codebase payload can be pasted into a browser chatbot in a single keystroke."
+      ]
+    },
+    {
+      "title": "Post-Hoc Dimension-Reduced Vector Search Engine",
+      "difficulty": "Hard",
+      "estimated_hours": 12,
+      "description": "Implement a high-efficiency vector database layer using Rust that applies post-hoc dimensionality reduction techniques to massive text embeddings. This reduces memory footprint and search latency drastically while preserving cluster quality for local semantic search implementations.",
+      "tech_stack": [
+        "Rust",
+        "Scikit-learn (or Rust ML equivalents)",
+        "Vector Indexing",
+        "HTTP Server"
+      ],
+      "source_inspiration": "On Post-Hoc Dimensionality Reduction of Text Embeddings & scikit-learn-in-rust",
+      "steps": [
+        "Task 1: Set up a Rust project structure capable of ingesting high-dimensional floating-point vector arrays.",
+        "Task 2: Implement Principal Component Analysis (PCA) or linear projection algorithms to reduce embedding vectors from thousands to hundreds of dimensions post-hoc.",
+        "Task 3: Build a lightweight nearest-neighbor search index over the reduced representation space.",
+        "Task 4: Benchmark retrieval accuracy and search latency tradeoffs against full-dimension embedding stores."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your current SaaS infrastructure costs and identify at least one service that can be migrated to a lean, self-hosted, or ultra-low-budget tier.",
-    "Action 2: Implement a stricter pre-commit security and integration testing pipeline to ensure tests reflect real-world environment failures, avoiding false green positives.",
-    "Action 3: Set up a local snippet manager with persistent history (similar to modern utility tools like ASNIPP) to reduce repetitive coding tasks.",
-    "Action 4: Spend 30 minutes reading through recent arXiv abstracts on latent models or diffusion techniques to keep your algorithmic toolkit modern."
+    "Action 1: Audit your browser and password manager extensions immediately to review autofill configurations and ensure sensitive fields are shielded against leakage vulnerabilities.",
+    "Action 2: Map out your current cloud infrastructure costs and identify at least one service to optimize or self-host on a minimal budget tier (e.g., matching a $20 multi-tenant stack).",
+    "Action 3: Review your automated test suites to ensure high test coverage translates to robust edge-case handling on real-world repositories, rather than just passing mock assertions.",
+    "Action 4: Set up a local text snippet utility or memory-backed capture tool to streamline your repetitive multi-step coding commands."
   ]
 }
