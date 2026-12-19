@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-18 11:43:21",
+  "last_updated": "2026-12-19 11:10:48",
   "scraped_sources": {
     "github": [
       {
         "name": "keytremor",
         "owner": "ds-kimi",
         "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-        "stars": 713,
+        "stars": 739,
         "url": "https://github.com/ds-kimi/keytremor",
         "category": "AI / ML"
       },
@@ -14,7 +14,7 @@
         "name": "CryptoPerpML",
         "owner": "Linus-Ma",
         "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
-        "stars": 283,
+        "stars": 355,
         "url": "https://github.com/Linus-Ma/CryptoPerpML",
         "category": "AI / ML"
       },
@@ -27,11 +27,11 @@
         "category": "AI / ML"
       },
       {
-        "name": "nostrface",
-        "owner": "nostrface",
-        "description": "Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2",
-        "stars": 58,
-        "url": "https://github.com/nostrface/nostrface",
+        "name": "TabKit",
+        "owner": "LAMDA-Tabular",
+        "description": "The model-definition framework for tabular foundation models, supporting both training and inference.",
+        "stars": 25,
+        "url": "https://github.com/LAMDA-Tabular/TabKit",
         "category": "AI / ML"
       },
       {
@@ -43,19 +43,35 @@
         "category": "AI / ML"
       },
       {
-        "name": "newbluefx-titler-pro-7-ultimate",
-        "owner": "Fast-plus1990",
-        "description": "NewBlueFX Titler Pro 7 Ultimate is a titling and graphics plugin for video editors on Windows. Supports 2D and 3D title animation, multi-layer compositing and a template library.",
-        "stars": 194,
-        "url": "https://github.com/Fast-plus1990/newbluefx-titler-pro-7-ultimate",
+        "name": "prodad-mercalli-v6",
+        "owner": "Chetanm51",
+        "description": "Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Prodad Mercalli V6.",
+        "stars": 332,
+        "url": "https://github.com/Chetanm51/prodad-mercalli-v6",
         "category": "Automation / Productivity"
       },
       {
         "name": "newbluefx-totalfx",
         "owner": "codebearnet984",
         "description": "Newbluefx Totalfx; GPU video effects suite for the Windows desktop; 300+ filters and transitions, OFX plugin host support, real-time preview.",
-        "stars": 191,
+        "stars": 331,
         "url": "https://github.com/codebearnet984/newbluefx-totalfx",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "prodad-adorage-3",
+        "owner": "mehmetdong",
+        "description": "Prodad Adorage 3; video effects and transitions plugin for the Windows desktop; 4000+ preset effects, transition libraries and multi-layer compositing, timeline keyframing. Video editors and post-production teams.",
+        "stars": 328,
+        "url": "https://github.com/mehmetdong/prodad-adorage-3",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "newbluefx-titler-pro-7-ultimate",
+        "owner": "Fast-plus1990",
+        "description": "NewBlueFX Titler Pro 7 Ultimate is a titling and graphics plugin for video editors on Windows. Supports 2D and 3D title animation, multi-layer compositing and a template library.",
+        "stars": 328,
+        "url": "https://github.com/Fast-plus1990/newbluefx-titler-pro-7-ultimate",
         "category": "Automation / Productivity"
       },
       {
@@ -65,46 +81,9 @@
         "stars": 190,
         "url": "https://github.com/bear-craft-node/b-r-automation-studio",
         "category": "Automation / Productivity"
-      },
-      {
-        "name": "prodad-mercalli-v6",
-        "owner": "Chetanm51",
-        "description": "Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Prodad Mercalli V6.",
-        "stars": 190,
-        "url": "https://github.com/Chetanm51/prodad-mercalli-v6",
-        "category": "Automation / Productivity"
-      },
-      {
-        "name": "prodad-adorage-3",
-        "owner": "mehmetdong",
-        "description": "Prodad Adorage 3; video effects and transitions plugin for the Windows desktop; 4000+ preset effects, transition libraries and multi-layer compositing, timeline keyframing. Video editors and post-production teams.",
-        "stars": 186,
-        "url": "https://github.com/mehmetdong/prodad-adorage-3",
-        "category": "Automation / Productivity"
       }
     ],
-    "hacker_news": [
-      {
-        "title": "Lies, Damned Lies, and AI Benchmarks",
-        "url": "https://hamel.dev/blog/posts/benchmarks/",
-        "score": 86
-      },
-      {
-        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-        "url": "https://github.com/web-casa/divemakeup",
-        "score": 138
-      },
-      {
-        "title": "Gmail \"Send as\" for third-party accounts is staying",
-        "url": "https://support.google.com/mail/answer/17101213?hl=en",
-        "score": 333
-      },
-      {
-        "title": "1Password autofill leaked name, email and partial card numbers",
-        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-        "score": 489
-      }
-    ],
+    "hacker_news": [],
     "arxiv": [
       {
         "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
@@ -137,19 +116,19 @@
         "title": "How I Run Two Free Products With 25k+ Users on a $20 Bill",
         "description": "SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.",
         "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00",
-        "reactions": 110
+        "reactions": 128
+      },
+      {
+        "title": "Execution Is Cheap Now. Attention Isn't.",
+        "description": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
+        "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
+        "reactions": 56
       },
       {
         "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
         "description": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or...",
         "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
         "reactions": 58
-      },
-      {
-        "title": "100% Green Tests, 0% Ready for Real Code",
-        "description": "72 passing tests felt pretty safe. That was the exact moment I should have started worrying.         ...",
-        "url": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
-        "reactions": 56
       },
       {
         "title": "SatisCode: The Simple, Begginner friendly IDE",
@@ -165,70 +144,73 @@
       }
     ]
   },
-  "trends": "Today's technical ecosystem highlights a push toward lightweight, high-performance edge machine learning, decentralized storage of open-weight models, and privacy-conscious hardware sensing (such as accelerometer telemetry). Concurrently, developer workflows are centered around extreme cost optimization ($20 server stacks scaling to tens of thousands of users), robust security assessments for autofill/client tooling, and utilizing post-hoc text embedding techniques to streamline local and edge deployments.",
+  "trends": "Today's technical landscape shows a strong convergence between edge-based hardware sensing, high-performance systems engineering, and developer productivity workflows shaped by AI. Hardware telemetry is being repurposed for unconventional machine learning tasks (such as using device accelerometers to read keystrokes or tracking real-time crypto execution paths via PyTorch). Concurrently, academic research is focusing on model compression, joint discrete diffusion, and text embedding optimization for edge devices. In the productivity space, developers are balancing the abundance of execution power through AI tools against the scarcity of human attention, heavily favoring lightweight automation suites and creative utility apps.",
   "ideas": [
     {
-      "title": "Hardware-Triggered Keystroke Biometric Lock (KeyTremor Client)",
+      "title": "Hardware-Aware Keystroke Biometric & Intent Authenticator",
       "difficulty": "Medium",
-      "estimated_hours": 8,
-      "description": "Build a desktop daemon that reads the MacBook's internal accelerometer and gyroscope data during typing inputs. Use a lightweight anomaly-detection model to authenticate the user's typing pattern in real-time, locking the session if structural typing tremors or motion profiles deviate significantly from the owner's baseline.",
+      "estimated_hours": 12,
+      "description": "Build a desktop background service that samples internal laptop motion sensors (accelerometer and gyroscope) alongside typing cadence to monitor user fatigue levels, detect anomalous physical interaction, or trigger focus mode shifts based on typing tremor profiles.",
       "tech_stack": [
         "Python",
+        "PyQt",
+        "scikit-learn",
         "PyTorch",
-        "macOS IOKit / CoreMotion",
-        "FastAPI"
+        "CoreMotion / Sensor APIs"
       ],
       "source_inspiration": "keytremor by ds-kimi",
       "steps": [
-        "Task 1: Create a background service that safely polls native macOS motion sensors via Python wrapper or lightweight Swift script.",
-        "Task 2: Collect and segment raw time-series accelerometer and gyroscope data aligned with keystroke events.",
-        "Task 3: Train a compact deep learning sequence classifier (e.g., 1D CNN or LSTM) to profile the unique physical cadence of the user.",
-        "Task 4: Expose a local endpoint or lock trigger that halts session activity when confidence scores drop below a defined safety threshold."
+        "Task 1: Set up a lightweight background daemon to poll internal hardware accelerometer and gyroscope data securely.",
+        "Task 2: Build a feature extraction pipeline to map typing cadence and physical micro-vibrations into structured time-series vectors.",
+        "Task 3: Train an isolation forest or lightweight classification model using scikit-learn to establish a baseline of normal user typing posture and intent.",
+        "Task 4: Implement a simple UI notification system that triggers custom automation scripts when unusual fatigue or erratic physical strain is detected."
       ]
     },
     {
-      "title": "Local Multi-File Context Injector for Free Chatbots",
+      "title": "Edge-Optimized Codebase Context Compiler for Free Chatbots",
       "difficulty": "Easy",
-      "estimated_hours": 5,
-      "description": "Develop a lightweight CLI tool in Go or Python that compresses and packs any multi-file codebase into a single optimized Markdown string or token-budgeted prompt chunk, allowing developers to seamlessly feed complex codebases into free-tier web chatbots without losing semantic context.",
-      "tech_stack": [
-        "Go",
-        "CLI",
-        "File AST parsing",
-        "Markdown"
-      ],
-      "source_inspiration": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase & Go Alternative to OpenAI Skydive",
-      "steps": [
-        "Task 1: Build a recursive directory walker in Go that ignores specified patterns (e.g., node_modules, .git, build artifacts).",
-        "Task 2: Implement file-tree visualization and code block formatting with explicit file path headers.",
-        "Task 3: Add a token estimator to warn developers if the bundled codebase exceeds common free-tier LLM context windows.",
-        "Task 4: Add an automatic clipboard copier so the entire bundled codebase payload can be pasted into a browser chatbot in a single keystroke."
-      ]
-    },
-    {
-      "title": "Post-Hoc Dimension-Reduced Vector Search Engine",
-      "difficulty": "Hard",
-      "estimated_hours": 12,
-      "description": "Implement a high-efficiency vector database layer using Rust that applies post-hoc dimensionality reduction techniques to massive text embeddings. This reduces memory footprint and search latency drastically while preserving cluster quality for local semantic search implementations.",
+      "estimated_hours": 6,
+      "description": "Create a local command-line utility that intelligently bundles, compresses, and maps a multi-file software project into a single, highly structured context prompt optimized for token-constrained or free-tier chat models without losing structural file hierarchy.",
       "tech_stack": [
         "Rust",
-        "Scikit-learn (or Rust ML equivalents)",
-        "Vector Indexing",
-        "HTTP Server"
+        "Node.js",
+        "Tree-sitter",
+        "Markdown"
       ],
-      "source_inspiration": "On Post-Hoc Dimensionality Reduction of Text Embeddings & scikit-learn-in-rust",
+      "source_inspiration": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase & scikit-learn-in-rust",
       "steps": [
-        "Task 1: Set up a Rust project structure capable of ingesting high-dimensional floating-point vector arrays.",
-        "Task 2: Implement Principal Component Analysis (PCA) or linear projection algorithms to reduce embedding vectors from thousands to hundreds of dimensions post-hoc.",
-        "Task 3: Build a lightweight nearest-neighbor search index over the reduced representation space.",
-        "Task 4: Benchmark retrieval accuracy and search latency tradeoffs against full-dimension embedding stores."
+        "Task 1: Design a file-tree parser that ignores standard ignore files (.gitignore, node_modules) and extracts core source code modules.",
+        "Task 2: Implement a semantic chunker that summarizes file purposes using lightweight heuristics or fast local AST parsing.",
+        "Task 3: Generate a unified, token-budget-aware markdown payload containing directory maps, file dependencies, and relevant code snippets.",
+        "Task 4: Add a clipboard integration command so developers can pipe the compiled output straight to their clipboard with a single CLI shortcut."
+      ]
+    },
+    {
+      "title": "Autonomous Crypto Strategy Paper-Trading Visualizer",
+      "difficulty": "Hard",
+      "estimated_hours": 20,
+      "description": "Develop a modular quantitative evaluation pipeline that simulates deep learning CTA strategies on perpetual futures data, featuring walk-forward validation and an offline replay web dashboard for visual risk assessment.",
+      "tech_stack": [
+        "Python",
+        "PyTorch",
+        "FastAPI",
+        "React",
+        "TailwindCSS",
+        "Docker"
+      ],
+      "source_inspiration": "CryptoPerpML by Linus-Ma",
+      "steps": [
+        "Task 1: Clone and configure the historical perpetual futures dataset and PyTorch neural network training framework.",
+        "Task 2: Implement event-driven backtesting loops with configurable portfolio risk controls and stop-loss boundaries.",
+        "Task 3: Build a FastAPI backend service to expose offline replay endpoints and model evaluation metrics in real-time.",
+        "Task 4: Construct a responsive React dashboard to visualize equity curves, drawdown statistics, and walk-forward prediction confidence."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your browser and password manager extensions immediately to review autofill configurations and ensure sensitive fields are shielded against leakage vulnerabilities.",
-    "Action 2: Map out your current cloud infrastructure costs and identify at least one service to optimize or self-host on a minimal budget tier (e.g., matching a $20 multi-tenant stack).",
-    "Action 3: Review your automated test suites to ensure high test coverage translates to robust edge-case handling on real-world repositories, rather than just passing mock assertions.",
-    "Action 4: Set up a local text snippet utility or memory-backed capture tool to streamline your repetitive multi-step coding commands."
+    "Action 1: Audit your daily AI tool usage and deliberately batch context-switching tasks to protect your uninterrupted blocks of deep focus time.",
+    "Action 2: Implement a custom CLI script or snippet manager (inspired by modern snipping and note tools) to eliminate repetitive boilerplate writing.",
+    "Action 3: Experiment with reducing text embedding dimensions or exploring model sparsity on a side project to optimize inference speed and storage footprints.",
+    "Action 4: Review your monthly software and cloud infrastructure bills to prune unneeded subscriptions and maintain a lean, low-cost operational stack."
   ]
 }
