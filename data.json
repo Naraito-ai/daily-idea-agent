@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-19 11:10:48",
+  "last_updated": "2026-12-20 11:19:26",
   "scraped_sources": {
     "github": [
       {
         "name": "keytremor",
         "owner": "ds-kimi",
         "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-        "stars": 739,
+        "stars": 761,
         "url": "https://github.com/ds-kimi/keytremor",
         "category": "AI / ML"
       },
@@ -19,18 +19,18 @@
         "category": "AI / ML"
       },
       {
-        "name": "scikit-learn-in-rust",
-        "owner": "dmoliveira",
-        "description": "Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.",
-        "stars": 106,
-        "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
+        "name": "pretrain-index",
+        "owner": "Sudhendra",
+        "description": "Markdown-first, agent-optimized index & lite-graph of foundation model pre-training techniques & 24 frontier lab hardware fleets (331 specs, 1,347 edges, 30 recipes, REST API, Scalar docs & MCP).",
+        "stars": 118,
+        "url": "https://github.com/Sudhendra/pretrain-index",
         "category": "AI / ML"
       },
       {
         "name": "TabKit",
         "owner": "LAMDA-Tabular",
         "description": "The model-definition framework for tabular foundation models, supporting both training and inference.",
-        "stars": 25,
+        "stars": 37,
         "url": "https://github.com/LAMDA-Tabular/TabKit",
         "category": "AI / ML"
       },
@@ -38,31 +38,31 @@
         "name": "Covid-Social-Analysis",
         "owner": "yarielorozco6-alt",
         "description": "Apply ML on weibo sentiment. 疫情背景下微博文本情感分析与可视化",
-        "stars": 19,
+        "stars": 22,
         "url": "https://github.com/yarielorozco6-alt/Covid-Social-Analysis",
         "category": "AI / ML"
-      },
-      {
-        "name": "prodad-mercalli-v6",
-        "owner": "Chetanm51",
-        "description": "Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Prodad Mercalli V6.",
-        "stars": 332,
-        "url": "https://github.com/Chetanm51/prodad-mercalli-v6",
-        "category": "Automation / Productivity"
       },
       {
         "name": "newbluefx-totalfx",
         "owner": "codebearnet984",
         "description": "Newbluefx Totalfx; GPU video effects suite for the Windows desktop; 300+ filters and transitions, OFX plugin host support, real-time preview.",
-        "stars": 331,
+        "stars": 395,
         "url": "https://github.com/codebearnet984/newbluefx-totalfx",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "prodad-mercalli-v6",
+        "owner": "Chetanm51",
+        "description": "Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Prodad Mercalli V6.",
+        "stars": 394,
+        "url": "https://github.com/Chetanm51/prodad-mercalli-v6",
         "category": "Automation / Productivity"
       },
       {
         "name": "prodad-adorage-3",
         "owner": "mehmetdong",
         "description": "Prodad Adorage 3; video effects and transitions plugin for the Windows desktop; 4000+ preset effects, transition libraries and multi-layer compositing, timeline keyframing. Video editors and post-production teams.",
-        "stars": 328,
+        "stars": 391,
         "url": "https://github.com/mehmetdong/prodad-adorage-3",
         "category": "Automation / Productivity"
       },
@@ -70,20 +70,31 @@
         "name": "newbluefx-titler-pro-7-ultimate",
         "owner": "Fast-plus1990",
         "description": "NewBlueFX Titler Pro 7 Ultimate is a titling and graphics plugin for video editors on Windows. Supports 2D and 3D title animation, multi-layer compositing and a template library.",
-        "stars": 328,
+        "stars": 388,
         "url": "https://github.com/Fast-plus1990/newbluefx-titler-pro-7-ultimate",
         "category": "Automation / Productivity"
       },
       {
-        "name": "b-r-automation-studio",
-        "owner": "bear-craft-node",
-        "description": "B&R Automation Studio is an engineering environment used to program and configure B&R industrial controllers, drives, and HMI panels on Windows.",
-        "stars": 190,
-        "url": "https://github.com/bear-craft-node/b-r-automation-studio",
+        "name": "OpenSkydive",
+        "owner": "Mars-CRM-Agent",
+        "description": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
+        "stars": 155,
+        "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
         "category": "Automation / Productivity"
       }
     ],
-    "hacker_news": [],
+    "hacker_news": [
+      {
+        "title": "TypeScript's new Content Mapper API is a big deal",
+        "url": "https://colinhacks.com/essays/typescript-content-mappers",
+        "score": 185
+      },
+      {
+        "title": "City Wikis could make the internet kinda fun again",
+        "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+        "score": 290
+      }
+    ],
     "arxiv": [
       {
         "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
@@ -122,95 +133,92 @@
         "title": "Execution Is Cheap Now. Attention Isn't.",
         "description": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
         "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
-        "reactions": 56
+        "reactions": 64
       },
       {
         "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
         "description": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or...",
         "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
-        "reactions": 58
+        "reactions": 59
       },
       {
-        "title": "SatisCode: The Simple, Begginner friendly IDE",
-        "description": "Hello Cats of Necoz! 🐾  I come bearing a gift: a simpler alternative to the editors many of us use...",
-        "url": "https://dev.to/necoz/satiscode-the-simple-begginner-friendly-ide-4i2b",
-        "reactions": 37
+        "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+        "description": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
+        "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+        "reactions": 14
       },
       {
-        "title": "ASNIPP v2 Development Update #1: The Snipping Tool Alternative With a Memory 🧠📸",
-        "description": "Hi, it's me again! 👋   Remember when I said I was building my first C++ app? I'm building my...",
-        "url": "https://dev.to/akhourianmolkumar/asnipp-v2-development-update-1-the-snipping-tool-alternative-with-a-memory-22p",
-        "reactions": 46
+        "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+        "description": "Every developer has a graveyard.  Not a real one—a folder on your hard drive called projects or dev....",
+        "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
+        "reactions": 41
       }
     ]
   },
-  "trends": "Today's technical landscape shows a strong convergence between edge-based hardware sensing, high-performance systems engineering, and developer productivity workflows shaped by AI. Hardware telemetry is being repurposed for unconventional machine learning tasks (such as using device accelerometers to read keystrokes or tracking real-time crypto execution paths via PyTorch). Concurrently, academic research is focusing on model compression, joint discrete diffusion, and text embedding optimization for edge devices. In the productivity space, developers are balancing the abundance of execution power through AI tools against the scarcity of human attention, heavily favoring lightweight automation suites and creative utility apps.",
+  "trends": "Today's technical landscape shows a strong convergence between edge-device intelligence, computer-use automation, and high-efficiency cost-effective architectures. Key developments include physical-sensor-based AI monitoring (like reading keystrokes via MacBook motion sensors), background MCP-driven computer use agents, advanced time-series and quantitative deep learning frameworks, and an acute industry realization that while AI execution is cheap, developer attention and context switching are the new bottlenecks that require rigorous optimization through dynamic context files, synthetic workflows, and lean production strategies.",
   "ideas": [
     {
-      "title": "Hardware-Aware Keystroke Biometric & Intent Authenticator",
+      "title": "HapticGuard: Ambient Hardware Security Guard using Laptop Accelerometers",
       "difficulty": "Medium",
-      "estimated_hours": 12,
-      "description": "Build a desktop background service that samples internal laptop motion sensors (accelerometer and gyroscope) alongside typing cadence to monitor user fatigue levels, detect anomalous physical interaction, or trigger focus mode shifts based on typing tremor profiles.",
+      "estimated_hours": 8,
+      "description": "A desktop background daemon that monitors hardware accelerometer and gyroscope signals (similar to the keytremor project) to detect unauthorized physical interactions, unusual vibration signatures, or shoulder-surfing typing patterns when you step away from your machine, triggering an instant lock or privacy blur.",
       "tech_stack": [
         "Python",
-        "PyQt",
-        "scikit-learn",
-        "PyTorch",
-        "CoreMotion / Sensor APIs"
+        "PyObjC",
+        "Scikit-Learn",
+        "WebSockets"
       ],
       "source_inspiration": "keytremor by ds-kimi",
       "steps": [
-        "Task 1: Set up a lightweight background daemon to poll internal hardware accelerometer and gyroscope data securely.",
-        "Task 2: Build a feature extraction pipeline to map typing cadence and physical micro-vibrations into structured time-series vectors.",
-        "Task 3: Train an isolation forest or lightweight classification model using scikit-learn to establish a baseline of normal user typing posture and intent.",
-        "Task 4: Implement a simple UI notification system that triggers custom automation scripts when unusual fatigue or erratic physical strain is detected."
+        "Task 1: Set up a background worker script in Python utilizing PyObjC to poll the built-in MacBook SMC or motion sensor APIs for real-time accelerometer and gyroscope telemetry.",
+        "Task 2: Build a rolling sliding-window buffer to capture time-series vibration and typing cadence vectors.",
+        "Task 3: Train an isolation forest or lightweight anomaly detection model to distinguish between your personal typing signature and foreign physical perturbations.",
+        "Task 4: Implement an event listener trigger that locks the screen or obscures sensitive IDE windows via native OS scripting when anomalous signatures persist."
       ]
     },
     {
-      "title": "Edge-Optimized Codebase Context Compiler for Free Chatbots",
-      "difficulty": "Easy",
-      "estimated_hours": 6,
-      "description": "Create a local command-line utility that intelligently bundles, compresses, and maps a multi-file software project into a single, highly structured context prompt optimized for token-constrained or free-tier chat models without losing structural file hierarchy.",
+      "title": "AgenticMCP: Background Desktop Automation Copilot with Model Context Protocol",
+      "difficulty": "Hard",
+      "estimated_hours": 14,
+      "description": "An open-source desktop companion that hooks into the Model Context Protocol (MCP) to let background AI agents perform tedious multi-app workflows (such as organizing downloads, capturing bug reports, and managing local file syncs) without blocking your primary development environment window.",
       "tech_stack": [
-        "Rust",
         "Node.js",
-        "Tree-sitter",
+        "TypeScript",
+        "Model Context Protocol SDK",
+        "Electron"
+      ],
+      "source_inspiration": "OpenSkydive by Mars-CRM-Agent",
+      "steps": [
+        "Task 1: Initialize an MCP server supporting custom filesystem and system-control tools using the TypeScript MCP SDK.",
+        "Task 2: Build a lightweight Electron-based tray application that acts as the local orchestrator for executing background agentic tasks.",
+        "Task 3: Define structured tool schemas allowing an LLM to safely read directory trees, capture diagnostic logs, and organize messy folders asynchronously.",
+        "Task 4: Implement strict user-confirmation gates and sandbox guardrails to ensure safe background autonomous execution."
+      ]
+    },
+    {
+      "title": "ContextScribe: Dynamic Multi-File Codebase Context Generator for Free-Tier Chatbots",
+      "difficulty": "Easy",
+      "estimated_hours": 5,
+      "description": "A command-line tool that parses your multi-file codebase and automatically generates a token-optimized, context-rich Markdown summary and dependency graph tailored for pasting into free-tier LLMs, eliminating manual file copy-pasting friction.",
+      "tech_stack": [
+        "Node.js",
+        "TypeScript",
+        "AST Parser",
         "Markdown"
       ],
-      "source_inspiration": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase & scikit-learn-in-rust",
+      "source_inspiration": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase & pretrain-index",
       "steps": [
-        "Task 1: Design a file-tree parser that ignores standard ignore files (.gitignore, node_modules) and extracts core source code modules.",
-        "Task 2: Implement a semantic chunker that summarizes file purposes using lightweight heuristics or fast local AST parsing.",
-        "Task 3: Generate a unified, token-budget-aware markdown payload containing directory maps, file dependencies, and relevant code snippets.",
-        "Task 4: Add a clipboard integration command so developers can pipe the compiled output straight to their clipboard with a single CLI shortcut."
-      ]
-    },
-    {
-      "title": "Autonomous Crypto Strategy Paper-Trading Visualizer",
-      "difficulty": "Hard",
-      "estimated_hours": 20,
-      "description": "Develop a modular quantitative evaluation pipeline that simulates deep learning CTA strategies on perpetual futures data, featuring walk-forward validation and an offline replay web dashboard for visual risk assessment.",
-      "tech_stack": [
-        "Python",
-        "PyTorch",
-        "FastAPI",
-        "React",
-        "TailwindCSS",
-        "Docker"
-      ],
-      "source_inspiration": "CryptoPerpML by Linus-Ma",
-      "steps": [
-        "Task 1: Clone and configure the historical perpetual futures dataset and PyTorch neural network training framework.",
-        "Task 2: Implement event-driven backtesting loops with configurable portfolio risk controls and stop-loss boundaries.",
-        "Task 3: Build a FastAPI backend service to expose offline replay endpoints and model evaluation metrics in real-time.",
-        "Task 4: Construct a responsive React dashboard to visualize equity curves, drawdown statistics, and walk-forward prediction confidence."
+        "Task 1: Create a CLI entry point that accepts a target project root path and a configuration file for include/exclude glob patterns.",
+        "Task 2: Implement an AST-based code parser to extract key exports, function signatures, file inter-dependencies, and directory hierarchies.",
+        "Task 3: Format the extracted metadata into a compact, hierarchical Markdown document optimized for LLM token efficiency.",
+        "Task 4: Add a clipboard-copy command flag so the generated context string is instantly ready for pasting into any browser-based chatbot."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your daily AI tool usage and deliberately batch context-switching tasks to protect your uninterrupted blocks of deep focus time.",
-    "Action 2: Implement a custom CLI script or snippet manager (inspired by modern snipping and note tools) to eliminate repetitive boilerplate writing.",
-    "Action 3: Experiment with reducing text embedding dimensions or exploring model sparsity on a side project to optimize inference speed and storage footprints.",
-    "Action 4: Review your monthly software and cloud infrastructure bills to prune unneeded subscriptions and maintain a lean, low-cost operational stack."
+    "Action 1: Audit your AI assistant usage and consolidate static prompt instructions into dynamic, project-specific workflows to reduce cognitive context switching.",
+    "Action 2: Limit browser tab sprawl and setup a dedicated terminal-first session manager to protect your daily developer attention span.",
+    "Action 3: Review your active side projects and ruthlessly archive any repository stuck in localhost that hasn't seen progress in over 30 days.",
+    "Action 4: Implement a lightweight script to automate routine local environment backups, keeping operational overhead near zero."
   ]
 }
