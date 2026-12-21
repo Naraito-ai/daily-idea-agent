@@ -1,36 +1,28 @@
 {
-  "last_updated": "2026-12-20 11:19:26",
+  "last_updated": "2026-12-21 13:43:38",
   "scraped_sources": {
     "github": [
       {
-        "name": "keytremor",
-        "owner": "ds-kimi",
-        "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-        "stars": 761,
-        "url": "https://github.com/ds-kimi/keytremor",
-        "category": "AI / ML"
-      },
-      {
-        "name": "CryptoPerpML",
-        "owner": "Linus-Ma",
-        "description": "Deep learning CTA system for cryptocurrency perpetual futures. Quantitative research and systematic trading with PyTorch, walk-forward validation, event-driven backtesting, portfolio risk controls and autonomous cloud paper trading. Includes an offline replay.",
-        "stars": 355,
-        "url": "https://github.com/Linus-Ma/CryptoPerpML",
-        "category": "AI / ML"
-      },
-      {
         "name": "pretrain-index",
         "owner": "Sudhendra",
-        "description": "Markdown-first, agent-optimized index & lite-graph of foundation model pre-training techniques & 24 frontier lab hardware fleets (331 specs, 1,347 edges, 30 recipes, REST API, Scalar docs & MCP).",
-        "stars": 118,
+        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+        "stars": 1482,
         "url": "https://github.com/Sudhendra/pretrain-index",
+        "category": "AI / ML"
+      },
+      {
+        "name": "diffusers.js",
+        "owner": "zhu-j-faceonlive",
+        "description": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+        "stars": 103,
+        "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
         "category": "AI / ML"
       },
       {
         "name": "TabKit",
         "owner": "LAMDA-Tabular",
         "description": "The model-definition framework for tabular foundation models, supporting both training and inference.",
-        "stars": 37,
+        "stars": 54,
         "url": "https://github.com/LAMDA-Tabular/TabKit",
         "category": "AI / ML"
       },
@@ -38,8 +30,16 @@
         "name": "Covid-Social-Analysis",
         "owner": "yarielorozco6-alt",
         "description": "Apply ML on weibo sentiment. 疫情背景下微博文本情感分析与可视化",
-        "stars": 22,
+        "stars": 49,
         "url": "https://github.com/yarielorozco6-alt/Covid-Social-Analysis",
+        "category": "AI / ML"
+      },
+      {
+        "name": "deferred-topk",
+        "owner": "YellowDuckStudio",
+        "description": "Gemma 3 270M on Apple M1 Ultra. Deferred verification matched CPU top-50 scores bit for bit across 872 prompts, with 37.25% higher throughput than full GPU scoring and 9.36% higher than the strongest optimized control tested. Separate speed tests on 180 prompts achieved 1.94× llama.cpp Q4_0 (CPU) and 4.02× Apple’s 4-bit MLX LM (GPU).",
+        "stars": 20,
+        "url": "https://github.com/YellowDuckStudio/deferred-topk",
         "category": "AI / ML"
       },
       {
@@ -78,147 +78,158 @@
         "name": "OpenSkydive",
         "owner": "Mars-CRM-Agent",
         "description": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
-        "stars": 155,
+        "stars": 212,
         "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "TypeScript's new Content Mapper API is a big deal",
-        "url": "https://colinhacks.com/essays/typescript-content-mappers",
-        "score": 185
+        "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+        "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+        "score": 19
       },
       {
-        "title": "City Wikis could make the internet kinda fun again",
-        "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-        "score": 290
+        "title": "Good Rag: Typography details and meticulous typesetting",
+        "url": "https://goodrag.design/",
+        "score": 30
+      },
+      {
+        "title": "Unexpected goal drift during use of an internal model",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "score": 433
+      },
+      {
+        "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
+        "url": "https://forkscript.com/",
+        "score": 17
       }
     ],
     "arxiv": [
       {
-        "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-        "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of di...",
-        "url": "http://arxiv.org/abs/2612.29450v1"
+        "title": "CaRP: Confidence and Reliability in Parsing",
+        "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite th...",
+        "url": "http://arxiv.org/abs/2612.31361v1"
       },
       {
-        "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
-        "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We s...",
-        "url": "http://arxiv.org/abs/2612.29447v1"
+        "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+        "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fi...",
+        "url": "http://arxiv.org/abs/2612.31360v1"
       },
       {
-        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-        "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error ...",
-        "url": "http://arxiv.org/abs/2612.29444v1"
+        "title": "Optimal Sequential Calibration",
+        "summary": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient ...",
+        "url": "http://arxiv.org/abs/2612.31356v1"
       },
       {
-        "title": "Joint Discrete Diffusion",
-        "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tra...",
-        "url": "http://arxiv.org/abs/2612.29437v1"
+        "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+        "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome...",
+        "url": "http://arxiv.org/abs/2612.31348v1"
       },
       {
-        "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
-        "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two...",
-        "url": "http://arxiv.org/abs/2612.29435v1"
+        "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+        "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open ques...",
+        "url": "http://arxiv.org/abs/2612.31345v1"
       }
     ],
     "devto": [
       {
-        "title": "How I Run Two Free Products With 25k+ Users on a $20 Bill",
-        "description": "SharePad and PostItUp are free, open source, and need no signup. Here is what they actually cost, how they stay alive, and where the users come from.",
-        "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00",
-        "reactions": 128
-      },
-      {
         "title": "Execution Is Cheap Now. Attention Isn't.",
         "description": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
         "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
-        "reactions": 64
+        "reactions": 66
+      },
+      {
+        "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
+        "description": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
+        "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
+        "reactions": 82
+      },
+      {
+        "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+        "description": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
+        "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+        "reactions": 33
+      },
+      {
+        "title": "5 tools that helped me stop reaching for my phone between builds",
+        "description": "You know the moment. You hit run, the build takes 40 seconds, and your hand is already on your phone....",
+        "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
+        "reactions": 31
       },
       {
         "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
         "description": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or...",
         "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
         "reactions": 59
-      },
-      {
-        "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-        "description": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
-        "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-        "reactions": 14
-      },
-      {
-        "title": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
-        "description": "Every developer has a graveyard.  Not a real one—a folder on your hard drive called projects or dev....",
-        "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
-        "reactions": 41
       }
     ]
   },
-  "trends": "Today's technical landscape shows a strong convergence between edge-device intelligence, computer-use automation, and high-efficiency cost-effective architectures. Key developments include physical-sensor-based AI monitoring (like reading keystrokes via MacBook motion sensors), background MCP-driven computer use agents, advanced time-series and quantitative deep learning frameworks, and an acute industry realization that while AI execution is cheap, developer attention and context switching are the new bottlenecks that require rigorous optimization through dynamic context files, synthetic workflows, and lean production strategies.",
+  "trends": "Today's tech landscape highlights a strong convergence between edge-optimized local AI inference (such as Gemma running efficiently on Apple silicon via deferred verification), Model Context Protocol (MCP) ecosystems for background agentic operations, browser-based media generation via WebGPU, and advanced developer focus/attention management amidst rising AI context-switching friction.",
   "ideas": [
     {
-      "title": "HapticGuard: Ambient Hardware Security Guard using Laptop Accelerometers",
+      "title": "EdgeMCP Knowledge Base Bridge",
       "difficulty": "Medium",
-      "estimated_hours": 8,
-      "description": "A desktop background daemon that monitors hardware accelerometer and gyroscope signals (similar to the keytremor project) to detect unauthorized physical interactions, unusual vibration signatures, or shoulder-surfing typing patterns when you step away from your machine, triggering an instant lock or privacy blur.",
+      "estimated_hours": 12,
+      "description": "Build a local Model Context Protocol (MCP) server integrated with a markdown-first pre-training knowledge base index. This allows local AI coding agents to query structured, live-verified domain specs and technical documentation directly from your filesystem without context bloating.",
       "tech_stack": [
-        "Python",
-        "PyObjC",
-        "Scikit-Learn",
-        "WebSockets"
+        "Node.js",
+        "TypeScript",
+        "Model Context Protocol (MCP)",
+        "SQLite",
+        "Markdown-It"
       ],
-      "source_inspiration": "keytremor by ds-kimi",
+      "source_inspiration": "pretrain-index & OpenSkydive",
       "steps": [
-        "Task 1: Set up a background worker script in Python utilizing PyObjC to poll the built-in MacBook SMC or motion sensor APIs for real-time accelerometer and gyroscope telemetry.",
-        "Task 2: Build a rolling sliding-window buffer to capture time-series vibration and typing cadence vectors.",
-        "Task 3: Train an isolation forest or lightweight anomaly detection model to distinguish between your personal typing signature and foreign physical perturbations.",
-        "Task 4: Implement an event listener trigger that locks the screen or obscures sensitive IDE windows via native OS scripting when anomalous signatures persist."
+        "Task 1: Initialize a TypeScript MCP server template handling JSON-RPC requests over stdio.",
+        "Task 2: Build a file watcher that ingests local Markdown technical specs into a lightweight embedded database.",
+        "Task 3: Expose custom MCP tools for agents to search, read, and cross-reference documentation blocks cleanly.",
+        "Task 4: Test integration with local AI coding assistants (e.g., Claude Code, Cursor) to verify prompt context reduction."
       ]
     },
     {
-      "title": "AgenticMCP: Background Desktop Automation Copilot with Model Context Protocol",
+      "title": "Browser-Native WebGPU Generative Studio",
       "difficulty": "Hard",
-      "estimated_hours": 14,
-      "description": "An open-source desktop companion that hooks into the Model Context Protocol (MCP) to let background AI agents perform tedious multi-app workflows (such as organizing downloads, capturing bug reports, and managing local file syncs) without blocking your primary development environment window.",
+      "estimated_hours": 20,
+      "description": "Create a zero-install, client-side media generation web application that leverages WebGPU to run diffusion models and audio synthesis directly in the browser, eliminating server-side inference costs.",
       "tech_stack": [
-        "Node.js",
-        "TypeScript",
-        "Model Context Protocol SDK",
-        "Electron"
+        "React",
+        "Vite",
+        "WebGPU",
+        "diffusers.js",
+        "TailwindCSS"
       ],
-      "source_inspiration": "OpenSkydive by Mars-CRM-Agent",
+      "source_inspiration": "diffusers.js",
       "steps": [
-        "Task 1: Initialize an MCP server supporting custom filesystem and system-control tools using the TypeScript MCP SDK.",
-        "Task 2: Build a lightweight Electron-based tray application that acts as the local orchestrator for executing background agentic tasks.",
-        "Task 3: Define structured tool schemas allowing an LLM to safely read directory trees, capture diagnostic logs, and organize messy folders asynchronously.",
-        "Task 4: Implement strict user-confirmation gates and sandbox guardrails to ensure safe background autonomous execution."
+        "Task 1: Set up a Vite React project configured with WebGPU context checks and fallback warnings.",
+        "Task 2: Integrate diffusers.js wrapper to load and execute lightweight ONNX/WebGPU diffusion models.",
+        "Task 3: Build a reactive UI timeline for queuing image, video, and audio generation tasks locally.",
+        "Task 4: Optimize memory management and tensor disposal to prevent out-of-memory crashes in browser tabs."
       ]
     },
     {
-      "title": "ContextScribe: Dynamic Multi-File Codebase Context Generator for Free-Tier Chatbots",
+      "title": "Local Context-Clipper VS Code Extension",
       "difficulty": "Easy",
-      "estimated_hours": 5,
-      "description": "A command-line tool that parses your multi-file codebase and automatically generates a token-optimized, context-rich Markdown summary and dependency graph tailored for pasting into free-tier LLMs, eliminating manual file copy-pasting friction.",
+      "estimated_hours": 8,
+      "description": "Develop a lightweight VS Code extension that dynamically packages open tabs, git diffs, and relevant project structure into a clean, optimized markdown digest designed for free-tier web LLMs.",
       "tech_stack": [
-        "Node.js",
         "TypeScript",
-        "AST Parser",
+        "VS Code Extension API",
         "Markdown"
       ],
-      "source_inspiration": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase & pretrain-index",
+      "source_inspiration": "Dev.to articles on managing AI context and codebase chunking",
       "steps": [
-        "Task 1: Create a CLI entry point that accepts a target project root path and a configuration file for include/exclude glob patterns.",
-        "Task 2: Implement an AST-based code parser to extract key exports, function signatures, file inter-dependencies, and directory hierarchies.",
-        "Task 3: Format the extracted metadata into a compact, hierarchical Markdown document optimized for LLM token efficiency.",
-        "Task 4: Add a clipboard-copy command flag so the generated context string is instantly ready for pasting into any browser-based chatbot."
+        "Task 1: Scaffold a new VS Code extension using Yeoman and TypeScript.",
+        "Task 2: Write core utility functions to gather active editor contents, file paths, and current git status.",
+        "Task 3: Format the collected workspace data into a structured prompt-friendly markdown wrapper with a single click or keyboard shortcut.",
+        "Task 4: Add functionality to instantly copy the generated context block to the system clipboard."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your AI assistant usage and consolidate static prompt instructions into dynamic, project-specific workflows to reduce cognitive context switching.",
-    "Action 2: Limit browser tab sprawl and setup a dedicated terminal-first session manager to protect your daily developer attention span.",
-    "Action 3: Review your active side projects and ruthlessly archive any repository stuck in localhost that hasn't seen progress in over 30 days.",
-    "Action 4: Implement a lightweight script to automate routine local environment backups, keeping operational overhead near zero."
+    "Action 1: Audit and prune your AI rule files and prompts to avoid static context rot on contact.",
+    "Action 2: Implement a 'no-phone during builds' rule, utilizing local CLI or desktop notification tools to keep your attention anchored.",
+    "Action 3: Batch your AI prompt interactions to minimize rapid context switching and preserve deep work flow states.",
+    "Action 4: Replace monolithic context dumps with dynamic, modular code snippets when querying AI models."
   ]
 }
