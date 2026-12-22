@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-21 13:43:38",
+  "last_updated": "2026-12-22 13:06:20",
   "scraped_sources": {
     "github": [
       {
         "name": "pretrain-index",
         "owner": "Sudhendra",
         "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-        "stars": 1482,
+        "stars": 1710,
         "url": "https://github.com/Sudhendra/pretrain-index",
         "category": "AI / ML"
       },
@@ -14,7 +14,7 @@
         "name": "diffusers.js",
         "owner": "zhu-j-faceonlive",
         "description": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
-        "stars": 103,
+        "stars": 181,
         "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
         "category": "AI / ML"
       },
@@ -22,16 +22,8 @@
         "name": "TabKit",
         "owner": "LAMDA-Tabular",
         "description": "The model-definition framework for tabular foundation models, supporting both training and inference.",
-        "stars": 54,
+        "stars": 60,
         "url": "https://github.com/LAMDA-Tabular/TabKit",
-        "category": "AI / ML"
-      },
-      {
-        "name": "Covid-Social-Analysis",
-        "owner": "yarielorozco6-alt",
-        "description": "Apply ML on weibo sentiment. 疫情背景下微博文本情感分析与可视化",
-        "stars": 49,
-        "url": "https://github.com/yarielorozco6-alt/Covid-Social-Analysis",
         "category": "AI / ML"
       },
       {
@@ -43,93 +35,91 @@
         "category": "AI / ML"
       },
       {
-        "name": "newbluefx-totalfx",
-        "owner": "codebearnet984",
-        "description": "Newbluefx Totalfx; GPU video effects suite for the Windows desktop; 300+ filters and transitions, OFX plugin host support, real-time preview.",
-        "stars": 395,
-        "url": "https://github.com/codebearnet984/newbluefx-totalfx",
+        "name": "quick-draw",
+        "owner": "sickboydroid",
+        "description": "A live drawing classifier built with TensorFlow and a browser-based neural network demo.",
+        "stars": 14,
+        "url": "https://github.com/sickboydroid/quick-draw",
+        "category": "AI / ML"
+      },
+      {
+        "name": "orca",
+        "owner": "khang99kl",
+        "description": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
+        "stars": 392,
+        "url": "https://github.com/khang99kl/orca",
         "category": "Automation / Productivity"
       },
       {
-        "name": "prodad-mercalli-v6",
-        "owner": "Chetanm51",
-        "description": "Stabilizes shaky footage and removes rolling shutter distortion in the Windows video editor Prodad Mercalli V6.",
-        "stars": 394,
-        "url": "https://github.com/Chetanm51/prodad-mercalli-v6",
+        "name": "musedive-iphone",
+        "owner": "notef-neighbor",
+        "description": "SkyDive for iPhone — Let Muse control your iPhone by voice. Now free on the App Store!",
+        "stars": 165,
+        "url": "https://github.com/notef-neighbor/musedive-iphone",
         "category": "Automation / Productivity"
       },
       {
-        "name": "prodad-adorage-3",
-        "owner": "mehmetdong",
-        "description": "Prodad Adorage 3; video effects and transitions plugin for the Windows desktop; 4000+ preset effects, transition libraries and multi-layer compositing, timeline keyframing. Video editors and post-production teams.",
-        "stars": 391,
-        "url": "https://github.com/mehmetdong/prodad-adorage-3",
+        "name": "raid-shadow-legends-trainer",
+        "owner": "aymanjuicha06-prog",
+        "description": "Raid Shadow Legends Trainer raises attack damage and resets cooldowns—speed up dungeon clears.",
+        "stars": 133,
+        "url": "https://github.com/aymanjuicha06-prog/raid-shadow-legends-trainer",
         "category": "Automation / Productivity"
       },
       {
-        "name": "newbluefx-titler-pro-7-ultimate",
-        "owner": "Fast-plus1990",
-        "description": "NewBlueFX Titler Pro 7 Ultimate is a titling and graphics plugin for video editors on Windows. Supports 2D and 3D title animation, multi-layer compositing and a template library.",
-        "stars": 388,
-        "url": "https://github.com/Fast-plus1990/newbluefx-titler-pro-7-ultimate",
+        "name": "openskydrive",
+        "owner": "OpenSkyDrive",
+        "description": "The fastest, lightest open-source version of SkyDive: a Rust assistant that shares your Mac / Any model and All OSs, taking action in under a second from listening.",
+        "stars": 111,
+        "url": "https://github.com/OpenSkyDrive/openskydrive",
         "category": "Automation / Productivity"
       },
       {
-        "name": "OpenSkydive",
-        "owner": "Mars-CRM-Agent",
-        "description": "Background MCP computer use for any AI agent on macOS (available) and Windows 11 (preview). Independent, not affiliated with OpenAI.",
-        "stars": 212,
-        "url": "https://github.com/Mars-CRM-Agent/OpenSkydive",
+        "name": "box-adb",
+        "owner": "bizbox-asia",
+        "description": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
+        "stars": 99,
+        "url": "https://github.com/bizbox-asia/box-adb",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-        "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-        "score": 19
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org/",
+        "score": 825
       },
       {
-        "title": "Good Rag: Typography details and meticulous typesetting",
-        "url": "https://goodrag.design/",
-        "score": 30
-      },
-      {
-        "title": "Unexpected goal drift during use of an internal model",
-        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-        "score": 433
-      },
-      {
-        "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
-        "url": "https://forkscript.com/",
-        "score": 17
+        "title": "A Language Model Built by Hand",
+        "url": "https://www.vals.ai/research/hand-built-language-model",
+        "score": 14
       }
     ],
     "arxiv": [
       {
-        "title": "CaRP: Confidence and Reliability in Parsing",
-        "summary": "Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite th...",
-        "url": "http://arxiv.org/abs/2612.31361v1"
+        "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+        "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ...",
+        "url": "http://arxiv.org/abs/2612.35528v1"
       },
       {
-        "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-        "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fi...",
-        "url": "http://arxiv.org/abs/2612.31360v1"
+        "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+        "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading ...",
+        "url": "http://arxiv.org/abs/2612.35527v1"
       },
       {
-        "title": "Optimal Sequential Calibration",
-        "summary": "We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient ...",
-        "url": "http://arxiv.org/abs/2612.31356v1"
+        "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+        "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations)...",
+        "url": "http://arxiv.org/abs/2612.35519v1"
       },
       {
-        "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-        "summary": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome...",
-        "url": "http://arxiv.org/abs/2612.31348v1"
+        "title": "Signals and Limits of Black-Box Text Watermark Detection",
+        "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors ...",
+        "url": "http://arxiv.org/abs/2612.35509v1"
       },
       {
-        "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-        "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open ques...",
-        "url": "http://arxiv.org/abs/2612.31345v1"
+        "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
+        "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distribu...",
+        "url": "http://arxiv.org/abs/2612.35501v1"
       }
     ],
     "devto": [
@@ -137,25 +127,25 @@
         "title": "Execution Is Cheap Now. Attention Isn't.",
         "description": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
         "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
-        "reactions": 66
+        "reactions": 68
       },
       {
         "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
         "description": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
         "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
-        "reactions": 82
+        "reactions": 85
       },
       {
         "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
         "description": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
         "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-        "reactions": 33
+        "reactions": 40
       },
       {
         "title": "5 tools that helped me stop reaching for my phone between builds",
         "description": "You know the moment. You hit run, the build takes 40 seconds, and your hand is already on your phone....",
         "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
-        "reactions": 31
+        "reactions": 32
       },
       {
         "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
@@ -165,71 +155,73 @@
       }
     ]
   },
-  "trends": "Today's tech landscape highlights a strong convergence between edge-optimized local AI inference (such as Gemma running efficiently on Apple silicon via deferred verification), Model Context Protocol (MCP) ecosystems for background agentic operations, browser-based media generation via WebGPU, and advanced developer focus/attention management amidst rising AI context-switching friction.",
+  "trends": "Today's technical ecosystem highlights a major shift toward high-performance local AI execution, voice- and agent-driven hardware automation, and refined context management. On the AI/ML front, innovations center around browser-based multimedia generation via WebGPU (diffusers.js), efficient deferred verification for localized LLMs on edge hardware, and Markdown-first pre-training/knowledge graph tooling like 'pretrain-index'. In automation and productivity, the trend moves heavily toward fleet management of AI coding agents, Rust-rewritten tooling for mobile/device control (box-adb, openskydrive), and structural solutions to combat developer context-switching and attention fatigue, such as dynamic context managers and specialized starter kits rather than static prompt files.",
   "ideas": [
     {
-      "title": "EdgeMCP Knowledge Base Bridge",
+      "title": "WebGPU Browser Diffusion & Local Knowledge Explorer",
       "difficulty": "Medium",
       "estimated_hours": 12,
-      "description": "Build a local Model Context Protocol (MCP) server integrated with a markdown-first pre-training knowledge base index. This allows local AI coding agents to query structured, live-verified domain specs and technical documentation directly from your filesystem without context bloating.",
+      "description": "Build a client-side web application that allows users to run lightweight AI image generation entirely in the browser using WebGPU, integrated with a Markdown-first knowledge base parser inspired by pretrain-index to retrieve context and prompt templates locally without server latency.",
       "tech_stack": [
-        "Node.js",
         "TypeScript",
-        "Model Context Protocol (MCP)",
-        "SQLite",
-        "Markdown-It"
-      ],
-      "source_inspiration": "pretrain-index & OpenSkydive",
-      "steps": [
-        "Task 1: Initialize a TypeScript MCP server template handling JSON-RPC requests over stdio.",
-        "Task 2: Build a file watcher that ingests local Markdown technical specs into a lightweight embedded database.",
-        "Task 3: Expose custom MCP tools for agents to search, read, and cross-reference documentation blocks cleanly.",
-        "Task 4: Test integration with local AI coding assistants (e.g., Claude Code, Cursor) to verify prompt context reduction."
-      ]
-    },
-    {
-      "title": "Browser-Native WebGPU Generative Studio",
-      "difficulty": "Hard",
-      "estimated_hours": 20,
-      "description": "Create a zero-install, client-side media generation web application that leverages WebGPU to run diffusion models and audio synthesis directly in the browser, eliminating server-side inference costs.",
-      "tech_stack": [
-        "React",
-        "Vite",
         "WebGPU",
         "diffusers.js",
+        "Markdown-it",
         "TailwindCSS"
       ],
-      "source_inspiration": "diffusers.js",
+      "source_inspiration": "diffusers.js and pretrain-index",
       "steps": [
-        "Task 1: Set up a Vite React project configured with WebGPU context checks and fallback warnings.",
-        "Task 2: Integrate diffusers.js wrapper to load and execute lightweight ONNX/WebGPU diffusion models.",
-        "Task 3: Build a reactive UI timeline for queuing image, video, and audio generation tasks locally.",
-        "Task 4: Optimize memory management and tensor disposal to prevent out-of-memory crashes in browser tabs."
+        "Task 1: Set up a Vite + TypeScript frontend project and configure WebGPU device capability checks.",
+        "Task 2: Integrate diffusers.js to load and execute a lightweight text-to-image or text-to-audio model inside a WebWorker.",
+        "Task 3: Implement a local Markdown file parser that extracts tags and knowledge links to create a local prompt template index.",
+        "Task 4: Build a responsive UI allowing users to dynamically select Markdown context blocks to inject into their local generation pipeline."
       ]
     },
     {
-      "title": "Local Context-Clipper VS Code Extension",
-      "difficulty": "Easy",
-      "estimated_hours": 8,
-      "description": "Develop a lightweight VS Code extension that dynamically packages open tabs, git diffs, and relevant project structure into a clean, optimized markdown digest designed for free-tier web LLMs.",
+      "title": "Rust-Powered ADB Agent Control Bridge",
+      "difficulty": "Hard",
+      "estimated_hours": 18,
+      "description": "Create a high-performance local developer utility written in Rust that wraps Android Debug Bridge commands with structured UI-tree parsing and exposes Model Context Protocol (MCP) tools, enabling AI agents to interact with connected mobile emulators or physical devices in under a second.",
       "tech_stack": [
-        "TypeScript",
-        "VS Code Extension API",
-        "Markdown"
+        "Rust",
+        "ADB",
+        "Model Context Protocol (MCP)",
+        "Tokio",
+        "JSON-RPC"
       ],
-      "source_inspiration": "Dev.to articles on managing AI context and codebase chunking",
+      "source_inspiration": "box-adb and openskydrive",
       "steps": [
-        "Task 1: Scaffold a new VS Code extension using Yeoman and TypeScript.",
-        "Task 2: Write core utility functions to gather active editor contents, file paths, and current git status.",
-        "Task 3: Format the collected workspace data into a structured prompt-friendly markdown wrapper with a single click or keyboard shortcut.",
-        "Task 4: Add functionality to instantly copy the generated context block to the system clipboard."
+        "Task 1: Initialize a Rust project utilizing Tokio for async operations to communicate with the local ADB server.",
+        "Task 2: Implement UI-tree XML parsing to extract active screen element bounds and attributes efficiently into a structured JSON format.",
+        "Task 3: Build an MCP server interface exposing tools for tapping, text input, screenshot capture, and logcat streaming.",
+        "Task 4: Test local agent execution loops via Claude Code or custom clients to verify sub-second response metrics on device interactions."
+      ]
+    },
+    {
+      "title": "Dynamic Context Scars & Project Onboarding CLI",
+      "difficulty": "Easy",
+      "estimated_hours": 6,
+      "description": "Develop a lightweight CLI tool that conducts an interactive onboarding interview with developers, analyzes codebase architecture, and generates a dynamic, executable Makefile/DAG context config tailored for multi-file coding agents, replacing static and outdated CLAUDE.md files.",
+      "tech_stack": [
+        "Node.js",
+        "Commander.js",
+        "Inquirer.js",
+        "Handlebars",
+        "Git"
+      ],
+      "source_inspiration": "Synthetic Scars Sourdough Starter Kit & ReptClip",
+      "steps": [
+        "Task 1: Scaffold a Node.js CLI tool using Commander.js and Inquirer.js for interactive terminal prompts.",
+        "Task 2: Implement automated static analysis checks (reading package.json, directory structures, and git hooks) to gather baseline project state.",
+        "Task 3: Create template compilation logic using Handlebars to generate customized instruction sets and domain-specific architectural guardrails.",
+        "Task 4: Add an automated update command that adjusts the generated context files based on recent git commit patterns and build errors."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit and prune your AI rule files and prompts to avoid static context rot on contact.",
-    "Action 2: Implement a 'no-phone during builds' rule, utilizing local CLI or desktop notification tools to keep your attention anchored.",
-    "Action 3: Batch your AI prompt interactions to minimize rapid context switching and preserve deep work flow states.",
-    "Action 4: Replace monolithic context dumps with dynamic, modular code snippets when querying AI models."
+    "Action 1: Audit your AI prompt rules files and replace static markdown files with an automated, dynamic context generator to prevent prompt drift.",
+    "Action 2: Implement a strict personal rule to eliminate phone-checking during build loops by using local terminal notifications or physical focus trackers.",
+    "Action 3: Batch your AI agent interactions and code reviews into dedicated time blocks to mitigate deep attention fragmentation and context switching.",
+    "Action 4: Experiment with running smaller, highly-quantized local models on your local machine's GPU/NPU to reduce reliance on external APIs and speed up lightweight queries."
   ]
 }
