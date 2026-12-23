@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-22 13:06:20",
+  "last_updated": "2026-12-23 12:49:43",
   "scraped_sources": {
     "github": [
       {
         "name": "pretrain-index",
         "owner": "Sudhendra",
         "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-        "stars": 1710,
+        "stars": 1753,
         "url": "https://github.com/Sudhendra/pretrain-index",
         "category": "AI / ML"
       },
@@ -14,7 +14,7 @@
         "name": "diffusers.js",
         "owner": "zhu-j-faceonlive",
         "description": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
-        "stars": 181,
+        "stars": 275,
         "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
         "category": "AI / ML"
       },
@@ -22,7 +22,7 @@
         "name": "TabKit",
         "owner": "LAMDA-Tabular",
         "description": "The model-definition framework for tabular foundation models, supporting both training and inference.",
-        "stars": 60,
+        "stars": 61,
         "url": "https://github.com/LAMDA-Tabular/TabKit",
         "category": "AI / ML"
       },
@@ -30,32 +30,32 @@
         "name": "deferred-topk",
         "owner": "YellowDuckStudio",
         "description": "Gemma 3 270M on Apple M1 Ultra. Deferred verification matched CPU top-50 scores bit for bit across 872 prompts, with 37.25% higher throughput than full GPU scoring and 9.36% higher than the strongest optimized control tested. Separate speed tests on 180 prompts achieved 1.94× llama.cpp Q4_0 (CPU) and 4.02× Apple’s 4-bit MLX LM (GPU).",
-        "stars": 20,
+        "stars": 19,
         "url": "https://github.com/YellowDuckStudio/deferred-topk",
         "category": "AI / ML"
       },
       {
-        "name": "quick-draw",
-        "owner": "sickboydroid",
-        "description": "A live drawing classifier built with TensorFlow and a browser-based neural network demo.",
-        "stars": 14,
-        "url": "https://github.com/sickboydroid/quick-draw",
+        "name": "MIT-No-Proprietary-AI",
+        "owner": "CodingLikeCoking",
+        "description": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop’s MITNC-1.0.",
+        "stars": 15,
+        "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
         "category": "AI / ML"
       },
       {
         "name": "orca",
         "owner": "khang99kl",
         "description": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
-        "stars": 392,
+        "stars": 512,
         "url": "https://github.com/khang99kl/orca",
         "category": "Automation / Productivity"
       },
       {
-        "name": "musedive-iphone",
-        "owner": "notef-neighbor",
-        "description": "SkyDive for iPhone — Let Muse control your iPhone by voice. Now free on the App Store!",
-        "stars": 165,
-        "url": "https://github.com/notef-neighbor/musedive-iphone",
+        "name": "ai-character",
+        "owner": "hawerjamon",
+        "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
+        "stars": 175,
+        "url": "https://github.com/hawerjamon/ai-character",
         "category": "Automation / Productivity"
       },
       {
@@ -67,59 +67,54 @@
         "category": "Automation / Productivity"
       },
       {
-        "name": "openskydrive",
-        "owner": "OpenSkyDrive",
-        "description": "The fastest, lightest open-source version of SkyDive: a Rust assistant that shares your Mac / Any model and All OSs, taking action in under a second from listening.",
-        "stars": 111,
-        "url": "https://github.com/OpenSkyDrive/openskydrive",
-        "category": "Automation / Productivity"
-      },
-      {
         "name": "box-adb",
         "owner": "bizbox-asia",
         "description": "ADB rewritten in Rust: Up to 823× Faster. Warm sessions, structured UI tree, direct UTF-8 input, fast screenshots, file transfer, logcat, Wi-Fi pairing, and 30 MCP tools for AI agents. Works with your existing ADB server.",
-        "stars": 99,
+        "stars": 101,
         "url": "https://github.com/bizbox-asia/box-adb",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "Versailles",
+        "owner": "graseeel",
+        "description": "Open-source real-time computer-use agent for the desktop: voice + live screen, bring-your-own decision and text models.",
+        "stars": 81,
+        "url": "https://github.com/graseeel/Versailles",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "Upload your agent logs to accelerate open-source LLM research",
-        "url": "https://commontraces.org/",
-        "score": 825
-      },
-      {
-        "title": "A Language Model Built by Hand",
-        "url": "https://www.vals.ai/research/hand-built-language-model",
-        "score": 14
+        "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+        "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+        "score": 20
       }
     ],
     "arxiv": [
       {
-        "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
-        "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to ...",
-        "url": "http://arxiv.org/abs/2612.35528v1"
+        "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+        "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tie...",
+        "url": "http://arxiv.org/abs/2612.37744v1"
       },
       {
-        "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-        "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading ...",
-        "url": "http://arxiv.org/abs/2612.35527v1"
+        "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+        "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupati...",
+        "url": "http://arxiv.org/abs/2612.37735v1"
       },
       {
-        "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
-        "summary": "Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations)...",
-        "url": "http://arxiv.org/abs/2612.35519v1"
+        "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+        "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp thr...",
+        "url": "http://arxiv.org/abs/2612.37731v1"
       },
       {
-        "title": "Signals and Limits of Black-Box Text Watermark Detection",
-        "summary": "Providers of large language models increasingly use text watermarks to help verify the origin of generated content. Access to detectors for proprietary models remains limited, so independent auditors ...",
-        "url": "http://arxiv.org/abs/2612.35509v1"
+        "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+        "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs alre...",
+        "url": "http://arxiv.org/abs/2612.37726v1"
       },
       {
-        "title": "Graph2Rule: Learning Behavioral Rules from Transformer Computation Graphs",
-        "summary": "Large language models (LLMs) exhibit distinct internal computation patterns across different input types, yet these patterns remain difficult to characterize due to complex interactions among distribu...",
-        "url": "http://arxiv.org/abs/2612.35501v1"
+        "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+        "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distribut...",
+        "url": "http://arxiv.org/abs/2612.37718v1"
       }
     ],
     "devto": [
@@ -127,7 +122,13 @@
         "title": "Execution Is Cheap Now. Attention Isn't.",
         "description": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
         "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
-        "reactions": 68
+        "reactions": 74
+      },
+      {
+        "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+        "description": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
+        "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+        "reactions": 51
       },
       {
         "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
@@ -136,92 +137,86 @@
         "reactions": 85
       },
       {
-        "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-        "description": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
-        "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-        "reactions": 40
-      },
-      {
         "title": "5 tools that helped me stop reaching for my phone between builds",
         "description": "You know the moment. You hit run, the build takes 40 seconds, and your hand is already on your phone....",
         "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
-        "reactions": 32
+        "reactions": 33
       },
       {
-        "title": "How to Make ANY Free Chatbot Work With Your Multi-File Codebase",
-        "description": "Every developer using free-tier chatbots runs into the same problem. You open ChatGPT, Claude, or...",
-        "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
-        "reactions": 59
+        "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
+        "description": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
+        "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
+        "reactions": 62
       }
     ]
   },
-  "trends": "Today's technical ecosystem highlights a major shift toward high-performance local AI execution, voice- and agent-driven hardware automation, and refined context management. On the AI/ML front, innovations center around browser-based multimedia generation via WebGPU (diffusers.js), efficient deferred verification for localized LLMs on edge hardware, and Markdown-first pre-training/knowledge graph tooling like 'pretrain-index'. In automation and productivity, the trend moves heavily toward fleet management of AI coding agents, Rust-rewritten tooling for mobile/device control (box-adb, openskydrive), and structural solutions to combat developer context-switching and attention fatigue, such as dynamic context managers and specialized starter kits rather than static prompt files.",
+  "trends": "Today's technical landscape shows a strong convergence toward localized, highly performant edge-AI, agentic fleet management, and markdown-first knowledge bases. We see an emphasis on efficiency (e.g., Rust-rewritten ADB for faster agent workflows, deferred-topk inference optimization, and lightweight mobile device testing), alongside rising concerns regarding cognitive load, attention management, context switching, and AI workspace security vulnerabilities.",
   "ideas": [
     {
-      "title": "WebGPU Browser Diffusion & Local Knowledge Explorer",
-      "difficulty": "Medium",
-      "estimated_hours": 12,
-      "description": "Build a client-side web application that allows users to run lightweight AI image generation entirely in the browser using WebGPU, integrated with a Markdown-first knowledge base parser inspired by pretrain-index to retrieve context and prompt templates locally without server latency.",
-      "tech_stack": [
-        "TypeScript",
-        "WebGPU",
-        "diffusers.js",
-        "Markdown-it",
-        "TailwindCSS"
-      ],
-      "source_inspiration": "diffusers.js and pretrain-index",
-      "steps": [
-        "Task 1: Set up a Vite + TypeScript frontend project and configure WebGPU device capability checks.",
-        "Task 2: Integrate diffusers.js to load and execute a lightweight text-to-image or text-to-audio model inside a WebWorker.",
-        "Task 3: Implement a local Markdown file parser that extracts tags and knowledge links to create a local prompt template index.",
-        "Task 4: Build a responsive UI allowing users to dynamically select Markdown context blocks to inject into their local generation pipeline."
-      ]
-    },
-    {
-      "title": "Rust-Powered ADB Agent Control Bridge",
+      "title": "Rust-Powered Mobile Agent Fleet Commander",
       "difficulty": "Hard",
-      "estimated_hours": 18,
-      "description": "Create a high-performance local developer utility written in Rust that wraps Android Debug Bridge commands with structured UI-tree parsing and exposes Model Context Protocol (MCP) tools, enabling AI agents to interact with connected mobile emulators or physical devices in under a second.",
+      "estimated_hours": 16,
+      "description": "Build a centralized dashboard and orchestrator that controls multiple Android emulators or physical devices via a high-performance Rust ADB core. The tool exposes Model Context Protocol (MCP) servers so AI coding and testing agents can natively run parallel regression suites, click through UIs, extract structured view trees, and execute automation scripts instantly.",
       "tech_stack": [
         "Rust",
-        "ADB",
-        "Model Context Protocol (MCP)",
-        "Tokio",
-        "JSON-RPC"
+        "Python",
+        "MCP (Model Context Protocol)",
+        "React",
+        "WebSockets",
+        "ADB"
       ],
-      "source_inspiration": "box-adb and openskydrive",
+      "source_inspiration": "box-adb & orca",
       "steps": [
-        "Task 1: Initialize a Rust project utilizing Tokio for async operations to communicate with the local ADB server.",
-        "Task 2: Implement UI-tree XML parsing to extract active screen element bounds and attributes efficiently into a structured JSON format.",
-        "Task 3: Build an MCP server interface exposing tools for tapping, text input, screenshot capture, and logcat streaming.",
-        "Task 4: Test local agent execution loops via Claude Code or custom clients to verify sub-second response metrics on device interactions."
+        "Step 1: Set up a Rust background service wrapping ADB calls with optimized socket reuse and direct UTF-8 input handling.",
+        "Step 2: Implement an MCP server interface in Python/Rust to expose device telemetry, screenshots, and UI tree parsing tools to LLMs.",
+        "Step 3: Build a lightweight React front-end dashboard allowing users to view a live grid of parallel device fleets and trigger agent actions.",
+        "Step 4: Write end-to-end integration tests where an LLM agent automatically installs, tests, and validates a mobile APK through the MCP interface."
       ]
     },
     {
-      "title": "Dynamic Context Scars & Project Onboarding CLI",
-      "difficulty": "Easy",
-      "estimated_hours": 6,
-      "description": "Develop a lightweight CLI tool that conducts an interactive onboarding interview with developers, analyzes codebase architecture, and generates a dynamic, executable Makefile/DAG context config tailored for multi-file coding agents, replacing static and outdated CLAUDE.md files.",
+      "title": "Markdown-First Local Knowledge Graph & MCP Server",
+      "difficulty": "Medium",
+      "estimated_hours": 8,
+      "description": "Develop a lightweight, local-first documentation engine that parses your project's markdown files into a live lite-graph of specifications, entities, and edges. Expose this graph through a REST/Scalar API and an MCP endpoint so your local coding assistants always have accurate, context-aware project memory without bloating token counts.",
       "tech_stack": [
-        "Node.js",
-        "Commander.js",
-        "Inquirer.js",
-        "Handlebars",
-        "Git"
+        "Node.js / TypeScript",
+        "Markdown Parsers",
+        "SQLite / Networkx",
+        "Model Context Protocol (MCP)",
+        "Scalar API UI"
       ],
-      "source_inspiration": "Synthetic Scars Sourdough Starter Kit & ReptClip",
+      "source_inspiration": "pretrain-index & ReptClip",
       "steps": [
-        "Task 1: Scaffold a Node.js CLI tool using Commander.js and Inquirer.js for interactive terminal prompts.",
-        "Task 2: Implement automated static analysis checks (reading package.json, directory structures, and git hooks) to gather baseline project state.",
-        "Task 3: Create template compilation logic using Handlebars to generate customized instruction sets and domain-specific architectural guardrails.",
-        "Task 4: Add an automated update command that adjusts the generated context files based on recent git commit patterns and build errors."
+        "Step 1: Build a file system watcher in TypeScript that scans local markdown specs and extracts internal links and headings as nodes and edges.",
+        "Step 2: Store the extracted lite-graph in an embedded SQLite database with fast traversal queries.",
+        "Step 3: Implement an MCP server wrapper that allows LLM tools to query specific sub-graphs or context blocks based on active file paths.",
+        "Step 4: Integrate a clean Scalar API explorer interface to visually inspect the knowledge base endpoints."
+      ]
+    },
+    {
+      "title": "Build-Time Focus Guardian & Context Switch Detector",
+      "difficulty": "Easy",
+      "estimated_hours": 4,
+      "description": "A developer productivity utility that intercepts your terminal build commands. When a build is triggered, it locks potential distraction vectors (like phone notification mirrors or social tabs), displays a real-time micro-journal prompt or build status countdown, and logs context-switching overhead to help you protect your attention span.",
+      "tech_stack": [
+        "Python",
+        "Click / Typer",
+        "Desktop Notification APIs",
+        "Local SQLite"
+      ],
+      "source_inspiration": "Execution Is Cheap Now. Attention Isn't & 5 tools that helped me stop reaching for my phone between builds",
+      "steps": [
+        "Step 1: Create a command-line wrapper function (e.g., `guard npm run build`) that intercepts build/test execution.",
+        "Step 2: Implement a distraction-blocking routine that temporarily mutes system notifications or displays an engaging countdown terminal UI.",
+        "Step 3: Prompt the developer with a 5-second micro-question post-build to record intent and prevent mindless phone-checking.",
+        "Step 4: Aggregate daily context-switching metrics and output a summary report at the end of the work day."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your AI prompt rules files and replace static markdown files with an automated, dynamic context generator to prevent prompt drift.",
-    "Action 2: Implement a strict personal rule to eliminate phone-checking during build loops by using local terminal notifications or physical focus trackers.",
-    "Action 3: Batch your AI agent interactions and code reviews into dedicated time blocks to mitigate deep attention fragmentation and context switching.",
-    "Action 4: Experiment with running smaller, highly-quantized local models on your local machine's GPU/NPU to reduce reliance on external APIs and speed up lightweight queries."
+    "Audit your current AI coding assistants' configuration files and replace static system prompts with dynamic, project-specific context starters.",
+    "Implement a strict rule to step away from your keyboard and stretch rather than reaching for your phone during build or compilation loops.",
+    "Review your local environment security permissions to ensure API keys and workspace tools are not inadvertently exposed or vulnerable to workspace leaks.",
+    "Set up a dedicated session-management habit to close idle browser tabs and terminal windows before switching tasks to minimize cognitive context switching."
   ]
 }
