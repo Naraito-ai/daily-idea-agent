@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-24 12:54:33",
+  "last_updated": "2026-12-25 12:46:21",
   "scraped_sources": {
     "github": [
       {
         "name": "pretrain-index",
         "owner": "Sudhendra",
         "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-        "stars": 1788,
+        "stars": 1804,
         "url": "https://github.com/Sudhendra/pretrain-index",
         "category": "AI / ML"
       },
       {
-        "name": "deferred-topk",
-        "owner": "YellowDuckStudio",
-        "description": "Gemma 3 270M on Apple M1 Ultra. Deferred verification matched CPU top-50 scores bit for bit across 872 prompts, with 37.25% higher throughput than full GPU scoring and 9.36% higher than the strongest optimized control tested. Separate speed tests on 180 prompts achieved 1.94× llama.cpp Q4_0 (CPU) and 4.02× Apple’s 4-bit MLX LM (GPU).",
-        "stars": 19,
-        "url": "https://github.com/YellowDuckStudio/deferred-topk",
+        "name": "microgpt-blood",
+        "owner": "vixhal-baraiya",
+        "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+        "stars": 84,
+        "url": "https://github.com/vixhal-baraiya/microgpt-blood",
         "category": "AI / ML"
       },
       {
         "name": "MIT-No-Proprietary-AI",
         "owner": "CodingLikeCoking",
         "description": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop’s MITNC-1.0.",
-        "stars": 18,
+        "stars": 25,
         "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
         "category": "AI / ML"
       },
@@ -30,24 +30,32 @@
         "name": "phantom",
         "owner": "Tech-Side-Quest",
         "description": "Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.",
-        "stars": 15,
+        "stars": 20,
         "url": "https://github.com/Tech-Side-Quest/phantom",
         "category": "AI / ML"
       },
       {
-        "name": "quick-draw",
-        "owner": "sickboydroid",
-        "description": "A live drawing classifier built with TensorFlow and a browser-based neural network demo.",
-        "stars": 14,
-        "url": "https://github.com/sickboydroid/quick-draw",
+        "name": "audiux",
+        "owner": "BoboiAzumi",
+        "description": "Aplikasi web untuk memisahkan trek vokal dan musik dari file audio secara langsung di browser menggunakan HTDemucs dan ONNX Runtime Web tanpa mengirim file ke server.",
+        "stars": 13,
+        "url": "https://github.com/BoboiAzumi/audiux",
         "category": "AI / ML"
       },
       {
-        "name": "orca",
-        "owner": "khang99kl",
-        "description": "orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.",
-        "stars": 513,
-        "url": "https://github.com/khang99kl/orca",
+        "name": "pipedream-mcp",
+        "owner": "diasartem381",
+        "description": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests.",
+        "stars": 263,
+        "url": "https://github.com/diasartem381/pipedream-mcp",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "superagi",
+        "owner": "oldfast1998",
+        "description": "Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.",
+        "stars": 259,
+        "url": "https://github.com/oldfast1998/superagi",
         "category": "Automation / Productivity"
       },
       {
@@ -59,67 +67,64 @@
         "category": "Automation / Productivity"
       },
       {
-        "name": "pipedream-mcp",
-        "owner": "diasartem381",
-        "description": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests.",
-        "stars": 147,
-        "url": "https://github.com/diasartem381/pipedream-mcp",
+        "name": "Versailles",
+        "owner": "graseeel",
+        "description": "Open-source real-time computer-use agent for the desktop: voice + live screen, bring-your-own decision and text models.",
+        "stars": 116,
+        "url": "https://github.com/graseeel/Versailles",
         "category": "Automation / Productivity"
       },
       {
-        "name": "superagi",
-        "owner": "oldfast1998",
-        "description": "Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.",
-        "stars": 142,
-        "url": "https://github.com/oldfast1998/superagi",
-        "category": "Automation / Productivity"
-      },
-      {
-        "name": "raid-shadow-legends-trainer",
-        "owner": "aymanjuicha06-prog",
-        "description": "Raid Shadow Legends Trainer raises attack damage and resets cooldowns—speed up dungeon clears.",
-        "stars": 133,
-        "url": "https://github.com/aymanjuicha06-prog/raid-shadow-legends-trainer",
+        "name": "headhunter-ai-job-search-agent",
+        "owner": "sommons-1589",
+        "description": "HeadHunter AI Job Search Agent automates resume matching, vacancy discovery, and custom cover letter submissions across job platforms. Job seekers use it to filter relevant roles, streamline applications, and track hiring pipeline updates through an AI-powered assistant.",
+        "stars": 107,
+        "url": "https://github.com/sommons-1589/headhunter-ai-job-search-agent",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "score": 190
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "score": 1672
       },
       {
-        "title": "New Inkling Interaction Model",
-        "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-        "score": 114
+        "title": "Getting Started with Open Models",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+        "score": 1191
+      },
+      {
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop",
+        "score": 359
       }
     ],
     "arxiv": [
       {
-        "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
-        "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, bu...",
-        "url": "http://arxiv.org/abs/2612.39769v1"
+        "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+        "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con...",
+        "url": "http://arxiv.org/abs/2612.41455v1"
       },
       {
-        "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
-        "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers ...",
-        "url": "http://arxiv.org/abs/2612.39768v1"
+        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled...",
+        "url": "http://arxiv.org/abs/2612.41454v1"
       },
       {
-        "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-        "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to ex...",
-        "url": "http://arxiv.org/abs/2612.39766v1"
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte...",
+        "url": "http://arxiv.org/abs/2612.41450v1"
       },
       {
-        "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-        "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables em...",
-        "url": "http://arxiv.org/abs/2612.39754v1"
+        "title": "Strongly Language-Centric Causal World Models",
+        "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ...",
+        "url": "http://arxiv.org/abs/2612.41447v1"
       },
       {
-        "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
-        "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial w...",
-        "url": "http://arxiv.org/abs/2612.39749v1"
+        "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+        "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks withi...",
+        "url": "http://arxiv.org/abs/2612.41437v1"
       }
     ],
     "devto": [
@@ -127,25 +132,25 @@
         "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
         "description": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
         "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-        "reactions": 62
-      },
-      {
-        "title": "Execution Is Cheap Now. Attention Isn't.",
-        "description": "I'm more productive with AI, but I'm noticing it also adds more context switching in my day....",
-        "url": "https://dev.to/dannwaneri/execution-is-cheap-now-attention-isnt-5dgl",
-        "reactions": 76
+        "reactions": 67
       },
       {
         "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
         "description": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
         "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
-        "reactions": 85
+        "reactions": 89
+      },
+      {
+        "title": "My account got suspended, because of my own tool 😢",
+        "description": "I wasn't serious yesterday. But it happened again today.  I had built a small VS Code extension...",
+        "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+        "reactions": 83
       },
       {
         "title": "Why AI Makes Solo Devs Faster but Teams Slower",
         "description": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most...",
         "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
-        "reactions": 86
+        "reactions": 88
       },
       {
         "title": "5 tools that helped me stop reaching for my phone between builds",
@@ -155,72 +160,72 @@
       }
     ]
   },
-  "trends": "Today's tech ecosystem highlights a strong shift toward edge-optimized local AI inference (such as deferred top-k verification running efficiently on consumer hardware), agentic fleet management and MCP integrations for automation, and structured domain-specific knowledge bases. Simultaneously, developer productivity discourse emphasizes that while execution is cheaper than ever due to AI, context switching and attention management are the primary bottlenecks, prompting a move away from static prompt configs toward dynamic, context-aware rule starter kits.",
+  "trends": "Today's tech ecosystem centers heavily on local, open-source AI infrastructure, autonomous workflow execution, and advanced developer tooling. Key highlights include the rise of markdown-first knowledge bases with Model Context Protocol (MCP) integrations, lightweight AI orchestration tools (like SuperAGI and Pipedream-MCP), and a growing emphasis on local execution and privacy (such as browser-based audio processing via ONNX and local computer-use agents). Additionally, the developer community is aggressively shifting away from static configuration files toward dynamic context starters, recursive self-improvement agent frameworks, and context-managed tools to boost solo developer velocity.",
   "ideas": [
     {
-      "title": "Local MCP-Powered Pipedream Workflow Bridge",
+      "title": "Local Markdown Knowledge Base with MCP & REST Server",
+      "difficulty": "Medium",
+      "estimated_hours": 12,
+      "description": "Build a lightweight, local knowledge base application that ingests markdown files, builds a local reference lite-graph of edges and specs, and exposes both a REST API and a Model Context Protocol (MCP) server so your local LLM or coding assistant can query your internal architecture instantly.",
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "NetworkX",
+        "Model Context Protocol (MCP)",
+        "Markdown Parsing"
+      ],
+      "source_inspiration": "pretrain-index",
+      "steps": [
+        "Task 1: Set up a FastAPI project that scans a local directory for markdown files and parses frontmatter and internal links.",
+        "Task 2: Build a graph engine using NetworkX to map relationships and bidirectional edges between different specification files.",
+        "Task 3: Implement an MCP server interface using python-mcp to expose graph-traversal tools directly to Claude Code or Cursor.",
+        "Task 4: Add a lightweight Scalar or Swagger documentation UI for manual REST verification of the knowledge base index."
+      ]
+    },
+    {
+      "title": "Autonomous Desktop Computer-Use Voice Agent",
+      "difficulty": "Hard",
+      "estimated_hours": 20,
+      "description": "Create an open-source, real-time desktop automation tool that combines live screen capture with voice commands, allowing users to execute multi-step desktop workflows safely using a bring-your-own local decision model.",
+      "tech_stack": [
+        "Python",
+        "OpenCV / PyAutoGUI",
+        "WebSockets",
+        "Whisper (Voice-to-Text)",
+        "Local LLM / VLM"
+      ],
+      "source_inspiration": "Versailles",
+      "steps": [
+        "Task 1: Build a screen-capture utility that grabs screenshots at a configurable frame rate or upon trigger events.",
+        "Task 2: Integrate a local speech-to-text pipeline (like Whisper) to capture real-time microphone voice commands.",
+        "Task 3: Create a decision loop engine that sends the current screen state and voice instruction to a vision-language model.",
+        "Task 4: Implement safety bounds and an emergency stop hotkey utilizing PyAutoGUI execution drivers before triggering mouse/keyboard actions."
+      ]
+    },
+    {
+      "title": "Context-Aware VS Code Snippet & Repo Scope Filter",
       "difficulty": "Medium",
       "estimated_hours": 8,
-      "description": "Build a custom Model Context Protocol (MCP) server that connects local AI coding assistants and terminals directly to Pipedream workflows on your local machine. This allows you to trigger automated webhooks, data pipelines, and third-party app integrations securely via local natural language prompts.",
+      "description": "Develop a lightweight VS Code extension that dynamically bundles and clips exact file scopes, git diffs, and relevant context into a clipboard payload, preventing your AI chatbot from receiving too much or too little context.",
       "tech_stack": [
-        "Node.js",
         "TypeScript",
-        "Model Context Protocol (MCP)",
-        "Pipedream API",
-        "Express"
+        "VS Code Extension API",
+        "Git CLI",
+        "Markdown"
       ],
-      "source_inspiration": "pipedream-mcp repository",
+      "source_inspiration": "ReptClip & Dev.to Productivity Articles",
       "steps": [
-        "Task 1: Initialize a TypeScript MCP server template using the official SDK and configure stdio transport.",
-        "Task 2: Implement authentication handlers and environment variables for secure Pipedream API token ingestion.",
-        "Task 3: Define custom MCP tools mapping to Pipedream workflow endpoints (triggering, event querying, and payload delivery).",
-        "Task 4: Integrate the local MCP server configuration into your local AI environment (e.g., Claude Code, Cursor, or Claude Desktop) and test end-to-end execution."
-      ]
-    },
-    {
-      "title": "Deferred Top-K Edge AI Testing Sandbox",
-      "difficulty": "Hard",
-      "estimated_hours": 12,
-      "description": "Create a lightweight local benchmarking playground that implements deferred verification top-k sampling for small open-weight LLMs (like Gemma 3 or Llama models) running on consumer hardware. Measure throughput gains versus standard full-scoring pipelines.",
-      "tech_stack": [
-        "Python",
-        "PyTorch",
-        "MLX / llama.cpp",
-        "FastAPI",
-        "Streamlit"
-      ],
-      "source_inspiration": "deferred-topk repository",
-      "steps": [
-        "Task 1: Set up a local model runner using MLX or llama.cpp for a small vision/language model on a consumer machine.",
-        "Task 2: Write a custom sampling function implementing deferred verification top-k to separate candidate generation from full scoring.",
-        "Task 3: Build a Streamlit UI to input test prompts, execute standard vs. deferred sampling side-by-side, and log throughput metrics.",
-        "Task 4: Benchmark token generation speeds across various prompt lengths and document performance improvements."
-      ]
-    },
-    {
-      "title": "Dynamic 'Synthetic Scars' Context & Makefile Generator",
-      "difficulty": "Easy",
-      "estimated_hours": 4,
-      "description": "Develop a CLI tool that replaces static, copy-pasted CLAUDE.md files with a dynamic 'sourdough starter kit' installer. The tool runs a quick onboarding interactive interview, analyzes your local codebase structure, and generates a tailored declarative Makefile DAG and context rules file optimized for multiple AI coding tools.",
-      "tech_stack": [
-        "Python",
-        "Click / Typer",
-        "Inquirer.py",
-        "Jinja2"
-      ],
-      "source_inspiration": "Dev.to article on Synthetic Scars Sourdough Starter Kit",
-      "steps": [
-        "Task 1: Design an interactive CLI questionnaire capturing project architecture, domain-specific pain points ('scars'), and build requirements.",
-        "Task 2: Create modular Jinja2 templates for declarative Makefiles and multi-tool AI configuration rules.",
-        "Task 3: Implement a file-writer engine that scaffolds the generated rules into the target repository root.",
-        "Task 4: Add support for updating context rules automatically based on recent git commit histories and project changes."
+        "Task 1: Initialize a TypeScript-based VS Code extension project with appropriate extension manifest permissions.",
+        "Task 2: Implement a command provider that reads open editor buffers, active selection ranges, and recent git status changes.",
+        "Task 3: Create an intelligent text summarizer/formatter that wraps the extracted context into a compressed, token-efficient markdown block.",
+        "Task 4: Bind the generated context packet directly to the system clipboard with a single keybinding for quick pasting into any AI assistant."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your current AI rule files and replace static global instructions with a modular, repo-specific starter setup to eliminate context bloat.",
-    "Action 2: Implement a strict 'no phone during builds' rule or use a focus utility to protect your attention span from the micro-interruptions of modern AI tooling.",
-    "Action 3: Group your AI coding tasks into dedicated batch sessions rather than scattering prompts throughout the day to reduce context-switching fatigue.",
-    "Action 4: Experiment with running a small local model or custom MCP tool integration to reduce reliance on external cloud APIs for trivial automation tasks."
+    "Action 1: Audit your static configuration files (like CLAUDE.md) and replace bloated instructions with modular, dynamic context management tools.",
+    "Action 2: Set up a distraction blocker or short task routine to handle waiting intervals during long builds instead of reaching for your phone.",
+    "Action 3: Explore running a local open-source model (via Ollama or Llama.cpp) for everyday coding queries to protect your data privacy.",
+    "Action 4: Connect one of your frequent automation workflows to an MCP-enabled tool to streamline multi-app integrations."
   ]
 }
