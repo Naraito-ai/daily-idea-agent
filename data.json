@@ -1,103 +1,103 @@
 {
-  "last_updated": "2026-12-25 12:46:21",
+  "last_updated": "2026-12-26 12:02:58",
   "scraped_sources": {
     "github": [
-      {
-        "name": "pretrain-index",
-        "owner": "Sudhendra",
-        "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
-        "stars": 1804,
-        "url": "https://github.com/Sudhendra/pretrain-index",
-        "category": "AI / ML"
-      },
       {
         "name": "microgpt-blood",
         "owner": "vixhal-baraiya",
         "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
-        "stars": 84,
+        "stars": 114,
         "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+        "category": "AI / ML"
+      },
+      {
+        "name": "grounding-necessity",
+        "owner": "nrdxp",
+        "description": "Information Bounds on Closed Computation and the Conditions for Defeasible Alignment",
+        "stars": 67,
+        "url": "https://github.com/nrdxp/grounding-necessity",
         "category": "AI / ML"
       },
       {
         "name": "MIT-No-Proprietary-AI",
         "owner": "CodingLikeCoking",
         "description": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop’s MITNC-1.0.",
-        "stars": 25,
+        "stars": 39,
         "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
-        "category": "AI / ML"
-      },
-      {
-        "name": "phantom",
-        "owner": "Tech-Side-Quest",
-        "description": "Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.",
-        "stars": 20,
-        "url": "https://github.com/Tech-Side-Quest/phantom",
         "category": "AI / ML"
       },
       {
         "name": "audiux",
         "owner": "BoboiAzumi",
         "description": "Aplikasi web untuk memisahkan trek vokal dan musik dari file audio secara langsung di browser menggunakan HTDemucs dan ONNX Runtime Web tanpa mengirim file ke server.",
-        "stars": 13,
+        "stars": 22,
         "url": "https://github.com/BoboiAzumi/audiux",
         "category": "AI / ML"
       },
       {
-        "name": "pipedream-mcp",
-        "owner": "diasartem381",
-        "description": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests.",
-        "stars": 263,
-        "url": "https://github.com/diasartem381/pipedream-mcp",
+        "name": "phantom",
+        "owner": "Tech-Side-Quest",
+        "description": "Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.",
+        "stars": 22,
+        "url": "https://github.com/Tech-Side-Quest/phantom",
+        "category": "AI / ML"
+      },
+      {
+        "name": "blood-browser",
+        "owner": "context-dot-dev",
+        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+        "stars": 1140,
+        "url": "https://github.com/context-dot-dev/blood-browser",
         "category": "Automation / Productivity"
       },
       {
         "name": "superagi",
         "owner": "oldfast1998",
         "description": "Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.",
-        "stars": 259,
+        "stars": 333,
         "url": "https://github.com/oldfast1998/superagi",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "pipedream-mcp",
+        "owner": "diasartem381",
+        "description": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests.",
+        "stars": 325,
+        "url": "https://github.com/diasartem381/pipedream-mcp",
         "category": "Automation / Productivity"
       },
       {
         "name": "ai-character",
         "owner": "hawerjamon",
         "description": "Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with the AI Character CLI. Try the live card preview, validator and JSON export.",
-        "stars": 176,
+        "stars": 274,
         "url": "https://github.com/hawerjamon/ai-character",
         "category": "Automation / Productivity"
       },
       {
-        "name": "Versailles",
-        "owner": "graseeel",
-        "description": "Open-source real-time computer-use agent for the desktop: voice + live screen, bring-your-own decision and text models.",
-        "stars": 116,
-        "url": "https://github.com/graseeel/Versailles",
-        "category": "Automation / Productivity"
-      },
-      {
-        "name": "headhunter-ai-job-search-agent",
-        "owner": "sommons-1589",
-        "description": "HeadHunter AI Job Search Agent automates resume matching, vacancy discovery, and custom cover letter submissions across job platforms. Job seekers use it to filter relevant roles, streamline applications, and track hiring pipeline updates through an AI-powered assistant.",
-        "stars": 107,
-        "url": "https://github.com/sommons-1589/headhunter-ai-job-search-agent",
+        "name": "image-generation",
+        "owner": "zaserbinomk",
+        "description": "Pick a diffusion stack, tune steps/CFG/seed presets and export a reproducible image generation params card with the Image Generation CLI — live parameter lab.",
+        "stars": 164,
+        "url": "https://github.com/zaserbinomk/image-generation",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "Open-source AI backers are organizing for a Washington fight",
-        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-        "score": 1672
+        "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "score": 80
       },
       {
-        "title": "Getting Started with Open Models",
-        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-        "score": 1191
+        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+        "score": 189
       },
       {
-        "title": "A full 0-click AirDrop chain from a TLS bug",
-        "url": "https://calif.io/research/airdrop",
-        "score": 359
+        "title": "The Grug Brained Developer (2022)",
+        "url": "https://grugbrain.dev/",
+        "score": 677
       }
     ],
     "arxiv": [
@@ -142,90 +142,91 @@
       },
       {
         "title": "My account got suspended, because of my own tool 😢",
-        "description": "I wasn't serious yesterday. But it happened again today.  I had built a small VS Code extension...",
+        "description": "I wasn't serious yesterday. But it happened again today. 🤯  I had built a small VS Code extension...",
         "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
-        "reactions": 83
+        "reactions": 93
       },
       {
         "title": "Why AI Makes Solo Devs Faster but Teams Slower",
         "description": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most...",
         "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
-        "reactions": 88
+        "reactions": 93
       },
       {
         "title": "5 tools that helped me stop reaching for my phone between builds",
         "description": "You know the moment. You hit run, the build takes 40 seconds, and your hand is already on your phone....",
         "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
-        "reactions": 34
+        "reactions": 35
       }
     ]
   },
-  "trends": "Today's tech ecosystem centers heavily on local, open-source AI infrastructure, autonomous workflow execution, and advanced developer tooling. Key highlights include the rise of markdown-first knowledge bases with Model Context Protocol (MCP) integrations, lightweight AI orchestration tools (like SuperAGI and Pipedream-MCP), and a growing emphasis on local execution and privacy (such as browser-based audio processing via ONNX and local computer-use agents). Additionally, the developer community is aggressively shifting away from static configuration files toward dynamic context starters, recursive self-improvement agent frameworks, and context-managed tools to boost solo developer velocity.",
+  "trends": "Today's technology ecosystem is heavily focused on edge-native and dependency-free AI implementations, autonomous workflow orchestration via MCP (Model Context Protocol), local browser and audio manipulation tools, and evolving developer practices around managing AI context (such as custom rules and repository state vs. static configurations). Concurrently, academic research pushes the boundaries of World Action Models (WAMs), recursive self-improvement in agent harnesses, and causal world representations.",
   "ideas": [
     {
-      "title": "Local Markdown Knowledge Base with MCP & REST Server",
+      "title": "Local Browser-Powered MCP Workflow Automator",
       "difficulty": "Medium",
       "estimated_hours": 12,
-      "description": "Build a lightweight, local knowledge base application that ingests markdown files, builds a local reference lite-graph of edges and specs, and exposes both a REST API and a Model Context Protocol (MCP) server so your local LLM or coding assistant can query your internal architecture instantly.",
+      "description": "Build an automation tool that combines a lightweight local browser engine (inspired by blood-browser) with an MCP server interface (inspired by pipedream-mcp). This tool enables LLM assistants to natively control a headless environment, take screenshots, parse markdown, and trigger local web workflows completely on-device without leaking sensitive enterprise data to third-party servers.",
       "tech_stack": [
-        "Python",
-        "FastAPI",
-        "NetworkX",
-        "Model Context Protocol (MCP)",
-        "Markdown Parsing"
-      ],
-      "source_inspiration": "pretrain-index",
-      "steps": [
-        "Task 1: Set up a FastAPI project that scans a local directory for markdown files and parses frontmatter and internal links.",
-        "Task 2: Build a graph engine using NetworkX to map relationships and bidirectional edges between different specification files.",
-        "Task 3: Implement an MCP server interface using python-mcp to expose graph-traversal tools directly to Claude Code or Cursor.",
-        "Task 4: Add a lightweight Scalar or Swagger documentation UI for manual REST verification of the knowledge base index."
-      ]
-    },
-    {
-      "title": "Autonomous Desktop Computer-Use Voice Agent",
-      "difficulty": "Hard",
-      "estimated_hours": 20,
-      "description": "Create an open-source, real-time desktop automation tool that combines live screen capture with voice commands, allowing users to execute multi-step desktop workflows safely using a bring-your-own local decision model.",
-      "tech_stack": [
-        "Python",
-        "OpenCV / PyAutoGUI",
-        "WebSockets",
-        "Whisper (Voice-to-Text)",
-        "Local LLM / VLM"
-      ],
-      "source_inspiration": "Versailles",
-      "steps": [
-        "Task 1: Build a screen-capture utility that grabs screenshots at a configurable frame rate or upon trigger events.",
-        "Task 2: Integrate a local speech-to-text pipeline (like Whisper) to capture real-time microphone voice commands.",
-        "Task 3: Create a decision loop engine that sends the current screen state and voice instruction to a vision-language model.",
-        "Task 4: Implement safety bounds and an emergency stop hotkey utilizing PyAutoGUI execution drivers before triggering mouse/keyboard actions."
-      ]
-    },
-    {
-      "title": "Context-Aware VS Code Snippet & Repo Scope Filter",
-      "difficulty": "Medium",
-      "estimated_hours": 8,
-      "description": "Develop a lightweight VS Code extension that dynamically bundles and clips exact file scopes, git diffs, and relevant context into a clipboard payload, preventing your AI chatbot from receiving too much or too little context.",
-      "tech_stack": [
+        "Node.js",
         "TypeScript",
-        "VS Code Extension API",
-        "Git CLI",
-        "Markdown"
+        "Model Context Protocol (MCP)",
+        "Puppeteer / Playwright",
+        "WebAssembly"
       ],
-      "source_inspiration": "ReptClip & Dev.to Productivity Articles",
+      "source_inspiration": "blood-browser and pipedream-mcp",
       "steps": [
-        "Task 1: Initialize a TypeScript-based VS Code extension project with appropriate extension manifest permissions.",
-        "Task 2: Implement a command provider that reads open editor buffers, active selection ranges, and recent git status changes.",
-        "Task 3: Create an intelligent text summarizer/formatter that wraps the extracted context into a compressed, token-efficient markdown block.",
-        "Task 4: Bind the generated context packet directly to the system clipboard with a single keybinding for quick pasting into any AI assistant."
+        "Task 1: Scaffold an MCP server project in TypeScript supporting standard stdio transport protocols.",
+        "Task 2: Integrate a headless browser automation controller (or compile a lightweight local wrapper) capable of dumping page content to Markdown and taking viewport screenshots.",
+        "Task 3: Implement custom MCP tools exposed to your AI coding assistant for automated UI smoke testing and web-scraping pipelines.",
+        "Task 4: Test end-to-end integration by instructing your LLM client to navigate a local web app, verify DOM elements, and return structured extraction reports."
+      ]
+    },
+    {
+      "title": "Browser-Based Vocal/Audio Isolation Web App",
+      "difficulty": "Easy",
+      "estimated_hours": 6,
+      "description": "Create a client-side web application that uses ONNX Runtime Web and HTDemucs to separate vocal tracks from instrumental music entirely in the browser. Users can drag and drop audio files, run local model inference without a backend server, and download isolated stems directly.",
+      "tech_stack": [
+        "React",
+        "Vite",
+        "ONNX Runtime Web",
+        "HTDemucs (WebAssembly/ONNX)",
+        "Web Audio API"
+      ],
+      "source_inspiration": "audiux",
+      "steps": [
+        "Task 1: Initialize a Vite-powered React frontend project with styling support for file dropzones and audio players.",
+        "Task 2: Fetch and configure the ONNX Runtime Web dependency along with the quantized HTDemucs model weights optimized for browser execution.",
+        "Task 3: Implement a web worker to process audio buffer chunks asynchronously via ONNX inference without blocking the main UI thread.",
+        "Task 4: Build UI controls for real-time stem previewing (vocals vs. background music) and export functionality for the processed audio files."
+      ]
+    },
+    {
+      "title": "Context-Aware Dynamic AI Rules & Scars Generator CLI",
+      "difficulty": "Easy",
+      "estimated_hours": 4,
+      "description": "Develop a CLI tool that automates the creation of dynamic project guidelines and onboarding scripts for AI coding agents (such as Claude Code, Cursor, and Gemini CLI). Instead of a static CLAUDE.md file that rots, this tool conducts an interactive onboarding interview, scans repository architecture, and generates a structured Makefile DAG alongside domain-specific error 'scars' to keep coding assistants sharply aligned.",
+      "tech_stack": [
+        "Python",
+        "Click / Typer",
+        "Markdown",
+        "Makefile",
+        "Git CLI"
+      ],
+      "source_inspiration": "Synthetic Scars Sourdough Starter Kit & ai-character CLI",
+      "steps": [
+        "Task 1: Scaffold a Python CLI application using Typer or Click to handle terminal inputs and flags.",
+        "Task 2: Implement a repository scanner that detects project languages, package managers, testing frameworks, and recent git commit friction points.",
+        "Task 3: Create an interactive configuration interview wizard that queries developers on architectural boundaries, coding styles, and common pitfalls.",
+        "Task 4: Write template generators that output a dynamic Makefile DAG and an updated rule configuration file optimized for modern AI coding assistants."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your static configuration files (like CLAUDE.md) and replace bloated instructions with modular, dynamic context management tools.",
-    "Action 2: Set up a distraction blocker or short task routine to handle waiting intervals during long builds instead of reaching for your phone.",
-    "Action 3: Explore running a local open-source model (via Ollama or Llama.cpp) for everyday coding queries to protect your data privacy.",
-    "Action 4: Connect one of your frequent automation workflows to an MCP-enabled tool to streamline multi-app integrations."
+    "Action 1: Audit your static AI instruction files (like CLAUDE.md) and replace them with dynamic, project-aware onboarding scripts or makefile targets to prevent configuration rot.",
+    "Action 2: Introduce a strict habit of stepping away from your desk or stretching during long build/compile cycles instead of immediately reaching for your phone.",
+    "Action 3: Experiment with local-first AI tooling by running at least one model or browser automation workflow entirely on your local machine to protect sensitive local data.",
+    "Action 4: Isolate your AI coding tasks into concise prompt contexts using modular context clips or extension tools to prevent context-window bloat and hallucinations."
   ]
 }
