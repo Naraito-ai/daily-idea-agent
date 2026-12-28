@@ -1,60 +1,68 @@
 {
-  "last_updated": "2026-12-27 12:16:17",
+  "last_updated": "2026-12-28 14:59:48",
   "scraped_sources": {
     "github": [
+      {
+        "name": "konyok",
+        "owner": "oy-ai",
+        "description": "Local LLM inference engine in Rust for Macs with Apple silicon. More than 2x llama.cpp at 64 parallel requests. OpenAI-compatible server, GGUF, continuous batching, MTP.",
+        "stars": 590,
+        "url": "https://github.com/oy-ai/konyok",
+        "category": "AI / ML"
+      },
       {
         "name": "microgpt-blood",
         "owner": "vixhal-baraiya",
         "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
-        "stars": 127,
+        "stars": 136,
         "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+        "category": "AI / ML"
+      },
+      {
+        "name": "PRoX-AI",
+        "owner": "PRoX2011",
+        "description": "Training and inference codebase for small LLMs trained from scratch",
+        "stars": 93,
+        "url": "https://github.com/PRoX2011/PRoX-AI",
         "category": "AI / ML"
       },
       {
         "name": "grounding-necessity",
         "owner": "nrdxp",
         "description": "Information Bounds on Closed Computation and the Conditions for Defeasible Alignment",
-        "stars": 71,
+        "stars": 73,
         "url": "https://github.com/nrdxp/grounding-necessity",
-        "category": "AI / ML"
-      },
-      {
-        "name": "MIT-No-Proprietary-AI",
-        "owner": "CodingLikeCoking",
-        "description": "MIT + NO PROPRIETARY AI License (MIT-NPAI-1.0). MIT-style terms that exclude Claude and the development of other closed-weight AI models. An independent adaptation of The Shop’s MITNC-1.0.",
-        "stars": 46,
-        "url": "https://github.com/CodingLikeCoking/MIT-No-Proprietary-AI",
         "category": "AI / ML"
       },
       {
         "name": "phantom",
         "owner": "Tech-Side-Quest",
         "description": "Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.",
-        "stars": 25,
+        "stars": 26,
         "url": "https://github.com/Tech-Side-Quest/phantom",
-        "category": "AI / ML"
-      },
-      {
-        "name": "marrow",
-        "owner": "codepawl",
-        "description": "ML training and inference framework in Blood",
-        "stars": 14,
-        "url": "https://github.com/codepawl/marrow",
         "category": "AI / ML"
       },
       {
         "name": "blood-browser",
         "owner": "context-dot-dev",
         "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "stars": 2689,
+        "stars": 3943,
         "url": "https://github.com/context-dot-dev/blood-browser",
+        "category": "Automation / Productivity"
+      },
+      {
+        "name": "bungee",
+        "owner": "sherwinvishesh",
+        "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+        "stars": 571,
+        "url": "https://github.com/sherwinvishesh/bungee",
         "category": "Automation / Productivity"
       },
       {
         "name": "pipedream-mcp",
         "owner": "diasartem381",
         "description": "Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports workflow triggering, app integrations and event sources, plus custom HTTP requests.",
-        "stars": 434,
+        "stars": 454,
         "url": "https://github.com/diasartem381/pipedream-mcp",
         "category": "Automation / Productivity"
       },
@@ -62,7 +70,7 @@
         "name": "superagi",
         "owner": "oldfast1998",
         "description": "Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.",
-        "stars": 434,
+        "stars": 453,
         "url": "https://github.com/oldfast1998/superagi",
         "category": "Automation / Productivity"
       },
@@ -73,31 +81,13 @@
         "stars": 286,
         "url": "https://github.com/shoulburn-jpg/illegal-soccer-script",
         "category": "Automation / Productivity"
-      },
-      {
-        "name": "dress-to-impress-script",
-        "owner": "tazobettas",
-        "description": "Auto-farm rewards, mark Style Showdown rivals with ESP, and automate vote prompts.",
-        "stars": 285,
-        "url": "https://github.com/tazobettas/dress-to-impress-script",
-        "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "score": 1070
-      },
-      {
-        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-        "url": "https://www.nippon.com/en/articles/-/58275",
-        "score": 140
-      },
-      {
-        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "score": 64
+        "title": "SomebodyGPT – Humans Replace AI",
+        "url": "https://somebodygpt.com/",
+        "score": 147
       }
     ],
     "arxiv": [
@@ -129,101 +119,102 @@
     ],
     "devto": [
       {
-        "title": "I got tired of my AI chatbot either knowing too much or too little about my project",
-        "description": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
-        "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
-        "reactions": 90
-      },
-      {
-        "title": "My account got suspended, because of my own tool 😢",
-        "description": "I wasn't serious yesterday. But it happened again today. 🤯  I had built a small VS Code extension...",
-        "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
-        "reactions": 99
-      },
-      {
         "title": "Why AI Makes Solo Devs Faster but Teams Slower",
         "description": "If you build alone, AI has probably changed your life. You describe a feature, an agent writes most...",
         "url": "https://dev.to/therealmrmumba/why-ai-makes-solo-devs-faster-but-teams-slower-17e7",
-        "reactions": 95
+        "reactions": 96
       },
       {
-        "title": "ReptClip got a browser extension. No more Ctrl+C & Ctrl+V. 🦎",
-        "description": "So quick context if you've never heard of ReptClip: it's a VS Code extension I've been building that...",
-        "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
-        "reactions": 67
+        "title": "The Underrated Luxury of Having Time to Think.",
+        "description": "Hi, I'm Adam.  For the better part of six years, I've worked in startup environments where moving...",
+        "url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
+        "reactions": 40
       },
       {
         "title": "5 ways to practice a tech talk (or your next standup) before it counts",
         "description": "Most developers can explain their code perfectly well to the person sitting next to them. Put the...",
         "url": "https://dev.to/james_anderson_h/5-ways-to-practice-a-tech-talk-or-your-next-standup-before-it-counts-2l64",
         "reactions": 47
+      },
+      {
+        "title": "i Was Learning Programming Wrong for 4 Years",
+        "description": "A few days back, while learning networking, I had a very basic doubt.  If DNS already gave me the IP...",
+        "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
+        "reactions": 29
+      },
+      {
+        "title": "My account got suspended, because of my own tool 😢",
+        "description": "I wasn't serious yesterday. But it happened again today. 🤯  I had built a small VS Code extension...",
+        "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+        "reactions": 100
       }
     ]
   },
-  "trends": "Today's technical landscape reflects a major convergence between local, lightweight open models (running on standard hardware with an 11-month lag behind frontier models) and advanced workflow automation using tool-use platforms and Model Context Protocols (MCP). There is also a strong emphasis on autonomous agent safety, context-aware coding extensions, and world models for environment interaction.",
+  "trends": "Today's technical landscape is heavily driven by localized, high-performance AI inference engines (such as Rust-based engines for Apple Silicon), multi-modal desktop and browser agents that capture workflows, and the integration of Model Context Protocol (MCP). Concurrently, academic research focuses on world models (WAMs) and recursive self-improvement for AI harnesses, while productivity discussions emphasize the friction AI introduces in team settings versus solo acceleration.",
   "ideas": [
     {
-      "title": "Local Headless MCP Browser Agent",
-      "difficulty": "Medium",
-      "estimated_hours": 6,
-      "description": "Build an integrated local web automation tool combining a headless browser script capability (inspired by lightweight automation projects like blood-browser) with a Model Context Protocol (MCP) server. This allows local AI assistants to navigate, scrape, take screenshots, and interact with web pages securely without relying on third-party cloud services.",
+      "title": "Local Apple Silicon Rewind Agent",
+      "difficulty": "Hard",
+      "estimated_hours": 16,
+      "description": "Build an open-source desktop utility that continuously monitors active screen context, indexes actions locally using a high-performance Rust inference engine, and lets users 'rewind' workflows or ask natural language questions about past UI states entirely offline.",
       "tech_stack": [
-        "Node.js",
-        "TypeScript",
-        "Playwright",
-        "MCP SDK"
+        "Rust",
+        "Swift",
+        "Konyok/llama.cpp",
+        "SQLite",
+        "OpenAI-Compatible Local API"
       ],
-      "source_inspiration": "blood-browser and pipedream-mcp",
+      "source_inspiration": "konyok & bungee",
       "steps": [
-        "Task 1: Set up a baseline MCP server framework using TypeScript and the official Model Context Protocol SDK.",
-        "Task 2: Integrate a headless browser automation engine (e.g., Playwright) to handle page navigation, HTML extraction, and screenshot generation.",
-        "Task 3: Expose browser capabilities as standard MCP tools so local LLM clients can invoke actions like click, type, and scrape dynamically.",
-        "Task 4: Write end-to-end integration tests ensuring secure execution and error handling within local environments."
+        "Task 1: Build a lightweight Swift/macOS helper to capture periodic low-res screenshots and accessibility tree metadata.",
+        "Task 2: Interface with the Rust-based local inference engine for high-throughput embedding generation and text summarization.",
+        "Task 3: Create a local SQLite vector store to map temporal screen states to indexed semantic actions.",
+        "Task 4: Implement a timeline UI with a rewind scrubber and a local chat interface to query workspace history."
       ]
     },
     {
-      "title": "Context-Scoped Code Assistant Extension",
+      "title": "MCP-Powered Workflow Bridge for Pipedream",
       "difficulty": "Medium",
       "estimated_hours": 8,
-      "description": "Develop a lightweight VS Code extension that dynamically bundles and clips relevant workspace context (avoiding context bloat or under-contextualization) to feed directly into a local or remote LLM chat interface, eliminating manual copy-pasting.",
+      "description": "Develop a lightweight Model Context Protocol (MCP) server that exposes local or custom cloud workflow engines, allowing AI coding assistants to seamlessly spin up, test, and trigger automation workflows via natural language prompts.",
       "tech_stack": [
         "TypeScript",
-        "VS Code Extension API",
-        "Webview UI",
-        "OpenAI/Local LLM API"
+        "Node.js",
+        "Model Context Protocol (MCP)",
+        "Pipedream API"
       ],
-      "source_inspiration": "ReptClip VS Code extension dev.to posts",
+      "source_inspiration": "pipedream-mcp & superagi",
       "steps": [
-        "Task 1: Initialize the VS Code extension structure and define command palette triggers for selective file/code clipping.",
-        "Task 2: Build a state manager to track open editors, active selections, and git diff states to construct concise context payloads.",
-        "Task 3: Design a sidebar Webview UI to display the clipped context items and interact with the configured LLM backend.",
-        "Task 4: Publish the extension locally and test its token-saving efficiency against standard full-repo prompting."
+        "Task 1: Set up a base MCP server skeleton using Node.js and TypeScript handling standard stdio transport.",
+        "Task 2: Define MCP tools and resources corresponding to Pipedream workspace triggers, user endpoints, and event sources.",
+        "Task 3: Integrate error-handling and secure credential management using local environment files.",
+        "Task 4: Test end-to-end integration by prompting an AI assistant to fetch live event sources and trigger an automated task."
       ]
     },
     {
-      "title": "Autonomous Workflow Orchestration Hub with SuperAGI",
-      "difficulty": "Hard",
-      "estimated_hours": 10,
-      "description": "Create an automated multi-agent workflow wrapper using SuperAGI principles that hooks into development task management systems (like GitHub Issues or Jira) to automatically triage, write patches for simple bugs, and run test suites autonomously.",
+      "title": "Atomic Single-File Browser & Scraping Headless Utility",
+      "difficulty": "Medium",
+      "estimated_hours": 6,
+      "description": "Create a dependency-free, single-file headless automation tool capable of rendering HTML, taking screenshots, and outputting clean Markdown suitable for direct consumption by local LLMs, bypassing heavy traditional browser automation suites.",
       "tech_stack": [
         "Python",
-        "FastAPI",
-        "LangChain/LlamaIndex",
-        "Docker"
+        "Playwright",
+        "BeautifulSoup",
+        "Markdownify"
       ],
-      "source_inspiration": "superagi and RSIBench (Recursive Self-Improvement benchmarks)",
+      "source_inspiration": "blood-browser",
       "steps": [
-        "Task 1: Set up a FastAPI backend that receives webhook events from code repository platforms (e.g., new issue or pull request comments).",
-        "Task 2: Build an autonomous agent execution loop using modular tools for file editing, test execution, and git committing.",
-        "Task 3: Implement a sandboxed execution environment using Docker containers to securely run agent-generated code changes.",
-        "Task 4: Add a human-in-the-loop review gate that requires explicit developer sign-off before applying patches to main repositories."
+        "Task 1: Structure a single script that initializes a headless browser session with minimal footprint options.",
+        "Task 2: Implement page navigation, screenshot capturing, and dynamic DOM parsing logic.",
+        "Task 3: Add a text transformation pipeline to convert raw DOM structures into clean, token-efficient Markdown.",
+        "Task 4: Expose a simple CLI flag to dump the markdown directly to stdout for pipeline piping."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your current AI prompting setup and restrict token scopes to prevent passing unnecessary full-file contents into your LLM chat windows.",
-    "Action 2: Experiment with running an open-weight laptop-sized frontier model locally to benchmark speed and utility against cloud solutions.",
-    "Action 3: Practice your upcoming tech talk or sprint review using a recorded mock session or text-to-speech feedback loop before presenting.",
-    "Action 4: Set up a personal automation script or MCP server to handle repetitive file conversion or local scraping tasks instead of manual execution."
+    "Action 1: Schedule dedicated, uninterrupted blocks of 'thinking time' separate from AI code-generation sessions to avoid team friction and communication lag.",
+    "Action 2: Practice explaining upcoming technical decisions or standup points out loud to minimize cognitive load when presenting to teams.",
+    "Action 3: Audit custom local developer tools and VS Code extensions to ensure they won't trigger rate-limits, suspensions, or infinite loops.",
+    "Action 4: Experiment with local LLM runtimes on Apple Silicon to shift privacy-sensitive automation tasks completely off cloud endpoints."
   ]
 }
