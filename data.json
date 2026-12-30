@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-29 14:08:47",
+  "last_updated": "2026-12-30 13:18:48",
   "scraped_sources": {
     "github": [
       {
         "name": "PRoX-AI",
         "owner": "PRoX2011",
         "description": "Training and inference codebase for small LLMs trained from scratch",
-        "stars": 141,
+        "stars": 177,
         "url": "https://github.com/PRoX2011/PRoX-AI",
         "category": "AI / ML"
       },
@@ -14,7 +14,7 @@
         "name": "microgpt-blood",
         "owner": "vixhal-baraiya",
         "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
-        "stars": 139,
+        "stars": 143,
         "url": "https://github.com/vixhal-baraiya/microgpt-blood",
         "category": "AI / ML"
       },
@@ -22,40 +22,32 @@
         "name": "grounding-necessity",
         "owner": "nrdxp",
         "description": "Information Bounds on Closed Computation and the Conditions for Defeasible Alignment",
-        "stars": 73,
+        "stars": 77,
         "url": "https://github.com/nrdxp/grounding-necessity",
         "category": "AI / ML"
       },
       {
-        "name": "LibRSI",
-        "owner": "RL-MIND",
-        "description": "An open-source framework for fair comparison of recursive self-improvement (RSI) methods in AI agents, using the same driving model, task splits, and validation rule within each comparison.",
-        "stars": 32,
-        "url": "https://github.com/RL-MIND/LibRSI",
+        "name": "spillover",
+        "owner": "iGerman00",
+        "description": "Splits songs into vocals, drums, bass and the rest with Stem Fission. For Windows, macOS and Linux.",
+        "stars": 58,
+        "url": "https://github.com/iGerman00/spillover",
         "category": "AI / ML"
       },
       {
-        "name": "phantom",
-        "owner": "Tech-Side-Quest",
-        "description": "Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.",
-        "stars": 26,
-        "url": "https://github.com/Tech-Side-Quest/phantom",
+        "name": "StockModelMatch",
+        "owner": "T0705-314",
+        "description": "新能源股票选模研究｜基于 R 的买入信号分类与模型推荐。比较随机森林、XGBoost 和逻辑回归，提供 55 只股票的逐股评估、时间验证与交互报告。",
+        "stars": 56,
+        "url": "https://github.com/T0705-314/StockModelMatch",
         "category": "AI / ML"
       },
       {
         "name": "blood-browser",
         "owner": "context-dot-dev",
         "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "stars": 4659,
+        "stars": 5249,
         "url": "https://github.com/context-dot-dev/blood-browser",
-        "category": "Automation / Productivity"
-      },
-      {
-        "name": "bungee",
-        "owner": "sherwinvishesh",
-        "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-        "stars": 699,
-        "url": "https://github.com/sherwinvishesh/bungee",
         "category": "Automation / Productivity"
       },
       {
@@ -75,6 +67,14 @@
         "category": "Automation / Productivity"
       },
       {
+        "name": "anime-crusaders-x-script",
+        "owner": "natenoftell660-coder",
+        "description": "Place units, upgrade damage dealers, reveal item and boss markers in Anime Crusaders X Script.",
+        "stars": 284,
+        "url": "https://github.com/natenoftell660-coder/anime-crusaders-x-script",
+        "category": "Automation / Productivity"
+      },
+      {
         "name": "roburbia-script",
         "owner": "promise55-sys",
         "description": "Roburbia Script applies configured parameters logs Windows results.",
@@ -83,61 +83,52 @@
         "category": "Automation / Productivity"
       }
     ],
-    "hacker_news": [
-      {
-        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-        "score": 280
-      },
-      {
-        "title": "OpenRouter for Uncensored Models",
-        "url": "https://openuncensored.com",
-        "score": 500
-      },
-      {
-        "title": "What will enter the public domain in 2027?",
-        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-        "score": 526
-      },
-      {
-        "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-        "url": "https://github.com/constantterm/gln/tree/main",
-        "score": 7
-      }
-    ],
+    "hacker_news": [],
     "arxiv": [
       {
-        "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-        "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of un...",
-        "url": "http://arxiv.org/abs/2612.45391v1"
+        "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+        "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi...",
+        "url": "http://arxiv.org/abs/2612.47187v1"
       },
       {
-        "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-        "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies th...",
-        "url": "http://arxiv.org/abs/2612.45387v1"
+        "title": "Toner: Improving Muon and AdamW with Input Geometry",
+        "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not e...",
+        "url": "http://arxiv.org/abs/2612.47176v1"
       },
       {
-        "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
-        "summary": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical ad...",
-        "url": "http://arxiv.org/abs/2612.45385v1"
+        "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+        "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of t...",
+        "url": "http://arxiv.org/abs/2612.47173v1"
       },
       {
-        "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
-        "summary": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accept...",
-        "url": "http://arxiv.org/abs/2612.45380v1"
+        "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+        "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e...",
+        "url": "http://arxiv.org/abs/2612.47170v1"
       },
       {
-        "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-        "summary": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a se...",
-        "url": "http://arxiv.org/abs/2612.45376v1"
+        "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+        "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrain...",
+        "url": "http://arxiv.org/abs/2612.47169v1"
       }
     ],
     "devto": [
       {
+        "title": "CI/CD is underrated",
+        "description": "Every CI/CD pipeline runs. Few are really optimized.  15-minute workflows that could take 3, runners...",
+        "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
+        "reactions": 35
+      },
+      {
         "title": "The Underrated Luxury of Having Time to Think.",
         "description": "Hi, I'm Adam.  For the better part of six years, I've worked in startup environments where moving...",
         "url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
-        "reactions": 43
+        "reactions": 48
+      },
+      {
+        "title": "My account got suspended, because of my own tool 😢",
+        "description": "I wasn't serious yesterday. But it happened again today. 🤯  I had built a small VS Code extension...",
+        "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
+        "reactions": 104
       },
       {
         "title": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
@@ -150,88 +141,73 @@
         "description": "A few days back, while learning networking, I had a very basic doubt.  If DNS already gave me the IP...",
         "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
         "reactions": 30
-      },
-      {
-        "title": "AI Dev: Specs Don't Work",
-        "description": "TL;DR — My agents inhabit a fairly structured development process. I mostly interact with its...",
-        "url": "https://dev.to/maximsaplin/ai-dev-specs-dont-work-4n5d",
-        "reactions": 30
-      },
-      {
-        "title": "My account got suspended, because of my own tool 😢",
-        "description": "I wasn't serious yesterday. But it happened again today. 🤯  I had built a small VS Code extension...",
-        "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
-        "reactions": 101
       }
     ]
   },
-  "trends": "Today's technology ecosystem is heavily focused on autonomous desktop automation, recursive self-improvement frameworks for AI agents, and resource-efficient local training (such as ultra-lean/dependency-free implementations and CPU-backed lexical adaptation). Developers are moving away from traditional stateless prompt engineering towards stateful context structures (like reusable SKILL.md documentation workflows), rewindable desktop agents, and audio-visual context filtering.",
+  "trends": "Today's tech ecosystem shows a powerful convergence of atomic, lightweight AI implementations from scratch, domain-specific script automations, optimization of transformer inputs and training dynamics, and a strong focus on developer workflow efficiency, pipeline optimization, and reusable AI context configurations.",
   "ideas": [
     {
-      "title": "Rewindable Desktop Workflow & Agent Replayer",
-      "difficulty": "Hard",
-      "estimated_hours": 16,
-      "description": "Build an open-source utility that records desktop user interactions across your software development toolchain, allowing you to 'rewind' and replay complex multi-app routines or let a local agent replicate the successful trace.",
+      "title": "Atomic Headless Browser MCP Server",
+      "difficulty": "Medium",
+      "estimated_hours": 6,
+      "description": "Build a lightweight, zero-heavy-dependency headless browser service exposed via the Model Context Protocol (MCP) that can parse HTML, generate markdown, take screenshots, and execute automation routines in a single streamlined codebase inspired by atomic runtime implementations.",
       "tech_stack": [
-        "Python",
-        "OpenCV",
-        "PyAutoGUI",
-        "SQLite",
-        "Local LLM / Vision Models"
+        "Node.js",
+        "TypeScript",
+        "Puppeteer / Playwright",
+        "MCP Protocol"
       ],
-      "source_inspiration": "bungee (open-source desktop agent you can rewind)",
+      "source_inspiration": "blood-browser",
       "steps": [
-        "Task 1: Set up a background screen capture worker that logs compressed video frames alongside mouse/keyboard event metadata into a local SQLite database.",
-        "Task 2: Build a timeline UI slider using Electron or a web-based dashboard that lets the user visually scrub through recorded sessions.",
-        "Task 3: Integrate a local vision-language model to parse screenshots at specific timeline points and map user intent to explicit macro actions.",
-        "Task 4: Implement a playback executor that safely replays validated event sequences in isolated sandbox environments."
+        "Task 1: Initialize a TypeScript project and set up a basic MCP server transport layer.",
+        "Task 2: Implement a core headless browsing wrapper capable of loading web pages and dumping clean text or markdown.",
+        "Task 3: Add screenshot capture and DOM-inspection tools exposed as MCP functions.",
+        "Task 4: Test local agentic workflows where an LLM calls your browser tool to fetch live data."
       ]
     },
     {
-      "title": "Local Audio-Visual Focus & Speaker Isolation Daemon",
+      "title": "AI Stem-Splitter Desktop Utility",
       "difficulty": "Medium",
-      "estimated_hours": 10,
-      "description": "Create a local system daemon that captures overlapping microphone and desktop audio streams, using a lightweight local neural net to isolate selected target speakers and filter out background noise in real-time.",
+      "estimated_hours": 8,
+      "description": "Create a cross-platform desktop application that takes audio files and splits them into vocals, drums, bass, and other instruments locally, utilizing optimized open-source audio separation models.",
       "tech_stack": [
         "Python",
         "PyTorch",
-        "PortAudio / PyAudio",
-        "FastAPI",
-        "WebSockets"
+        "Electron",
+        "FastAPI"
       ],
-      "source_inspiration": "phantom (experimental local audio-visual AI system for isolating speakers)",
+      "source_inspiration": "spillover",
       "steps": [
-        "Task 1: Initialize audio stream input and output bindings using PyAudio to capture system audio channels seamlessly.",
-        "Task 2: Download or train a small-footprint speaker separation or voice-activity detection model that runs efficiently on local CPU/GPU.",
-        "Task 3: Build a local FastAPI control server allowing dynamic toggling of target speaker profiles and noise reduction thresholds.",
-        "Task 4: Package the background service into a system tray application for frictionless daily usage during engineering meetings."
+        "Task 1: Set up a Python backend service using state-of-the-art source separation models.",
+        "Task 2: Wrap the audio processing logic into a clean CLI and FastAPI endpoint.",
+        "Task 3: Build a minimal Electron desktop frontend with drag-and-drop file upload capabilities.",
+        "Task 4: Package the application for cross-platform distribution (Windows, macOS, Linux)."
       ]
     },
     {
-      "title": "SDK Documentation to Reusable SKILL.md Generator",
+      "title": "SKILL.md Automated Documentation Generator",
       "difficulty": "Easy",
-      "estimated_hours": 6,
-      "description": "Develop a CLI tool that ingests messy SDK PDFs, README files, and documentation web pages, processing them via local summarization tools to output structured, stateless 'SKILL.md' files optimized for AI coding agents.",
+      "estimated_hours": 4,
+      "description": "Develop a utility script that ingests local SDK documentation PDFs or markdown files, processes them, and outputs a structured, reusable SKILL.md context file optimized for AI coding agents.",
       "tech_stack": [
-        "TypeScript",
-        "Node.js",
-        "Commander.js",
-        "NotebookLM workflows",
-        "Markdown Parsers"
+        "Python",
+        "LangChain / LlamaIndex",
+        "OpenAI API",
+        "Markdown"
       ],
-      "source_inspiration": "Dev.to article: How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files",
+      "source_inspiration": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
       "steps": [
-        "Task 1: Create a command-line interface that accepts paths to local PDFs, directories of Markdown files, or URLs.",
-        "Task 2: Implement a text extraction and chunking pipeline tailored to API specifications and code signatures.",
-        "Task 3: Apply structured prompting templates to synthesize high-density functional guidelines, code patterns, and antipattern rules.",
-        "Task 4: Output a cohesive, version-controlled SKILL.md file ready to drop into project repositories for coding assistants."
+        "Task 1: Build a file ingestion script to parse local PDF, text, and markdown files from a target directory.",
+        "Task 2: Design an LLM prompt template that condenses raw API references into structured rules, examples, and quick-start guides.",
+        "Task 3: Implement an output writer that formats the response into a clean SKILL.md file ready for agent consumption.",
+        "Task 4: Add a CLI flag to watch documentation directories for changes and auto-regenerate the skill file."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your development setup to replace generic stateless prompts with structured, persistent SKILL.md documentation files for your core SDKs.",
-    "Action 2: Carve out an uninterrupted block of time today labeled explicitly as 'Time to Think' to focus on high-level architecture rather than reactive coding.",
-    "Action 3: Review your tool automations and script permissions to ensure local custom tools do not inadvertently violate external API limits or trigger accidental account suspensions.",
-    "Action 4: Experiment with running smaller, highly optimized models locally or via CPU-backed adaptation methods to reduce reliance on heavy remote GPU infrastructure."
+    "Action 1: Audit and optimize your current CI/CD pipeline runners to eliminate idle time and reduce build execution duration by at least 30%.",
+    "Action 2: Block out a dedicated 60-minute 'thinking time' slot this week free from chat apps, code commits, and PR reviews to focus purely on high-level architecture.",
+    "Action 3: Create a reusable SKILL.md configuration file for your primary project's SDK to prevent repetitive context-pasting with AI agents.",
+    "Action 4: Review local automation scripts and extensions to ensure they operate within safe rate limits and do not trigger unexpected external platform blocks or suspensions."
   ]
 }
