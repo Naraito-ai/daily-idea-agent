@@ -1,114 +1,125 @@
 {
-  "last_updated": "2026-12-30 13:18:48",
+  "last_updated": "2026-12-31 13:37:05",
   "scraped_sources": {
     "github": [
       {
         "name": "PRoX-AI",
         "owner": "PRoX2011",
         "description": "Training and inference codebase for small LLMs trained from scratch",
-        "stars": 177,
+        "stars": 190,
         "url": "https://github.com/PRoX2011/PRoX-AI",
-        "category": "AI / ML"
-      },
-      {
-        "name": "microgpt-blood",
-        "owner": "vixhal-baraiya",
-        "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
-        "stars": 143,
-        "url": "https://github.com/vixhal-baraiya/microgpt-blood",
-        "category": "AI / ML"
-      },
-      {
-        "name": "grounding-necessity",
-        "owner": "nrdxp",
-        "description": "Information Bounds on Closed Computation and the Conditions for Defeasible Alignment",
-        "stars": 77,
-        "url": "https://github.com/nrdxp/grounding-necessity",
-        "category": "AI / ML"
-      },
-      {
-        "name": "spillover",
-        "owner": "iGerman00",
-        "description": "Splits songs into vocals, drums, bass and the rest with Stem Fission. For Windows, macOS and Linux.",
-        "stars": 58,
-        "url": "https://github.com/iGerman00/spillover",
         "category": "AI / ML"
       },
       {
         "name": "StockModelMatch",
         "owner": "T0705-314",
         "description": "新能源股票选模研究｜基于 R 的买入信号分类与模型推荐。比较随机森林、XGBoost 和逻辑回归，提供 55 只股票的逐股评估、时间验证与交互报告。",
-        "stars": 56,
+        "stars": 91,
         "url": "https://github.com/T0705-314/StockModelMatch",
+        "category": "AI / ML"
+      },
+      {
+        "name": "spillover",
+        "owner": "iGerman00",
+        "description": "Splits songs into vocals, drums, bass and the rest with Stem Fission. For Windows, macOS and Linux.",
+        "stars": 81,
+        "url": "https://github.com/iGerman00/spillover",
+        "category": "AI / ML"
+      },
+      {
+        "name": "bloodspark",
+        "owner": "gl00mt1t4n",
+        "description": "A tensor, autograd, and neural network library written in Blood.",
+        "stars": 57,
+        "url": "https://github.com/gl00mt1t4n/bloodspark",
+        "category": "AI / ML"
+      },
+      {
+        "name": "LibRSI",
+        "owner": "RL-MIND",
+        "description": "An open-source framework for fair comparison of recursive self-improvement (RSI) methods in AI agents, using the same driving model, task splits, and validation rule within each comparison.",
+        "stars": 56,
+        "url": "https://github.com/RL-MIND/LibRSI",
         "category": "AI / ML"
       },
       {
         "name": "blood-browser",
         "owner": "context-dot-dev",
         "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "stars": 5249,
+        "stars": 5744,
         "url": "https://github.com/context-dot-dev/blood-browser",
         "category": "Automation / Productivity"
       },
       {
-        "name": "illegal-soccer-script",
-        "owner": "shoulburn-jpg",
-        "description": "Bend shots, spot open teammates, and automate saves with Illegal Soccer Script.",
-        "stars": 286,
-        "url": "https://github.com/shoulburn-jpg/illegal-soccer-script",
+        "name": "antigravity-skills",
+        "owner": "8toy",
+        "description": "Stop rewriting creator prompts: 42 AI agent skills (100 film styles, docs, 16 animations, Instagram, YouTube) + 3 Rust CLIs.",
+        "stars": 160,
+        "url": "https://github.com/8toy/antigravity-skills",
         "category": "Automation / Productivity"
       },
       {
-        "name": "dress-to-impress-script",
-        "owner": "tazobettas",
-        "description": "Auto-farm rewards, mark Style Showdown rivals with ESP, and automate vote prompts.",
-        "stars": 285,
-        "url": "https://github.com/tazobettas/dress-to-impress-script",
+        "name": "cyberpulse-cli",
+        "owner": "garden-36",
+        "description": "⚡ Cyberpunk-styled AI & system automation CLI tool for developers",
+        "stars": 150,
+        "url": "https://github.com/garden-36/cyberpulse-cli",
         "category": "Automation / Productivity"
       },
       {
-        "name": "anime-crusaders-x-script",
-        "owner": "natenoftell660-coder",
-        "description": "Place units, upgrade damage dealers, reveal item and boss markers in Anime Crusaders X Script.",
-        "stars": 284,
-        "url": "https://github.com/natenoftell660-coder/anime-crusaders-x-script",
+        "name": "AnywhereMCP",
+        "owner": "farrashaykar",
+        "description": "Self-hosted MCP gateway in Rust. Give AI assistants scoped access to your dev machine or server, with human approvals and audit logs.",
+        "stars": 116,
+        "url": "https://github.com/farrashaykar/AnywhereMCP",
         "category": "Automation / Productivity"
       },
       {
-        "name": "roburbia-script",
-        "owner": "promise55-sys",
-        "description": "Roburbia Script applies configured parameters logs Windows results.",
-        "stars": 284,
-        "url": "https://github.com/promise55-sys/roburbia-script",
+        "name": "anime-vanguard-auto-farm",
+        "owner": "DiameterGiraffe",
+        "description": "Anime Vanguard Auto Farm Script 2026 - Keyless Roblox Macro for PC — Keyless Anime Vanguard Auto Farm Script for Windows PC and Android - farms quests, gold and XP with configurable loops and AFK stability. Free download. Page updated 31 December 2026.",
+        "stars": 92,
+        "url": "https://github.com/DiameterGiraffe/anime-vanguard-auto-farm",
         "category": "Automation / Productivity"
       }
     ],
-    "hacker_news": [],
+    "hacker_news": [
+      {
+        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+        "score": 289
+      },
+      {
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/",
+        "score": 1205
+      }
+    ],
     "arxiv": [
       {
-        "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-        "summary": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predi...",
-        "url": "http://arxiv.org/abs/2612.47187v1"
+        "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+        "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory d...",
+        "url": "http://arxiv.org/abs/2612.49157v1"
       },
       {
-        "title": "Toner: Improving Muon and AdamW with Input Geometry",
-        "summary": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not e...",
-        "url": "http://arxiv.org/abs/2612.47176v1"
+        "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+        "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretra...",
+        "url": "http://arxiv.org/abs/2612.49156v1"
       },
       {
-        "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-        "summary": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of t...",
-        "url": "http://arxiv.org/abs/2612.47173v1"
+        "title": "Threat Protection Configuration for AI-Assisted Programming",
+        "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. ...",
+        "url": "http://arxiv.org/abs/2612.49152v1"
       },
       {
-        "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-        "summary": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the e...",
-        "url": "http://arxiv.org/abs/2612.47170v1"
+        "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+        "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stor...",
+        "url": "http://arxiv.org/abs/2612.49149v1"
       },
       {
-        "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-        "summary": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrain...",
-        "url": "http://arxiv.org/abs/2612.47169v1"
+        "title": "Steering and certified editing with nearest prototypes",
+        "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called pro...",
+        "url": "http://arxiv.org/abs/2612.49148v1"
       }
     ],
     "devto": [
@@ -116,13 +127,13 @@
         "title": "CI/CD is underrated",
         "description": "Every CI/CD pipeline runs. Few are really optimized.  15-minute workflows that could take 3, runners...",
         "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
-        "reactions": 35
+        "reactions": 74
       },
       {
         "title": "The Underrated Luxury of Having Time to Think.",
         "description": "Hi, I'm Adam.  For the better part of six years, I've worked in startup environments where moving...",
         "url": "https://dev.to/adamthedeveloper/the-underrated-luxury-of-having-time-to-think-23b1",
-        "reactions": 48
+        "reactions": 50
       },
       {
         "title": "My account got suspended, because of my own tool 😢",
@@ -131,83 +142,83 @@
         "reactions": 104
       },
       {
-        "title": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
-        "description": "Most developers treat AI coding agents like stateless chat windows. Every Monday morning, they paste...",
-        "url": "https://dev.to/gde/how-to-turn-your-pdfs-and-sdk-docs-into-reusable-google-antigravity-skillmd-files-with-notebooklm-4caa",
-        "reactions": 25
-      },
-      {
         "title": "i Was Learning Programming Wrong for 4 Years",
         "description": "A few days back, while learning networking, I had a very basic doubt.  If DNS already gave me the IP...",
         "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
         "reactions": 30
+      },
+      {
+        "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+        "description": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
+        "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+        "reactions": 58
       }
     ]
   },
-  "trends": "Today's tech ecosystem shows a powerful convergence of atomic, lightweight AI implementations from scratch, domain-specific script automations, optimization of transformer inputs and training dynamics, and a strong focus on developer workflow efficiency, pipeline optimization, and reusable AI context configurations.",
+  "trends": "Today's technical landscape shows a strong convergence toward decentralized AI agents, custom lightweight model training, and advanced browser automation/MCP (Model Context Protocol) integration. Developers are increasingly focused on self-hosted gateways, recursive self-improvement frameworks, and optimizing developer workflows, while grappling with the governance and auditability challenges of autonomous systems and black-box agent decision-making.",
   "ideas": [
     {
-      "title": "Atomic Headless Browser MCP Server",
+      "title": "SecureLocal MCP Gateway with Human-in-the-Loop Audit Logs",
       "difficulty": "Medium",
-      "estimated_hours": 6,
-      "description": "Build a lightweight, zero-heavy-dependency headless browser service exposed via the Model Context Protocol (MCP) that can parse HTML, generate markdown, take screenshots, and execute automation routines in a single streamlined codebase inspired by atomic runtime implementations.",
+      "estimated_hours": 12,
+      "description": "Build a self-hosted Model Context Protocol (MCP) proxy gateway that intercepts requests from AI coding assistants and local agents, enforcing strict human approval gates and generating detailed audit logs for sensitive file or network actions.",
       "tech_stack": [
-        "Node.js",
-        "TypeScript",
-        "Puppeteer / Playwright",
-        "MCP Protocol"
+        "Rust",
+        "MCP SDK",
+        "Axum",
+        "SQLite"
       ],
-      "source_inspiration": "blood-browser",
+      "source_inspiration": "AnywhereMCP",
       "steps": [
-        "Task 1: Initialize a TypeScript project and set up a basic MCP server transport layer.",
-        "Task 2: Implement a core headless browsing wrapper capable of loading web pages and dumping clean text or markdown.",
-        "Task 3: Add screenshot capture and DOM-inspection tools exposed as MCP functions.",
-        "Task 4: Test local agentic workflows where an LLM calls your browser tool to fetch live data."
+        "Task 1: Initialize a high-performance Rust server using Axum to act as a reverse proxy for standard MCP JSON-RPC streams.",
+        "Task 2: Implement a policy engine that classifies incoming tool calls (e.g., read-only vs. write/execute) based on regex and metadata rules.",
+        "Task 3: Build a lightweight local web dashboard or CLI confirmation prompt that requires explicit human approval for high-risk mutations.",
+        "Task 4: Add SQLite audit logging to record timestamp, payload, tool name, and approval status for every proxied request."
       ]
     },
     {
-      "title": "AI Stem-Splitter Desktop Utility",
-      "difficulty": "Medium",
-      "estimated_hours": 8,
-      "description": "Create a cross-platform desktop application that takes audio files and splits them into vocals, drums, bass, and other instruments locally, utilizing optimized open-source audio separation models.",
+      "title": "Prompt-Skill Standardizer & Multi-CLI Transpiler",
+      "difficulty": "Easy",
+      "estimated_hours": 6,
+      "description": "A developer utility tool that takes a unified directory of natural language prompt templates, agent behaviors, and context files, and transpiles them into native configurations for popular coding assistants and CLI tools.",
+      "tech_stack": [
+        "TypeScript",
+        "Node.js",
+        "Commander.js",
+        "Handlebars"
+      ],
+      "source_inspiration": "antigravity-skills",
+      "steps": [
+        "Task 1: Define a clean YAML schema for cross-platform agent skills and prompt templates with metadata tags.",
+        "Task 2: Build a CLI parser using Commander.js to read local directories of prompt definitions.",
+        "Task 3: Write compilation adapters to export templates into specific formats for various IDE extensions and CLI tools.",
+        "Task 4: Add a watch mode to automatically re-transpile and notify developers when local prompt files change."
+      ]
+    },
+    {
+      "title": "Recursive Model Improvement Evaluator Framework",
+      "difficulty": "Hard",
+      "estimated_hours": 20,
+      "description": "An open-source evaluation benchmark harness designed to test and compare recursive self-improvement (RSI) loops on small language models, providing consistent task splits and automated safety validation checks.",
       "tech_stack": [
         "Python",
         "PyTorch",
-        "Electron",
+        "Hugging Face Transformers",
         "FastAPI"
       ],
-      "source_inspiration": "spillover",
+      "source_inspiration": "LibRSI & PRoX-AI",
       "steps": [
-        "Task 1: Set up a Python backend service using state-of-the-art source separation models.",
-        "Task 2: Wrap the audio processing logic into a clean CLI and FastAPI endpoint.",
-        "Task 3: Build a minimal Electron desktop frontend with drag-and-drop file upload capabilities.",
-        "Task 4: Package the application for cross-platform distribution (Windows, macOS, Linux)."
-      ]
-    },
-    {
-      "title": "SKILL.md Automated Documentation Generator",
-      "difficulty": "Easy",
-      "estimated_hours": 4,
-      "description": "Develop a utility script that ingests local SDK documentation PDFs or markdown files, processes them, and outputs a structured, reusable SKILL.md context file optimized for AI coding agents.",
-      "tech_stack": [
-        "Python",
-        "LangChain / LlamaIndex",
-        "OpenAI API",
-        "Markdown"
-      ],
-      "source_inspiration": "How to Turn Your PDFs and SDK Docs into Reusable Google Antigravity SKILL.md Files with NotebookLM",
-      "steps": [
-        "Task 1: Build a file ingestion script to parse local PDF, text, and markdown files from a target directory.",
-        "Task 2: Design an LLM prompt template that condenses raw API references into structured rules, examples, and quick-start guides.",
-        "Task 3: Implement an output writer that formats the response into a clean SKILL.md file ready for agent consumption.",
-        "Task 4: Add a CLI flag to watch documentation directories for changes and auto-regenerate the skill file."
+        "Task 1: Create a standardized harness interface that loads a base small LLM and runs a fixed validation task split (e.g., code synthesis or logic reasoning).",
+        "Task 2: Implement an iterative generation-and-filtering pipeline where the model generates training data or code variations, and a deterministic unit-test suite grades output.",
+        "Task 3: Set up fine-tuning routines using LoRA to update model weights based exclusively on verified successful self-generations.",
+        "Task 4: Build a comparative dashboard endpoint using FastAPI to display accuracy drift, degradation metrics, and safety boundaries across iteration steps."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit and optimize your current CI/CD pipeline runners to eliminate idle time and reduce build execution duration by at least 30%.",
-    "Action 2: Block out a dedicated 60-minute 'thinking time' slot this week free from chat apps, code commits, and PR reviews to focus purely on high-level architecture.",
-    "Action 3: Create a reusable SKILL.md configuration file for your primary project's SDK to prevent repetitive context-pasting with AI agents.",
-    "Action 4: Review local automation scripts and extensions to ensure they operate within safe rate limits and do not trigger unexpected external platform blocks or suspensions."
+    "Action 1: Audit your active CI/CD pipeline run times today to identify and refactor at least one bottleneck taking longer than 10 minutes.",
+    "Action 2: Implement strict sandbox boundaries or human confirmation gates for any local AI agent tools running with filesystem write access.",
+    "Action 3: Set aside a dedicated 60-minute block of uninterrupted time to think deeply about architectural decisions rather than rushing through immediate code tasks.",
+    "Action 4: Review your AI coding assistant tool configurations to ensure proper threat protection and code comprehension checks are active."
   ]
 }
