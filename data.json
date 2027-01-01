@@ -1,13 +1,21 @@
 {
-  "last_updated": "2026-12-31 13:37:05",
+  "last_updated": "2027-01-01 14:04:58",
   "scraped_sources": {
     "github": [
       {
         "name": "PRoX-AI",
         "owner": "PRoX2011",
         "description": "Training and inference codebase for small LLMs trained from scratch",
-        "stars": 190,
+        "stars": 201,
         "url": "https://github.com/PRoX2011/PRoX-AI",
+        "category": "AI / ML"
+      },
+      {
+        "name": "aiskilltree",
+        "owner": "unicodef1wn",
+        "description": "AI learning roadmap with 53,584 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
+        "stars": 144,
+        "url": "https://github.com/unicodef1wn/aiskilltree",
         "category": "AI / ML"
       },
       {
@@ -22,7 +30,7 @@
         "name": "spillover",
         "owner": "iGerman00",
         "description": "Splits songs into vocals, drums, bass and the rest with Stem Fission. For Windows, macOS and Linux.",
-        "stars": 81,
+        "stars": 85,
         "url": "https://github.com/iGerman00/spillover",
         "category": "AI / ML"
       },
@@ -30,32 +38,24 @@
         "name": "bloodspark",
         "owner": "gl00mt1t4n",
         "description": "A tensor, autograd, and neural network library written in Blood.",
-        "stars": 57,
+        "stars": 73,
         "url": "https://github.com/gl00mt1t4n/bloodspark",
         "category": "AI / ML"
       },
       {
-        "name": "LibRSI",
-        "owner": "RL-MIND",
-        "description": "An open-source framework for fair comparison of recursive self-improvement (RSI) methods in AI agents, using the same driving model, task splits, and validation rule within each comparison.",
-        "stars": 56,
-        "url": "https://github.com/RL-MIND/LibRSI",
-        "category": "AI / ML"
-      },
-      {
-        "name": "blood-browser",
-        "owner": "context-dot-dev",
-        "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-        "stars": 5744,
-        "url": "https://github.com/context-dot-dev/blood-browser",
+        "name": "voicedive",
+        "owner": "KinGao294",
+        "description": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac, all AI agents, WeChat & Feishu for pennies/hr.",
+        "stars": 397,
+        "url": "https://github.com/KinGao294/voicedive",
         "category": "Automation / Productivity"
       },
       {
-        "name": "antigravity-skills",
-        "owner": "8toy",
-        "description": "Stop rewriting creator prompts: 42 AI agent skills (100 film styles, docs, 16 animations, Instagram, YouTube) + 3 Rust CLIs.",
-        "stars": 160,
-        "url": "https://github.com/8toy/antigravity-skills",
+        "name": "env-kestrel",
+        "owner": "kelterkum",
+        "description": "⚡ Zero-dependency CLI tool to validate .env files against .env.example before your build breaks.",
+        "stars": 153,
+        "url": "https://github.com/kelterkum/env-kestrel",
         "category": "Automation / Productivity"
       },
       {
@@ -67,59 +67,64 @@
         "category": "Automation / Productivity"
       },
       {
-        "name": "AnywhereMCP",
-        "owner": "farrashaykar",
-        "description": "Self-hosted MCP gateway in Rust. Give AI assistants scoped access to your dev machine or server, with human approvals and audit logs.",
-        "stars": 116,
-        "url": "https://github.com/farrashaykar/AnywhereMCP",
+        "name": "anime-vanguard-auto-farm",
+        "owner": "DiameterGiraffe",
+        "description": "Anime Vanguard Auto Farm Script 2026 - Keyless Roblox Macro for PC — Keyless Anime Vanguard Auto Farm Script for Windows PC and Android - farms quests, gold and XP with configurable loops and AFK stability. Free download. Page updated 01 January 2027.",
+        "stars": 92,
+        "url": "https://github.com/DiameterGiraffe/anime-vanguard-auto-farm",
         "category": "Automation / Productivity"
       },
       {
-        "name": "anime-vanguard-auto-farm",
-        "owner": "DiameterGiraffe",
-        "description": "Anime Vanguard Auto Farm Script 2026 - Keyless Roblox Macro for PC — Keyless Anime Vanguard Auto Farm Script for Windows PC and Android - farms quests, gold and XP with configurable loops and AFK stability. Free download. Page updated 31 December 2026.",
+        "name": "stealth-x-auto-farm",
+        "owner": "Peakveimagine",
+        "description": "Stealth X Auto Farm 2026 – Rust Browser Automation for Windows PC — Stealth X Auto Farm is a Rust stealth browser automation tool for Windows 10/11 that runs hands-free auto farm sessions with headless profiles and bot detection evasion. Download the 2026 setup. Page updated 01 January 2027.",
         "stars": 92,
-        "url": "https://github.com/DiameterGiraffe/anime-vanguard-auto-farm",
+        "url": "https://github.com/Peakveimagine/stealth-x-auto-farm",
         "category": "Automation / Productivity"
       }
     ],
     "hacker_news": [
       {
-        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-        "score": 289
+        "title": "localhost has automatic subdomains",
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+        "score": 95
       },
       {
-        "title": "Ladybird is now available for Windows",
-        "url": "https://ladybird.org/posts/windows-alpha/",
-        "score": 1205
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "url": "https://river.ai/river-1-base",
+        "score": 931
+      },
+      {
+        "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+        "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+        "score": 111
       }
     ],
     "arxiv": [
       {
-        "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
-        "summary": "Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory d...",
-        "url": "http://arxiv.org/abs/2612.49157v1"
+        "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+        "summary": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whet...",
+        "url": "http://arxiv.org/abs/2612.51184v1"
       },
       {
-        "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
-        "summary": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretra...",
-        "url": "http://arxiv.org/abs/2612.49156v1"
+        "title": "High-dimensional Bayesian Inversion with Black-box Simulators",
+        "summary": "Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practic...",
+        "url": "http://arxiv.org/abs/2612.51164v1"
       },
       {
-        "title": "Threat Protection Configuration for AI-Assisted Programming",
-        "summary": "AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. ...",
-        "url": "http://arxiv.org/abs/2612.49152v1"
+        "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+        "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-b...",
+        "url": "http://arxiv.org/abs/2612.51148v1"
       },
       {
-        "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
-        "summary": "We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stor...",
-        "url": "http://arxiv.org/abs/2612.49149v1"
+        "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+        "summary": "Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one subs...",
+        "url": "http://arxiv.org/abs/2612.51130v1"
       },
       {
-        "title": "Steering and certified editing with nearest prototypes",
-        "summary": "Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called pro...",
-        "url": "http://arxiv.org/abs/2612.49148v1"
+        "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+        "summary": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end ...",
+        "url": "http://arxiv.org/abs/2612.51122v1"
       }
     ],
     "devto": [
@@ -127,7 +132,13 @@
         "title": "CI/CD is underrated",
         "description": "Every CI/CD pipeline runs. Few are really optimized.  15-minute workflows that could take 3, runners...",
         "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
-        "reactions": 74
+        "reactions": 112
+      },
+      {
+        "title": "Stop Writing New Year's Dev Resolutions — Run a 30-Minute Career Post-Mortem Instead",
+        "description": "New Year's resolutions fail because they ignore how your year actually broke down. Use this 30-minute blameless post-mortem template to diagnose 2026 and fix one real bottleneck in 2027.",
+        "url": "https://dev.to/necoz/stop-writing-new-years-dev-resolutions-run-a-30-minute-career-post-mortem-instead-2kbp",
+        "reactions": 31
       },
       {
         "title": "The Underrated Luxury of Having Time to Think.",
@@ -136,89 +147,84 @@
         "reactions": 50
       },
       {
-        "title": "My account got suspended, because of my own tool 😢",
-        "description": "I wasn't serious yesterday. But it happened again today. 🤯  I had built a small VS Code extension...",
-        "url": "https://dev.to/thethirdcup/my-account-got-suspended-because-of-my-own-tool-18j7",
-        "reactions": 104
-      },
-      {
-        "title": "i Was Learning Programming Wrong for 4 Years",
-        "description": "A few days back, while learning networking, I had a very basic doubt.  If DNS already gave me the IP...",
-        "url": "https://dev.to/taqui/elon-musks-advice-on-learning-finally-made-sense-to-me-2hhh",
-        "reactions": 30
-      },
-      {
         "title": "OpenAI's researchers couldn't say what their own AI agents decided",
         "description": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
         "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
-        "reactions": 58
+        "reactions": 67
+      },
+      {
+        "title": "I wanted to add borders to my GitHub README images automatically. Here is a small website I built. 😊",
+        "description": "First, I'll explain why I wanted borders.  Without a border:    As you can see, the background color...",
+        "url": "https://dev.to/necoz/i-wanted-to-add-borders-to-my-github-readme-images-automatically-here-is-a-small-website-i-built-16a7",
+        "reactions": 64
       }
     ]
   },
-  "trends": "Today's technical landscape shows a strong convergence toward decentralized AI agents, custom lightweight model training, and advanced browser automation/MCP (Model Context Protocol) integration. Developers are increasingly focused on self-hosted gateways, recursive self-improvement frameworks, and optimizing developer workflows, while grappling with the governance and auditability challenges of autonomous systems and black-box agent decision-making.",
+  "trends": "Today's tech ecosystem highlights a strong intersection between massive scale open-weight foundation models (like River-1-Base) and lightweight, edge-based developer automation tools (such as macOS voice-driven agent controllers and zero-dependency environment validation CLIs). Trends show an increasing reliance on multi-agent collaboration architectures, local voice-first tooling, robust CI/CD optimization, and specialized world models that reduce dependence on heavily-labeled datasets.",
   "ideas": [
     {
-      "title": "SecureLocal MCP Gateway with Human-in-the-Loop Audit Logs",
+      "title": "Voice-Driven Local Multi-Agent Orchestrator",
       "difficulty": "Medium",
       "estimated_hours": 12,
-      "description": "Build a self-hosted Model Context Protocol (MCP) proxy gateway that intercepts requests from AI coding assistants and local agents, enforcing strict human approval gates and generating detailed audit logs for sensitive file or network actions.",
+      "description": "Build a lightweight, low-latency desktop companion app inspired by voicedive and open-weight agent research. The application listens for hotkey voice commands on your local machine, translates them using local STT/small LLMs, and triggers multi-agent workflows locally without sending sensitive context to remote expensive APIs.",
+      "tech_stack": [
+        "Swift",
+        "Python",
+        "Local LLMs",
+        "Whisper STT",
+        "WebSockets"
+      ],
+      "source_inspiration": "voicedive (OpenAI SkyDive open-source clone) & Silent Influence (arXiv)",
+      "steps": [
+        "Task 1: Set up a lightweight Swift desktop menubar application with a global hotkey listener for push-to-talk audio recording.",
+        "Task 2: Integrate a local Whisper model or fast transcription API to convert user voice input to text cleanly.",
+        "Task 3: Build a local Python-based agent coordinator framework that routes the transcribed intent to specialized sub-agents (e.g., file writer, terminal executor).",
+        "Task 4: Implement state persistence and a simple UI overlay to monitor background agent decisions securely on-device."
+      ]
+    },
+    {
+      "title": "Env-Kestrel CI Pipeline Guard",
+      "difficulty": "Easy",
+      "estimated_hours": 4,
+      "description": "Create an enhanced pre-commit hook and CI action utility that acts as an extension to env-kestrel. It parses complex multi-environment configuration files (.env, .env.example, .env.production), validates types and missing keys, and injects automatic fallback configs or opens interactive terminal prompts to fix broken configuration states before builds break.",
       "tech_stack": [
         "Rust",
-        "MCP SDK",
-        "Axum",
-        "SQLite"
-      ],
-      "source_inspiration": "AnywhereMCP",
-      "steps": [
-        "Task 1: Initialize a high-performance Rust server using Axum to act as a reverse proxy for standard MCP JSON-RPC streams.",
-        "Task 2: Implement a policy engine that classifies incoming tool calls (e.g., read-only vs. write/execute) based on regex and metadata rules.",
-        "Task 3: Build a lightweight local web dashboard or CLI confirmation prompt that requires explicit human approval for high-risk mutations.",
-        "Task 4: Add SQLite audit logging to record timestamp, payload, tool name, and approval status for every proxied request."
-      ]
-    },
-    {
-      "title": "Prompt-Skill Standardizer & Multi-CLI Transpiler",
-      "difficulty": "Easy",
-      "estimated_hours": 6,
-      "description": "A developer utility tool that takes a unified directory of natural language prompt templates, agent behaviors, and context files, and transpiles them into native configurations for popular coding assistants and CLI tools.",
-      "tech_stack": [
         "TypeScript",
-        "Node.js",
-        "Commander.js",
-        "Handlebars"
+        "GitHub Actions",
+        "CLI"
       ],
-      "source_inspiration": "antigravity-skills",
+      "source_inspiration": "env-kestrel zero-dependency CLI tool",
       "steps": [
-        "Task 1: Define a clean YAML schema for cross-platform agent skills and prompt templates with metadata tags.",
-        "Task 2: Build a CLI parser using Commander.js to read local directories of prompt definitions.",
-        "Task 3: Write compilation adapters to export templates into specific formats for various IDE extensions and CLI tools.",
-        "Task 4: Add a watch mode to automatically re-transpile and notify developers when local prompt files change."
+        "Task 1: Initialize a zero-dependency CLI parser in Rust or Node.js to scan .env and .env.example structures recursively.",
+        "Task 2: Add validation flags for missing keys, type mismatches (string vs number vs boolean), and unquoted secret injection patterns.",
+        "Task 3: Package the tool as a reusable GitHub Action and local pre-commit hook that fails fast with human-readable diagnostic messages.",
+        "Task 4: Add an auto-heal feature that interactively prompts developers to supply missing environment variable values during local development."
       ]
     },
     {
-      "title": "Recursive Model Improvement Evaluator Framework",
+      "title": "Action-Conditioned World Model Simulator",
       "difficulty": "Hard",
       "estimated_hours": 20,
-      "description": "An open-source evaluation benchmark harness designed to test and compare recursive self-improvement (RSI) loops on small language models, providing consistent task splits and automated safety validation checks.",
+      "description": "Develop a lightweight label-free latent dynamics world model for browser or automation simulation tasks. Inspired by recent arXiv papers on action-conditioned JEPA models, this project trains a compact encoder on unlabeled interface screen recordings to predict UI states given user interaction actions.",
       "tech_stack": [
         "Python",
         "PyTorch",
-        "Hugging Face Transformers",
-        "FastAPI"
+        "OpenCV",
+        "JAX"
       ],
-      "source_inspiration": "LibRSI & PRoX-AI",
+      "source_inspiration": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
       "steps": [
-        "Task 1: Create a standardized harness interface that loads a base small LLM and runs a fixed validation task split (e.g., code synthesis or logic reasoning).",
-        "Task 2: Implement an iterative generation-and-filtering pipeline where the model generates training data or code variations, and a deterministic unit-test suite grades output.",
-        "Task 3: Set up fine-tuning routines using LoRA to update model weights based exclusively on verified successful self-generations.",
-        "Task 4: Build a comparative dashboard endpoint using FastAPI to display accuracy drift, degradation metrics, and safety boundaries across iteration steps."
+        "Task 1: Build a screen recording capture script that logs raw UI frames alongside browser interaction action logs (clicks, keystrokes).",
+        "Task 2: Implement a self-supervised compact encoder architecture to map incoming frames into a compressed latent space without requiring explicit text labels.",
+        "Task 3: Train a latent dynamics predictor model to forecast future UI states conditioned on sequence action inputs.",
+        "Task 4: Evaluate the model's predictive accuracy by simulating browser interactions headlessly and measuring trajectory divergence."
       ]
     }
   ],
   "quick_actions": [
-    "Action 1: Audit your active CI/CD pipeline run times today to identify and refactor at least one bottleneck taking longer than 10 minutes.",
-    "Action 2: Implement strict sandbox boundaries or human confirmation gates for any local AI agent tools running with filesystem write access.",
-    "Action 3: Set aside a dedicated 60-minute block of uninterrupted time to think deeply about architectural decisions rather than rushing through immediate code tasks.",
-    "Action 4: Review your AI coding assistant tool configurations to ensure proper threat protection and code comprehension checks are active."
+    "Action 1: Run a 30-minute career/project post-mortem today to diagnose your personal productivity bottlenecks before planning new code.",
+    "Action 2: Audit your current project's CI/CD pipeline duration and identify at least one step to optimize for faster feedback loops.",
+    "Action 3: Set up automatic subdomains for localhost development to streamline local testing workflows.",
+    "Action 4: Implement a strict pre-commit environment validation check to ensure .env and .env.example files remain synchronized."
   ]
 }
